@@ -249,12 +249,19 @@ def uid_news_id(uid: str) -> int:
 
 
 def dedupe(events: list[dict], manual_uids: set[str]) -> list[dict]:
-    """같은 기간을 알리는 글이 여러 건이면 가장 최근 글(또는 손으로 넣은 일정)만 남긴다."""
-    best: dict[str, tuple[int, dict]] = {}
+    """같은 UID 는 하나만, 같은 기간을 알리는 다른 글은 가장 최근 글만 남긴다.
+
+    `events` 는 우선순위가 낮은 것부터 높은 것 순서로 넘긴다(뒤에 오는 것이 이김).
+    """
+    by_uid: dict[str, dict] = {}
     for event in events:
+        by_uid[event["uid"]] = event
+
+    best: dict[str, tuple[int, dict]] = {}
+    for event in by_uid.values():
         key = f"{normalize_title(event.get('title', ''))}|{event.get('start')}|{event.get('end')}"
         score = 10**9 if event["uid"] in manual_uids else uid_news_id(event["uid"])
-        if key not in best or score > best[key][0]:
+        if key not in best or score >= best[key][0]:
             best[key] = (score, event)
     result = []
     for _, event in best.values():
@@ -318,7 +325,7 @@ def main() -> int:
 
     # RSS에서 밀려난 예전 일정도 아직 안 끝났으면 유지한다.
     kept = [event for event in previous_events if end_in_future(event, now)]
-    all_events = dedupe(fresh + kept + manual_events, manual_uids)
+    all_events = dedupe(kept + fresh + manual_events, manual_uids)
 
     payload = {
         "generated": (

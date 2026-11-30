@@ -336,20 +336,6 @@ TRANSP:TRANSPARENT
 URL:https://stellive.me/news/16341
 END:VEVENT
 BEGIN:VEVENT
-UID:news-16341@stellive-calendar
-DTSTAMP:20261130T230031Z
-DTSTART;TZID=Asia/Seoul:20261103T120000
-DTEND;TZID=Asia/Seoul:20261203T235900
-SUMMARY:🛍️ STELLA MODE:ON 팝업 온라인 판매
-DESCRIPTION:STELLA MODE:ON 팝업 온라인 판매\n기간: 2026.11.03
-  12:00 ~ 2026.12.03 23:59 (KST)\n공지: https://stellive.me/news/16341\n
- 비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
-CATEGORIES:굿즈·판매
-TRANSP:TRANSPARENT
-URL:https://stellive.me/news/16341
-END:VEVENT
-BEGIN:VEVENT
 UID:news-16758@stellive-calendar
 DTSTAMP:20261130T230031Z
 DTSTART;TZID=Asia/Seoul:20261122T190000
@@ -373,21 +359,6 @@ SUMMARY:🛍️ <Our Little Christmas> 크리스마스 기념 한정
   굿즈 예약 판매 선안내
 DESCRIPTION:<Our Little Christmas> 크리스마스 기념 한정 굿즈
   예약 판매 선안내\n기간: 2026.12.01 12:00 ~ 2027.01.01 23:59
-  (KST)\n공지: https://stellive.me/news/16917\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:굿즈·판매
-TRANSP:TRANSPARENT
-URL:https://stellive.me/news/16917
-END:VEVENT
-BEGIN:VEVENT
-UID:news-16917@stellive-calendar
-DTSTAMP:20261130T230031Z
-DTSTART;TZID=Asia/Seoul:20261201T120000
-DTEND;TZID=Asia/Seoul:20270101T235900
-SUMMARY:🛍️ Our Little Christmas 크리스마스 기념 한정 굿즈
-  예약 판매
-DESCRIPTION:Our Little Christmas 크리스마스 기념 한정 굿즈
-  예약 판매\n기간: 2026.12.01 12:00 ~ 2027.01.01 23:59
   (KST)\n공지: https://stellive.me/news/16917\n비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:굿즈·판매
