@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>스텔라이브 캘린더 · 생일·기념일·굿즈 일정 구독</title>
+<meta name="description" content="스텔라이브 14명 멤버의 생일과 데뷔 기념일, 공지에 올라온 굿즈·행사 일정을 아이폰 캘린더와 구글 캘린더에 한 번에 구독하는 비공식 팬 제작 캘린더입니다." />
+<meta name="theme-color" content="#070b1a" />
+<meta property="og:title" content="스텔라이브 캘린더" />
+<meta property="og:description" content="멤버 생일 · 데뷔 기념일 · 굿즈 소식을 캘린더로 한 번에 구독하세요." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E" />
+<style>
+  :root{
+    --bg:#070b1a;
+    --bg2:#0b1230;
+    --card:rgba(255,255,255,.045);
+    --card-hover:rgba(255,255,255,.075);
+    --line:rgba(255,255,255,.10);
+    --text:#eef1ff;
+    --muted:#a3abcc;
+    --dim:#727bab;
+    --violet:#8b5cf6;
+    --blue:#4f9dff;
+    --pink:#ff6ec7;
+    --mint:#46e0c0;
+    --radius:20px;
+    --shadow:0 18px 50px rgba(4,7,24,.55);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    min-height:100vh;
+    background:
+      radial-gradient(900px 600px at 12% -8%, rgba(139,92,246,.30), transparent 60%),
+      radial-gradient(760px 520px at 92% 4%, rgba(255,110,199,.18), transparent 62%),
+      radial-gradient(900px 700px at 50% 115%, rgba(79,157,255,.18), transparent 60%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg2) 55%, #060917 100%);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","맑은 고딕","Segoe UI",Roboto,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";
+    position:fixed; inset:0; pointer-events:none; z-index:0;
+    background-image:
+      radial-gradient(1.4px 1.4px at 12% 18%, rgba(255,255,255,.85), transparent),
+      radial-gradient(1.2px 1.2px at 28% 42%, rgba(255,255,255,.55), transparent),
+      radial-gradient(1.6px 1.6px at 64% 12%, rgba(255,255,255,.7), transparent),
+      radial-gradient(1.1px 1.1px at 82% 34%, rgba(255,255,255,.5), transparent),
+      radial-gradient(1.3px 1.3px at 46% 74%, rgba(255,255,255,.45), transparent),
+      radial-gradient(1.2px 1.2px at 72% 62%, rgba(255,255,255,.55), transparent),
+      radial-gradient(1.1px 1.1px at 92% 82%, rgba(255,255,255,.4), transparent),
+      radial-gradient(1.4px 1.4px at 8% 66%, rgba(255,255,255,.5), transparent),
+      radial-gradient(1px 1px at 36% 8%, rgba(255,255,255,.6), transparent),
+      radial-gradient(1px 1px at 58% 52%, rgba(255,255,255,.35), transparent);
+    background-repeat:no-repeat;
+    opacity:.9;
+  }
+  .wrap{position:relative; z-index:1; max-width:1060px; margin:0 auto; padding:0 20px 72px}
+
+  /* 히어로 */
+  .hero{padding:64px 0 30px; text-align:center}
+  .badge{
+    display:inline-flex; align-items:center; gap:7px;
+    padding:7px 14px; border-radius:999px;
+    border:1px solid rgba(255,255,255,.16);
+    background:rgba(255,255,255,.05);
+    font-size:11.5px; font-weight:700; letter-spacing:.14em; color:#c9d0f5;
+  }
+  .badge i{width:6px; height:6px; border-radius:50%; background:var(--mint); box-shadow:0 0 12px var(--mint)}
+  .hero h1{
+    margin:20px 0 12px;
+    font-size:clamp(32px, 7vw, 56px);
+    line-height:1.16; letter-spacing:-.03em; font-weight:800;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg, #a78bfa 0%, #ff9ad5 48%, #7fd4ff 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .lead{margin:0 auto; max-width:520px; color:var(--muted); font-size:15.5px}
+  .stats{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:10px;
+    max-width:560px; margin:30px auto 0;
+  }
+  .stats div{
+    padding:12px 6px; border-radius:14px;
+    background:rgba(255,255,255,.04); border:1px solid var(--line);
+  }
+  .stats strong{display:block; font-size:20px; letter-spacing:-.02em}
+  .stats span{font-size:11.5px; color:var(--dim); letter-spacing:.02em}
+
+  /* 섹션 */
+  section{margin-top:52px}
+  .sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:16px}
+  .sec-head h2{margin:0; font-size:19px; letter-spacing:-.02em}
+  .sec-head p{margin:0; color:var(--dim); font-size:12.5px}
+
+  /* 캘린더 카드 */
+  .cal-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+  .cal-card{
+    position:relative; overflow:hidden;
+    padding:22px 20px 18px;
+    border-radius:var(--radius);
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.025));
+    box-shadow:var(--shadow);
+    transition:transform .18s ease, background .18s ease, border-color .18s ease;
+    display:flex; flex-direction:column;
+  }
+  .cal-card:hover{transform:translateY(-3px); background:var(--card-hover); border-color:rgba(255,255,255,.2)}
+  .cal-card::after{
+    content:""; position:absolute; inset:0 0 auto 0; height:2px;
+    background:linear-gradient(90deg, transparent, var(--accent, #8b5cf6), transparent);
+    opacity:.85;
+  }
+  .cal-emoji{font-size:26px; line-height:1}
+  .cal-card h3{margin:12px 0 4px; font-size:17px; letter-spacing:-.02em}
+  .cal-card .desc{margin:0; color:var(--muted); font-size:13px}
+  .cal-card .meta{margin:10px 0 16px; color:var(--dim); font-size:12px; font-variant-numeric:tabular-nums}
+  .btns{display:flex; flex-direction:column; gap:8px; margin-top:auto}
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    width:100%; padding:11px 12px;
+    border-radius:12px; border:1px solid transparent;
+    font-size:13.5px; font-weight:650; font-family:inherit;
+    text-decoration:none; cursor:pointer;
+    transition:transform .12s ease, filter .12s ease, background .12s ease, border-color .12s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn svg{width:15px; height:15px; flex:0 0 auto}
+  .btn-apple{background:#f5f6fb; color:#0a0d1c}
+  .btn-apple:hover{filter:brightness(.96)}
+  .btn-google{background:rgba(255,255,255,.94); color:#1b2036}
+  .btn-google:hover{filter:brightness(.96)}
+  .btn-copy{background:rgba(255,255,255,.06); color:#dde3ff; border-color:rgba(255,255,255,.16)}
+  .btn-copy:hover{background:rgba(255,255,255,.11)}
+  .btn-copy.copied{background:rgba(70,224,192,.16); border-color:rgba(70,224,192,.5); color:#9df3e3}
+
+  /* D-day */
+  .dday-list{display:grid; gap:10px}
+  .dday{
+    display:flex; align-items:center; gap:14px;
+    padding:14px 16px; border-radius:16px;
+    border:1px solid var(--line); background:var(--card);
+  }
+  .dday .num{
+    flex:0 0 auto; min-width:62px; text-align:center;
+    padding:6px 8px; border-radius:12px;
+    background:rgba(139,92,246,.16); border:1px solid rgba(139,92,246,.35);
+    font-size:13px; font-weight:800; font-variant-numeric:tabular-nums; color:#d9cbff;
+  }
+  .dday.today .num{background:rgba(255,110,199,.2); border-color:rgba(255,110,199,.55); color:#ffd3ee}
+  .dday .who{min-width:0}
+  .dday .who strong{display:block; font-size:14.5px; letter-spacing:-.01em}
+  .dday .who span{font-size:12px; color:var(--dim)}
+  .dday .date{margin-left:auto; font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap}
+
+  /* 이벤트 */
+  .ev-list{display:grid; gap:10px}
+  .ev{
+    display:flex; gap:14px; align-items:flex-start;
+    padding:15px 16px; border-radius:16px;
+    border:1px solid var(--line); background:var(--card);
+    text-decoration:none; color:inherit;
+  }
+  .ev:hover{background:var(--card-hover)}
+  .ev .chip{
+    flex:0 0 auto; font-size:11px; font-weight:700; letter-spacing:.04em;
+    padding:4px 8px; border-radius:8px; background:rgba(79,157,255,.16); color:#a8d2ff; border:1px solid rgba(79,157,255,.3);
+  }
+  .ev .chip.goods{background:rgba(255,110,199,.14); color:#ffc0e4; border-color:rgba(255,110,199,.32)}
+  .ev .body{min-width:0}
+  .ev .body strong{display:block; font-size:14px; font-weight:650; letter-spacing:-.01em}
+  .ev .body span{font-size:12.5px; color:var(--dim); font-variant-numeric:tabular-nums}
+  .ev .state{margin-left:auto; flex:0 0 auto; font-size:11.5px; font-weight:700; color:var(--mint); white-space:nowrap}
+  .ev .state.soon{color:#ffd166}
+  .empty{padding:18px; border-radius:16px; border:1px dashed var(--line); color:var(--dim); font-size:13px; text-align:center}
+
+  /* 뉴스 */
+  .news-list{display:grid; gap:8px}
+  .news{
+    display:flex; align-items:center; gap:12px;
+    padding:12px 14px; border-radius:14px; border:1px solid var(--line);
+    background:rgba(255,255,255,.03); text-decoration:none; color:inherit;
+  }
+  .news:hover{background:var(--card-hover)}
+  .news .t{font-size:13.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .news .d{margin-left:auto; font-size:11.5px; color:var(--dim); white-space:nowrap; font-variant-numeric:tabular-nums}
+
+  /* 안내 */
+  .howto{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+  .how{padding:18px; border-radius:16px; border:1px solid var(--line); background:var(--card)}
+  .how h3{margin:0 0 8px; font-size:14px}
+  .how ol{margin:0; padding-left:18px; color:var(--muted); font-size:12.8px; line-height:1.75}
+  .how li::marker{color:var(--violet)}
+
+  footer{margin-top:56px; padding-top:22px; border-top:1px solid var(--line); color:var(--dim); font-size:12px; text-align:center}
+  footer .disc{
+    display:inline-block; margin-bottom:12px; padding:8px 14px; border-radius:10px;
+    background:rgba(255,255,255,.04); border:1px solid var(--line); color:#b9c1e4; font-size:12px; line-height:1.5;
+  }
+  footer a{color:#a9b6ff; text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .foot-links{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-bottom:8px}
+  .updated{font-variant-numeric:tabular-nums}
+
+  @media (max-width:820px){
+    .cal-grid{grid-template-columns:1fr}
+    .howto{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px 56px}
+    .hero{padding:44px 0 20px}
+    .stats{grid-template-columns:repeat(4,1fr); gap:8px}
+    .stats strong{font-size:17px}
+    .stats span{font-size:10.5px}
+    .dday .date{display:none}
+    section{margin-top:40px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge"><i></i>UNOFFICIAL FAN PROJECT</span>
+    <h1>스텔라이브 <em>캘린더</em></h1>
+    <p class="lead">멤버 생일 · 데뷔 기념일 · 굿즈 소식을<br />아이폰 캘린더와 구글 캘린더에 한 번에 담아두세요.</p>
+    <div class="stats">
+      <div><strong id="stat-members">–</strong><span>멤버</span></div>
+      <div><strong id="stat-birthdays">–</strong><span>생일</span></div>
+      <div><strong id="stat-anniv">–</strong><span>기념일</span></div>
+      <div><strong id="stat-events">–</strong><span>굿즈·행사</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="calendars">
+      <div class="sec-head">
+        <h2>캘린더 구독하기</h2>
+        <p>원하는 것만 골라서</p>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </section>
+
+    <section id="dday">
+      <div class="sec-head">
+        <h2>다가오는 기념일</h2>
+        <p>생일 · 데뷔일</p>
+      </div>
+      <div class="dday-list" id="dday-list"></div>
+    </section>
+
+    <section id="goods">
+      <div class="sec-head">
+        <h2>굿즈 · 행사 일정</h2>
+        <p>stellive.me 공지 기준</p>
+      </div>
+      <div class="ev-list" id="ev-list"></div>
+    </section>
+
+    <section id="news">
+      <div class="sec-head">
+        <h2>최신 공지</h2>
+        <p>공식 사이트 새 글</p>
+      </div>
+      <div class="news-list" id="news-list"></div>
+    </section>
+
+    <section id="howto">
+      <div class="sec-head"><h2>구독 방법</h2></div>
+      <div class="howto">
+        <div class="how">
+          <h3>아이폰 · 아이패드</h3>
+          <ol>
+            <li>위의 <b>아이폰 캘린더</b> 버튼을 누릅니다.</li>
+            <li>“캘린더 구독” 화면에서 <b>구독</b>을 누릅니다.</li>
+            <li>캘린더 앱의 캘린더 목록에서 켜면 끝.</li>
+          </ol>
+        </div>
+        <div class="how">
+          <h3>구글 캘린더</h3>
+          <ol>
+            <li><b>구글 캘린더</b> 버튼을 누릅니다.</li>
+            <li>구글 계정으로 로그인되어 있으면 바로 추가됩니다.</li>
+            <li>안 되면 <b>링크 복사</b> 후 구글 캘린더 → 다른 캘린더 → URL로 추가.</li>
+          </ol>
+        </div>
+        <div class="how">
+          <h3>안드로이드 · PC</h3>
+          <ol>
+            <li><b>링크 복사</b>로 주소를 복사합니다.</li>
+            <li>캘린더 앱에서 “인터넷 캘린더 추가”에 붙여넣습니다.</li>
+            <li>구글 캘린더 웹에서 URL로 추가해도 됩니다.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="disc">비공식 팬 제작 캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.</div>
+    <div class="foot-links">
+      <a href="https://stellive.me" target="_blank" rel="noopener">스텔라이브 공식 사이트</a>
+      <a href="https://github.com/panda-lror7l/stellive-calendar" target="_blank" rel="noopener">GitHub 저장소</a>
+      <a href="https://github.com/panda-lror7l/stellive-calendar/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+    </div>
+    <div class="updated">마지막 갱신: 2026.12.01 08:00 KST · 매일 자동 업데이트</div>
+  </footer>
+</div>
+
+<script>
+const DATA = {
+  "updated": "2026-12-01T08:00:00+09:00",
+  "baseUrl": "https://panda-lror7l.github.io/stellive-calendar",
+  "siteTitle": "스텔라이브 캘린더",
+  "disclaimer": "비공식 팬 제작 캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.",
+  "counts": {
+    "members": 14,
+    "birthdays": 14,
+    "anniversaries": 6,
+    "events": 3
+  },
+  "calendars": [
+    {
+      "key": "all",
+      "title": "전체 캘린더",
+      "desc": "생일·기념일 + 굿즈·행사 전부",
+      "file": "stellive-all.ics"
+    },
+    {
+      "key": "anniversary",
+      "title": "생일 · 기념일",
+      "desc": "멤버 생일과 데뷔 기념일만",
+      "file": "stellive-anniversary.ics"
+    },
+    {
+      "key": "events",
+      "title": "굿즈 · 행사",
+      "desc": "공지에 올라온 판매·행사 기간만",
+      "file": "stellive-events.ics"
+    }
+  ],
+  "members": [
+    {
+      "id": "yuni",
+      "name": "아야츠노 유니",
+      "name_en": "Ayatsuno Yuni",
+      "unit": "에버리스",
+      "generation": "1기",
+      "birthday": "05-21",
+      "debut": "2023-01-08",
+      "profile": "https://stellive.me/yuni",
+      "status": "active"
+    },
+    {
+      "id": "huya",
+      "name": "사키하네 후야",
+      "name_en": "Sakihane Huya",
+      "unit": "에버리스",
+      "generation": "1기",
+      "birthday": "07-07",
+      "debut": "2025-09-20",
+      "profile": "https://stellive.me/huya",
+      "status": "active",
+      "note": "1기생 편입생"
+    },
+    {
+      "id": "hina",
+      "name": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "01-05",
+      "debut": "2023-06-10",
+      "profile": "https://stellive.me/hina",
+      "status": "active"
+    },
+    {
+      "id": "mashiro",
+      "name": "네네코 마시로",
+      "name_en": "Neneko Mashiro",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "02-22",
+      "debut": "2023-06-10",
+      "profile": "https://stellive.me/mashiro",
+      "status": "active"
+    },
+    {
+      "id": "lize",
+      "name": "아카네 리제",
+      "name_en": "Akane Lize",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "10-01",
+      "debut": "2023-06-11",
+      "profile": "https://stellive.me/lize",
+      "status": "active"
+    },
+    {
+      "id": "tabi",
+      "name": "아라하시 타비",
+      "name_en": "Arahashi Tabi",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "09-07",
+      "debut": "2023-06-11",
+      "profile": "https://stellive.me/tabi",
+      "status": "active"
+    },
+    {
+      "id": "shibuki",
+      "name": "텐코 시부키",
+      "name_en": "Tenko Shibuki",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "03-21",
+      "debut": "2024-05-18",
+      "profile": "https://stellive.me/shibuki",
+      "status": "active"
+    },
+    {
+      "id": "rin",
+      "name": "아오쿠모 린",
+      "name_en": "Aokumo Rin",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "05-03",
+      "debut": "2024-05-18",
+      "profile": "https://stellive.me/rin",
+      "status": "active"
+    },
+    {
+      "id": "nana",
+      "name": "하나코 나나",
+      "name_en": "Hanako Nana",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "08-07",
+      "debut": "2024-05-19",
+      "profile": "https://stellive.me/nana",
+      "status": "active"
+    },
+    {
+      "id": "riko",
+      "name": "유즈하 리코",
+      "name_en": "Yuzuha Riko",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "04-13",
+      "debut": "2024-05-19",
+      "profile": "https://stellive.me/riko",
+      "status": "active"
+    },
+    {
+      "id": "toa",
+      "name": "시즈키 토아",
+      "name_en": "Shizuki Toa",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "11-22",
+      "debut": "2026-10-17",
+      "profile": "https://stellive.me/toa",
+      "status": "active"
+    },
+    {
+      "id": "rang",
+      "name": "코가네 랑",
+      "name_en": "Cogane Rang",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "08-22",
+      "debut": "2026-10-17",
+      "profile": "https://stellive.me/rang",
+      "status": "active"
+    },
+    {
+      "id": "hiyori",
+      "name": "하나요 히요리",
+      "name_en": "Hanayo Hiyori",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "03-31",
+      "debut": "2026-10-18",
+      "profile": "https://stellive.me/hiyori",
+      "status": "active"
+    },
+    {
+      "id": "mary",
+      "name": "토키노 메리",
+      "name_en": "Tokino Mary",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "06-13",
+      "debut": "2026-10-18",
+      "profile": "https://stellive.me/mary",
+      "status": "active"
+    }
+  ],
+  "units": [
+    {
+      "id": "stellive",
+      "name": "스텔라이브 결성 기념일",
+      "short": "스텔라이브",
+      "date": "2022-12-28",
+      "note": "2022년 12월 28일 그룹 결성 (공식 2주년 공지 2024.12.28)"
+    },
+    {
+      "id": "gen1",
+      "name": "1기 데뷔 기념일",
+      "short": "1기",
+      "date": "2023-01-07",
+      "note": "2023년 1월 7일 아이리 칸나, 1월 8일 아야츠노 유니 데뷔 (당시 유닛명 Mystic)"
+    },
+    {
+      "id": "gen2",
+      "name": "2기 유니버스 데뷔 기념일",
+      "short": "2기 유니버스",
+      "date": "2023-06-10",
+      "note": "2023년 6월 10일 시라유키 히나·네네코 마시로, 6월 11일 아카네 리제·아라하시 타비 데뷔"
+    },
+    {
+      "id": "gen3",
+      "name": "3기 클리셰 데뷔 기념일",
+      "short": "3기 클리셰",
+      "date": "2024-05-18",
+      "note": "2024년 5월 18일 텐코 시부키·아오쿠모 린, 5월 19일 하나코 나나·유즈하 리코 데뷔"
+    },
+    {
+      "id": "everys",
+      "name": "에버리스(Everys) 재편 기념일",
+      "short": "에버리스",
+      "date": "2025-09-20",
+      "note": "2025년 9월 20일 사키하네 후야 편입 및 1기 유닛명 에버리스 개편 (2026.09.20 에버리스 1주년 공지)"
+    },
+    {
+      "id": "gen4",
+      "name": "4기 어비스 데뷔 기념일",
+      "short": "4기 어비스",
+      "date": "2026-10-17",
+      "note": "2026년 10월 17일 시즈키 토아·코가네 랑, 10월 18일 하나요 히요리·토키노 메리 데뷔"
+    }
+  ],
+  "events": [
+    {
+      "uid": "news-16341@stellive-calendar",
+      "title": "STELLA MODE:ON 팝업 온라인 판매",
+      "start": "2026-11-03T12:00:00+09:00",
+      "end": "2026-12-03T23:59:00+09:00",
+      "all_day": false,
+      "category": "GOODS",
+      "url": "https://stellive.me/news/16341",
+      "summary": "2026 STELLIVE POP-UP STELLA MODE:ON 온라인 판매 (2026.11.03 12:00 ~ 12.03 23:59)"
+    },
+    {
+      "uid": "news-16758@stellive-calendar",
+      "title": "2026 시즈키 토아 생일 한정 굿즈 예약 판매",
+      "start": "2026-11-22T19:00:00+09:00",
+      "end": "2026-12-22T23:59:00+09:00",
+      "all_day": false,
+      "category": "GOODS",
+      "url": "https://stellive.me/news/16758",
+      "summary": "2026 시즈키 토아 생일 한정 굿즈 예약 판매 (2026.11.22 19:00 ~ 12.22 23:59)"
+    },
+    {
+      "uid": "news-16917@stellive-calendar",
+      "title": "Our Little Christmas 크리스마스 기념 한정 굿즈 예약 판매",
+      "start": "2026-12-01T12:00:00+09:00",
+      "end": "2027-01-01T23:59:00+09:00",
+      "all_day": false,
+      "category": "GOODS",
+      "url": "https://stellive.me/news/16917",
+      "summary": "크리스마스 기념 한정 굿즈 예약 판매 (2026.12.01 12:00 ~ 2027.01.01 23:59)"
+    }
+  ],
+  "news": [
+    {
+      "title": "<Our Little Christmas> 크리스마스 기념 한정 굿즈 예약 판매 선안내",
+      "date": "2026.11.30",
+      "url": "https://stellive.me/news/16917",
+      "category": "GOODS"
+    },
+    {
+      "title": "2026 시즈키 토아 생일 한정 굿즈 예약 판매 오픈!",
+      "date": "2026.11.22",
+      "url": "https://stellive.me/news/16758",
+      "category": "GOODS"
+    },
+    {
+      "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 판매 안내 공지",
+      "date": "2026.11.03",
+      "url": "https://stellive.me/news/16341",
+      "category": "GOODS"
+    },
+    {
+      "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 오프라인 AS 안내",
+      "date": "2026.11.03",
+      "url": "https://stellive.me/news/16338",
+      "category": "OTHERS"
+    },
+    {
+      "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 종료 안내",
+      "date": "2026.11.01",
+      "url": "https://stellive.me/news/16285",
+      "category": "EVENT"
+    },
+    {
+      "title": "2026 아카네 리제 생일 한정 굿즈 판매 마감 임박 안내",
+      "date": "2026.11.01",
+      "url": "https://stellive.me/news/16270",
+      "category": "GOODS"
+    }
+  ],
+  "upcoming": [
+    {
+      "name": "시라유키 히나",
+      "kind": "생일",
+      "unit": "2기 유니버스",
+      "date": "2027-01-05",
+      "days": 35,
+      "url": "https://stellive.me/hina"
+    },
+    {
+      "name": "네네코 마시로",
+      "kind": "생일",
+      "unit": "2기 유니버스",
+      "date": "2027-02-22",
+      "days": 83,
+      "url": "https://stellive.me/mashiro"
+    },
+    {
+      "name": "텐코 시부키",
+      "kind": "생일",
+      "unit": "3기 클리셰",
+      "date": "2027-03-21",
+      "days": 110,
+      "url": "https://stellive.me/shibuki"
+    },
+    {
+      "name": "하나요 히요리",
+      "kind": "생일",
+      "unit": "4기 어비스",
+      "date": "2027-03-31",
+      "days": 120,
+      "url": "https://stellive.me/hiyori"
+    },
+    {
+      "name": "유즈하 리코",
+      "kind": "생일",
+      "unit": "3기 클리셰",
+      "date": "2027-04-13",
+      "days": 133,
+      "url": "https://stellive.me/riko"
+    },
+    {
+      "name": "아오쿠모 린",
+      "kind": "생일",
+      "unit": "3기 클리셰",
+      "date": "2027-05-03",
+      "days": 153,
+      "url": "https://stellive.me/rin"
+    }
+  ]
+};
+
+const BASE = DATA.baseUrl;
+const $ = (id) => document.getElementById(id);
+
+function icsUrl(file){ return BASE + "/" + file; }
+function webcalUrl(file){ return "webcal://" + BASE.replace(/^https?:\/\//, "") + "/" + file; }
+function googleUrl(file){ return "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(icsUrl(file)); }
+
+const ICON_APPLE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.42 2.2-1.26 3.02-.9.88-2.02 1.39-3.02 1.31-.11-1.1.42-2.24 1.22-3.02.86-.86 2.1-1.4 3.06-1.31zM20.9 17.2c-.5 1.16-.74 1.68-1.38 2.7-.9 1.42-2.16 3.2-3.73 3.21-1.39.01-1.75-.9-3.64-.89-1.89.01-2.29.9-3.68.89-1.57-.01-2.77-1.6-3.66-3.02C2.1 15.6 1.85 11.4 3.4 9.13c1.1-1.6 2.84-2.54 4.47-2.54 1.66 0 2.71.91 4.08.91 1.33 0 2.14-.91 4.06-.91 1.45 0 2.99.79 4.08 2.15-3.59 1.97-3.01 7.1.81 8.46z"/></svg>';
+const ICON_GOOGLE = '<svg viewBox="0 0 18 18" aria-hidden="true"><path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z"/><path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.7H.98v2.33A9 9 0 0 0 9 18z"/><path fill="#FBBC05" d="M3.97 10.72a5.4 5.4 0 0 1 0-3.44V4.95H.98a9 9 0 0 0 0 8.1l2.99-2.33z"/><path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.89 11.43 0 9 0A9 9 0 0 0 .98 4.95l2.99 2.33C4.68 5.16 6.66 3.58 9 3.58z"/></svg>';
+const ICON_COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></svg>';
+
+const EMOJI = { all: "🌌", anniversary: "🎂", events: "🛍️" };
+const ACCENT = { all: "#8b5cf6", anniversary: "#ff6ec7", events: "#46e0c0" };
+
+function renderCalendars(){
+  const grid = $("cal-grid");
+  grid.innerHTML = DATA.calendars.map((cal) => {
+    const count = cal.key === "all"
+      ? DATA.counts.birthdays + DATA.counts.anniversaries + DATA.counts.events
+      : cal.key === "anniversary"
+        ? DATA.counts.birthdays + DATA.counts.anniversaries
+        : DATA.counts.events;
+    return `
+      <article class="cal-card" style="--accent:${ACCENT[cal.key] || "#8b5cf6"}">
+        <div class="cal-emoji">${EMOJI[cal.key] || "✨"}</div>
+        <h3>${cal.title}</h3>
+        <p class="desc">${cal.desc}</p>
+        <p class="meta">${count}개 일정 · ${cal.file}</p>
+        <div class="btns">
+          <a class="btn btn-apple" href="${webcalUrl(cal.file)}">${ICON_APPLE}아이폰 캘린더</a>
+          <a class="btn btn-google" href="${googleUrl(cal.file)}" target="_blank" rel="noopener">${ICON_GOOGLE}구글 캘린더</a>
+          <button class="btn btn-copy" type="button" data-copy="${icsUrl(cal.file)}">${ICON_COPY}링크 복사</button>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+async function copyText(text){
+  try{
+    await navigator.clipboard.writeText(text);
+    return true;
+  }catch(e){
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try{ ok = document.execCommand("copy"); }catch(err){ ok = false; }
+    document.body.removeChild(area);
+    return ok;
+  }
+}
+
+document.addEventListener("click", async (event) => {
+  const button = event.target.closest("[data-copy]");
+  if(!button) return;
+  const ok = await copyText(button.dataset.copy);
+  const original = button.innerHTML;
+  button.classList.toggle("copied", ok);
+  button.innerHTML = ok ? "복사했어요!" : "복사 실패 · 길게 눌러 복사";
+  setTimeout(() => { button.innerHTML = original; button.classList.remove("copied"); }, 1800);
+});
+
+function todayKST(){
+  const now = new Date();
+  const kst = new Date(now.getTime() + (now.getTimezoneOffset() * 60000) + (9 * 3600000));
+  return new Date(kst.getFullYear(), kst.getMonth(), kst.getDate());
+}
+
+function nextOccurrence(month, day, today){
+  for(let year = today.getFullYear(); year <= today.getFullYear() + 1; year++){
+    const when = new Date(year, month - 1, day);
+    if(when >= today) return when;
+  }
+  return null;
+}
+
+function dLabel(days){ return days === 0 ? "오늘!" : "D-" + days; }
+
+function renderDday(){
+  const today = todayKST();
+  const items = [];
+  DATA.members.forEach((member) => {
+    const [m, d] = member.birthday.split("-").map(Number);
+    const when = nextOccurrence(m, d, today);
+    if(!when) return;
+    items.push({
+      title: member.name + " 생일",
+      sub: member.generation + " " + member.unit,
+      date: when,
+      days: Math.round((when - today) / 86400000),
+      kind: "생일",
+    });
+  });
+  DATA.units.forEach((unit) => {
+    const [y, m, d] = unit.date.split("-").map(Number);
+    const when = nextOccurrence(m, d, today);
+    if(!when) return;
+    items.push({
+      title: unit.name,
+      sub: "스텔라이브",
+      date: when,
+      days: Math.round((when - today) / 86400000),
+      kind: "기념일",
+    });
+  });
+  items.sort((a, b) => a.days - b.days);
+  const top = items.slice(0, 7);
+  $("dday-list").innerHTML = top.map((item) => `
+    <div class="dday ${item.days === 0 ? "today" : ""}">
+      <div class="num">${dLabel(item.days)}</div>
+      <div class="who">
+        <strong>${item.title}</strong>
+        <span>${item.kind} · ${item.sub}</span>
+      </div>
+      <div class="date">${item.date.getMonth() + 1}월 ${item.date.getDate()}일</div>
+    </div>`).join("");
+}
+
+function fmtPeriod(start, end){
+  const s = new Date(start), e = new Date(end);
+  const opt = (d) => `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")}`;
+  return opt(s) + " ~ " + opt(e);
+}
+
+function renderEvents(){
+  const today = todayKST();
+  const events = (DATA.events || []).slice().sort((a, b) => new Date(a.start) - new Date(b.start));
+  if(!events.length){
+    $("ev-list").innerHTML = '<div class="empty">지금은 진행 중인 굿즈·행사 일정이 없어요. 새 공지가 올라오면 자동으로 채워집니다.</div>';
+    return;
+  }
+  $("ev-list").innerHTML = events.map((ev) => {
+    const end = new Date(ev.end);
+    const daysLeft = Math.ceil((end - today) / 86400000);
+    const state = daysLeft <= 0 ? "오늘 마감" : daysLeft <= 3 ? "마감 임박" : "진행 중";
+    const chip = ev.category === "GOODS" ? "굿즈" : "행사";
+    return `
+      <a class="ev" href="${ev.url}" target="_blank" rel="noopener">
+        <span class="chip ${ev.category === "GOODS" ? "goods" : ""}">${chip}</span>
+        <span class="body">
+          <strong>${ev.title}</strong>
+          <span>${fmtPeriod(ev.start, ev.end)}</span>
+        </span>
+        <span class="state ${daysLeft <= 3 ? "soon" : ""}">${state}</span>
+      </a>`;
+  }).join("");
+}
+
+function renderNews(){
+  const items = DATA.news || [];
+  if(!items.length){
+    $("news-list").innerHTML = '<div class="empty">공지를 불러오지 못했어요.</div>';
+    return;
+  }
+  $("news-list").innerHTML = items.slice(0, 4).map((item) => `
+    <a class="news" href="${item.url}" target="_blank" rel="noopener">
+      <span class="t">${item.title}</span>
+      <span class="d">${item.date}</span>
+    </a>`).join("");
+}
+
+$("stat-members").textContent = DATA.counts.members;
+$("stat-birthdays").textContent = DATA.counts.birthdays;
+$("stat-anniv").textContent = DATA.counts.anniversaries;
+$("stat-events").textContent = DATA.counts.events;
+
+renderCalendars();
+renderDday();
+renderEvents();
+renderNews();
+</script>
+</body>
+</html>

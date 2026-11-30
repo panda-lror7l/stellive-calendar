@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+"""data/*.json 을 읽어 iCalendar(.ics) 3종과 구독 페이지(docs/index.html)를 만든다.
+
+    python scripts/generate_ics.py
+
+결과
+    docs/stellive-all.ics          생일·기념일 + 굿즈·행사
+    docs/stellive-anniversary.ics  생일·데뷔 기념일만
+    docs/stellive-events.ics       공지·굿즈·행사만
+    docs/index.html                원클릭 구독 페이지
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+DOCS = ROOT / "docs"
+KST = timezone(timedelta(hours=9))
+
+BASE_URL = "https://panda-lror7l.github.io/stellive-calendar"
+SITE_TITLE = "스텔라이브 캘린더"
+PRODID = "-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO"
+UID_DOMAIN = "stellive-calendar.panda-lror7l.github.io"
+
+BIRTHDAY_BASE_YEAR = 2020
+DISCLAIMER = "비공식 팬 제작 캘린더입니다. 스텔라이브 공식 서비스가 아닙니다."
+
+
+# ---------------------------------------------------------------- iCalendar
+
+
+def esc(value: str) -> str:
+    value = (value or "").replace("\\", "\\\\")
+    value = value.replace(";", "\\;").replace(",", "\\,")
+    value = value.replace("\r\n", "\n").replace("\n", "\\n")
+    return value
+
+
+def fold(line: str) -> str:
+    """RFC 5545: 한 줄은 75옥텟을 넘지 않게 접고, 이어지는 줄은 공백으로 시작한다.
+
+    가능하면 공백 자리에서 접어 원문이 읽히게 하고, 이스케이프(\\n) 중간은 자르지 않는다.
+    """
+    if len(line.encode("utf-8")) <= 75:
+        return line
+    parts: list[str] = []
+    rest = line
+    while len(rest.encode("utf-8")) > 75:
+        size = 0
+        cut = 0
+        for index, char in enumerate(rest):
+            char_size = len(char.encode("utf-8"))
+            if size + char_size > 75:
+                break
+            size += char_size
+            cut = index + 1
+        while cut > 1 and rest[cut - 1] == "\\":
+            cut -= 1
+        window = rest[:cut]
+        space = window.rfind(" ")
+        if space >= max(10, cut - 30):
+            cut = space
+        if cut <= 0:
+            cut = 1
+        parts.append(rest[:cut])
+        rest = " " + rest[cut:]
+    parts.append(rest)
+    return "\r\n".join(parts)
+
+
+def stamp(dt: datetime) -> str:
+    return dt.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+
+def date_line(name: str, value: date, params: str = "VALUE=DATE") -> str:
+    return f"{name};{params}:{value.strftime('%Y%m%d')}" if params else f"{name}:{value.strftime('%Y%m%d')}"
+
+
+def event_block(
+    uid: str,
+    summary: str,
+    description: str,
+    categories: str,
+    dtstamp: str,
+    dtstart: str,
+    dtend: str,
+    rrule: str | None = None,
+    url: str | None = None,
+) -> list[str]:
+    lines = [
+        "BEGIN:VEVENT",
+        f"UID:{uid}",
+        f"DTSTAMP:{dtstamp}",
+        dtstart,
+        dtend,
+    ]
+    if rrule:
+        lines.append(f"RRULE:{rrule}")
+    lines += [
+        f"SUMMARY:{esc(summary)}",
+        f"DESCRIPTION:{esc(description)}",
+        f"CATEGORIES:{esc(categories)}",
+        "TRANSP:TRANSPARENT",
+    ]
+    if url:
+        lines.append(f"URL:{url}")
+    lines.append("END:VEVENT")
+    return lines
+
+
+def calendar(name: str, description: str, blocks: list[str]) -> str:
+    header = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        f"PRODID:{PRODID}",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        f"X-WR-CALNAME:{esc(name)}",
+        f"X-WR-CALDESC:{esc(description)}",
+        "X-WR-TIMEZONE:Asia/Seoul",
+        "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
+        "X-PUBLISHED-TTL:PT12H",
+        "BEGIN:VTIMEZONE",
+        "TZID:Asia/Seoul",
+        "X-LIC-LOCATION:Asia/Seoul",
+        "BEGIN:STANDARD",
+        "DTSTART:19700101T000000",
+        "TZOFFSETFROM:+0900",
+        "TZOFFSETTO:+0900",
+        "TZNAME:KST",
+        "END:STANDARD",
+        "END:VTIMEZONE",
+    ]
+    body = header + blocks + ["END:VCALENDAR"]
+    return "\r\n".join(fold(line) if line.startswith(("SUMMARY", "DESCRIPTION", "X-WR-CALDESC", "X-WR-CALNAME")) else line for line in body) + "\r\n"
+
+
+def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
+    blocks: list[str] = []
+    for member in anniversaries["members"]:
+        if member.get("status") == "graduated":
+            continue
+        month, day = (int(part) for part in member["birthday"].split("-"))
+        start = date(BIRTHDAY_BASE_YEAR, month, day)
+        end = start + timedelta(days=1)
+        description = (
+            f"{member['name']} ({member['generation']} {member['unit']}) 생일\n"
+            f"데뷔: {member['debut']}\n"
+            f"공식 프로필: {member['profile']}\n{DISCLAIMER}"
+        )
+        blocks += event_block(
+            uid=f"birthday-{member['id']}@{UID_DOMAIN}",
+            summary=f"🎂 {member['name']} 생일",
+            description=description,
+            categories="생일",
+            dtstamp=dtstamp,
+            dtstart=date_line("DTSTART", start),
+            dtend=date_line("DTEND", end),
+            rrule="FREQ=YEARLY",
+            url=member["profile"],
+        )
+
+    for unit in anniversaries["units"]:
+        start = date.fromisoformat(unit["date"])
+        description = f"{unit['name']} ({unit['date']})\n{unit.get('note', '')}\n{DISCLAIMER}"
+        blocks += event_block(
+            uid=f"anniversary-{unit['id']}@{UID_DOMAIN}",
+            summary=f"✨ {unit['name']}",
+            description=description,
+            categories="기념일",
+            dtstamp=dtstamp,
+            dtstart=date_line("DTSTART", start),
+            dtend=date_line("DTEND", start + timedelta(days=1)),
+            rrule="FREQ=YEARLY",
+            url="https://stellive.me/talents",
+        )
+    return blocks
+
+
+def parse_dt(value: str) -> datetime:
+    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=KST)
+    return parsed.astimezone(KST)
+
+
+def event_blocks(events: list[dict], dtstamp: str) -> list[str]:
+    blocks: list[str] = []
+    for event in events:
+        start = parse_dt(event["start"])
+        end = parse_dt(event["end"])
+        category = event.get("category", "EVENT")
+        icon = {"GOODS": "🛍️", "EVENT": "📢", "MUSIC": "🎵", "CONTENTS": "🎬"}.get(category, "📢")
+        label = {"GOODS": "굿즈·판매", "EVENT": "행사·공지", "MUSIC": "음악", "CONTENTS": "콘텐츠"}.get(category, "공지")
+        description = (
+            f"{event['title']}\n"
+            f"기간: {start:%Y.%m.%d %H:%M} ~ {end:%Y.%m.%d %H:%M} (KST)\n"
+            f"공지: {event.get('url', '')}\n{DISCLAIMER}"
+        )
+        blocks += event_block(
+            uid=event["uid"],
+            summary=f"{icon} {event['title']}",
+            description=description,
+            categories=label,
+            dtstamp=dtstamp,
+            dtstart=f"DTSTART;TZID=Asia/Seoul:{start:%Y%m%dT%H%M%S}",
+            dtend=f"DTEND;TZID=Asia/Seoul:{end:%Y%m%dT%H%M%S}",
+            url=event.get("url"),
+        )
+    return blocks
+
+
+# ---------------------------------------------------------------- 웹페이지
+
+
+def upcoming_birthdays(members: list[dict], today: date, limit: int = 6) -> list[dict]:
+    items = []
+    for member in members:
+        if member.get("status") == "graduated":
+            continue
+        month, day = (int(part) for part in member["birthday"].split("-"))
+        for year in (today.year, today.year + 1):
+            try:
+                when = date(year, month, day)
+            except ValueError:
+                continue
+            if when >= today:
+                items.append(
+                    {
+                        "name": member["name"],
+                        "kind": "생일",
+                        "unit": f"{member['generation']} {member['unit']}",
+                        "date": when.isoformat(),
+                        "days": (when - today).days,
+                        "url": member["profile"],
+                    }
+                )
+                break
+    items.sort(key=lambda item: item["days"])
+    return items[:limit]
+
+
+def render_page(payload: dict, template: str, generated_at: datetime) -> str:
+    data_json = json.dumps(payload, ensure_ascii=False, indent=2)
+    html_text = template
+    html_text = html_text.replace("__DATA_JSON__", data_json)
+    html_text = html_text.replace("__UPDATED__", f"{generated_at:%Y.%m.%d %H:%M} KST")
+    return html_text
+
+
+def load_json(path: Path, fallback):
+    try:
+        with path.open(encoding="utf-8") as handle:
+            return json.load(handle)
+    except (OSError, json.JSONDecodeError):
+        return fallback
+
+
+def main() -> int:
+    now = datetime.now(KST)
+    DOCS.mkdir(exist_ok=True)
+
+    anniversaries = load_json(DATA / "anniversaries.json", {"units": [], "members": []})
+    events_payload = load_json(DATA / "events.json", {"events": []})
+    news_payload = load_json(DATA / "news.json", {"items": []})
+    events = events_payload.get("events", [])
+
+    # 자료가 실제로 바뀔 때만 결과물이 바뀌도록, 생성 시각은 data/events.json 의
+    # generated 값을 따른다(같은 자료로 다시 돌려도 파일이 달라지지 않음).
+    generated_at = now
+    raw_generated = events_payload.get("generated")
+    if raw_generated:
+        try:
+            generated_at = datetime.fromisoformat(raw_generated)
+            if generated_at.tzinfo is None:
+                generated_at = generated_at.replace(tzinfo=KST)
+        except ValueError:
+            generated_at = now
+    dtstamp = stamp(generated_at)
+
+    birthdays = anniversary_blocks(anniversaries, dtstamp)
+    event_list = event_blocks(events, dtstamp)
+
+    files = {
+        "stellive-all.ics": calendar(
+            "스텔라이브 전체 캘린더",
+            "스텔라이브 멤버 생일·데뷔 기념일과 공지·굿즈 일정. " + DISCLAIMER,
+            birthdays + event_list,
+        ),
+        "stellive-anniversary.ics": calendar(
+            "스텔라이브 생일·기념일",
+            "스텔라이브 멤버 생일과 데뷔 기념일. " + DISCLAIMER,
+            birthdays,
+        ),
+        "stellive-events.ics": calendar(
+            "스텔라이브 굿즈·행사",
+            "스텔라이브 공지 기반 굿즈 판매·행사 일정. " + DISCLAIMER,
+            event_list,
+        ),
+    }
+    for name, content in files.items():
+        (DOCS / name).write_text(content, encoding="utf-8", newline="")
+        print(f"docs/{name} · {len(content.encode('utf-8')):,} bytes")
+
+    active_members = [m for m in anniversaries["members"] if m.get("status") != "graduated"]
+    payload = {
+        "updated": generated_at.isoformat(timespec="seconds"),
+        "baseUrl": BASE_URL,
+        "siteTitle": SITE_TITLE,
+        "disclaimer": DISCLAIMER,
+        "counts": {
+            "members": len(active_members),
+            "birthdays": len(active_members),
+            "anniversaries": len(anniversaries["units"]),
+            "events": len(events),
+        },
+        "calendars": [
+            {
+                "key": "all",
+                "title": "전체 캘린더",
+                "desc": "생일·기념일 + 굿즈·행사 전부",
+                "file": "stellive-all.ics",
+            },
+            {
+                "key": "anniversary",
+                "title": "생일 · 기념일",
+                "desc": "멤버 생일과 데뷔 기념일만",
+                "file": "stellive-anniversary.ics",
+            },
+            {
+                "key": "events",
+                "title": "굿즈 · 행사",
+                "desc": "공지에 올라온 판매·행사 기간만",
+                "file": "stellive-events.ics",
+            },
+        ],
+        "members": active_members,
+        "units": anniversaries["units"],
+        "events": events,
+        "news": news_payload.get("items", []),
+        "upcoming": upcoming_birthdays(anniversaries["members"], generated_at.date(), 6),
+    }
+
+    template = (ROOT / "scripts" / "template_index.html").read_text(encoding="utf-8")
+    page = render_page(payload, template, generated_at)
+    (DOCS / "index.html").write_text(page, encoding="utf-8")
+    print(f"docs/index.html · {len(page.encode('utf-8')):,} bytes")
+
+    # .nojekyll : GitHub Pages 가 파일을 그대로 서빙하도록
+    (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

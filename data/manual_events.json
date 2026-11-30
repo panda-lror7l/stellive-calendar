@@ -1,0 +1,4 @@
+{
+  "_note": "손으로 넣는 일정. 여기에 추가한 항목은 매일 자동 갱신에서도 지워지지 않고 그대로 합쳐집니다. start/end 는 'YYYY-MM-DDTHH:MM:SS+09:00' 형식, 하루 종일 일정은 all_day=true 와 'YYYY-MM-DD' 형식.",
+  "events": []
+}

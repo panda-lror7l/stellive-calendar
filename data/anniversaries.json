@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "스텔라이브 멤버 생일 · 데뷔 기념일",
+    "updated": "2026-12-01",
+    "note": "생일은 stellive.me 공식 멤버 프로필(2026-12-01 확인) 기준, 데뷔일은 공식 공지와 위키(한국어 위키백과·나무위키) 교차 확인. 졸업 멤버는 캘린더에서 제외(status=graduated).",
+    "sources": [
+      "https://stellive.me/talents",
+      "https://ko.wikipedia.org/wiki/스텔라이브",
+      "https://stellive.me/news"
+    ]
+  },
+  "units": [
+    {
+      "id": "stellive",
+      "name": "스텔라이브 결성 기념일",
+      "short": "스텔라이브",
+      "date": "2022-12-28",
+      "note": "2022년 12월 28일 그룹 결성 (공식 2주년 공지 2024.12.28)"
+    },
+    {
+      "id": "gen1",
+      "name": "1기 데뷔 기념일",
+      "short": "1기",
+      "date": "2023-01-07",
+      "note": "2023년 1월 7일 아이리 칸나, 1월 8일 아야츠노 유니 데뷔 (당시 유닛명 Mystic)"
+    },
+    {
+      "id": "gen2",
+      "name": "2기 유니버스 데뷔 기념일",
+      "short": "2기 유니버스",
+      "date": "2023-06-10",
+      "note": "2023년 6월 10일 시라유키 히나·네네코 마시로, 6월 11일 아카네 리제·아라하시 타비 데뷔"
+    },
+    {
+      "id": "gen3",
+      "name": "3기 클리셰 데뷔 기념일",
+      "short": "3기 클리셰",
+      "date": "2024-05-18",
+      "note": "2024년 5월 18일 텐코 시부키·아오쿠모 린, 5월 19일 하나코 나나·유즈하 리코 데뷔"
+    },
+    {
+      "id": "everys",
+      "name": "에버리스(Everys) 재편 기념일",
+      "short": "에버리스",
+      "date": "2025-09-20",
+      "note": "2025년 9월 20일 사키하네 후야 편입 및 1기 유닛명 에버리스 개편 (2026.09.20 에버리스 1주년 공지)"
+    },
+    {
+      "id": "gen4",
+      "name": "4기 어비스 데뷔 기념일",
+      "short": "4기 어비스",
+      "date": "2026-10-17",
+      "note": "2026년 10월 17일 시즈키 토아·코가네 랑, 10월 18일 하나요 히요리·토키노 메리 데뷔"
+    }
+  ],
+  "members": [
+    {
+      "id": "yuni",
+      "name": "아야츠노 유니",
+      "name_en": "Ayatsuno Yuni",
+      "unit": "에버리스",
+      "generation": "1기",
+      "birthday": "05-21",
+      "debut": "2023-01-08",
+      "profile": "https://stellive.me/yuni",
+      "status": "active"
+    },
+    {
+      "id": "huya",
+      "name": "사키하네 후야",
+      "name_en": "Sakihane Huya",
+      "unit": "에버리스",
+      "generation": "1기",
+      "birthday": "07-07",
+      "debut": "2025-09-20",
+      "profile": "https://stellive.me/huya",
+      "status": "active",
+      "note": "1기생 편입생"
+    },
+    {
+      "id": "hina",
+      "name": "시라유키 히나",
+      "name_en": "Shirayuki Hina",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "01-05",
+      "debut": "2023-06-10",
+      "profile": "https://stellive.me/hina",
+      "status": "active"
+    },
+    {
+      "id": "mashiro",
+      "name": "네네코 마시로",
+      "name_en": "Neneko Mashiro",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "02-22",
+      "debut": "2023-06-10",
+      "profile": "https://stellive.me/mashiro",
+      "status": "active"
+    },
+    {
+      "id": "lize",
+      "name": "아카네 리제",
+      "name_en": "Akane Lize",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "10-01",
+      "debut": "2023-06-11",
+      "profile": "https://stellive.me/lize",
+      "status": "active"
+    },
+    {
+      "id": "tabi",
+      "name": "아라하시 타비",
+      "name_en": "Arahashi Tabi",
+      "unit": "유니버스",
+      "generation": "2기",
+      "birthday": "09-07",
+      "debut": "2023-06-11",
+      "profile": "https://stellive.me/tabi",
+      "status": "active"
+    },
+    {
+      "id": "shibuki",
+      "name": "텐코 시부키",
+      "name_en": "Tenko Shibuki",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "03-21",
+      "debut": "2024-05-18",
+      "profile": "https://stellive.me/shibuki",
+      "status": "active"
+    },
+    {
+      "id": "rin",
+      "name": "아오쿠모 린",
+      "name_en": "Aokumo Rin",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "05-03",
+      "debut": "2024-05-18",
+      "profile": "https://stellive.me/rin",
+      "status": "active"
+    },
+    {
+      "id": "nana",
+      "name": "하나코 나나",
+      "name_en": "Hanako Nana",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "08-07",
+      "debut": "2024-05-19",
+      "profile": "https://stellive.me/nana",
+      "status": "active"
+    },
+    {
+      "id": "riko",
+      "name": "유즈하 리코",
+      "name_en": "Yuzuha Riko",
+      "unit": "클리셰",
+      "generation": "3기",
+      "birthday": "04-13",
+      "debut": "2024-05-19",
+      "profile": "https://stellive.me/riko",
+      "status": "active"
+    },
+    {
+      "id": "toa",
+      "name": "시즈키 토아",
+      "name_en": "Shizuki Toa",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "11-22",
+      "debut": "2026-10-17",
+      "profile": "https://stellive.me/toa",
+      "status": "active"
+    },
+    {
+      "id": "rang",
+      "name": "코가네 랑",
+      "name_en": "Cogane Rang",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "08-22",
+      "debut": "2026-10-17",
+      "profile": "https://stellive.me/rang",
+      "status": "active"
+    },
+    {
+      "id": "hiyori",
+      "name": "하나요 히요리",
+      "name_en": "Hanayo Hiyori",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "03-31",
+      "debut": "2026-10-18",
+      "profile": "https://stellive.me/hiyori",
+      "status": "active"
+    },
+    {
+      "id": "mary",
+      "name": "토키노 메리",
+      "name_en": "Tokino Mary",
+      "unit": "어비스",
+      "generation": "4기",
+      "birthday": "06-13",
+      "debut": "2026-10-18",
+      "profile": "https://stellive.me/mary",
+      "status": "active"
+    },
+    {
+      "id": "kanna",
+      "name": "아이리 칸나",
+      "name_en": "Airi Kanna",
+      "unit": "미스틱",
+      "generation": "1기",
+      "birthday": "12-02",
+      "debut": "2023-01-07",
+      "profile": "https://stellive.me/graduation",
+      "status": "graduated",
+      "note": "2024년 12월 2일 졸업"
+    }
+  ]
+}
