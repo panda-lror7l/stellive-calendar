@@ -203,6 +203,46 @@
   .how h3{margin:0 0 8px; font-size:14px}
   .how ol{margin:0; padding-left:18px; color:var(--muted); font-size:12.8px; line-height:1.75}
   .how li::marker{color:var(--violet)}
+  .how .tip{
+    margin:12px 0 0; padding-top:11px; border-top:1px dashed rgba(255,255,255,.10);
+    color:var(--dim); font-size:12px; line-height:1.7;
+  }
+  .how .tip b{color:#c5cdf0; font-weight:650}
+
+  /* 안내 띠 */
+  .notice{
+    display:flex; flex-wrap:wrap; gap:6px 12px; align-items:baseline; justify-content:center;
+    margin-top:26px; padding:13px 18px; border-radius:14px;
+    border:1px solid rgba(255,209,102,.28); background:rgba(255,209,102,.07);
+    font-size:12.5px; color:#f0dfb4; text-align:center; line-height:1.55;
+  }
+  .notice strong{color:#ffe9b8; font-weight:700}
+
+  /* 소개 */
+  .features{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+  .feature{
+    padding:18px; border-radius:16px; border:1px solid var(--line); background:var(--card);
+  }
+  .feature .ico{font-size:22px; line-height:1}
+  .feature h3{margin:10px 0 6px; font-size:14.5px; letter-spacing:-.01em}
+  .feature p{margin:0; color:var(--muted); font-size:12.8px; line-height:1.7}
+
+  /* FAQ */
+  .faq{display:grid; gap:8px; margin-top:18px}
+  .faq details{
+    border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.03);
+    padding:0 16px;
+  }
+  .faq summary{
+    cursor:pointer; padding:13px 0; font-size:13.5px; font-weight:650; letter-spacing:-.01em;
+    list-style:none; display:flex; align-items:center; gap:8px;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"+"; color:var(--violet); font-weight:700; transition:transform .15s ease}
+  .faq details[open] summary::before{content:"–"}
+  .faq details p{margin:0 0 14px; color:var(--muted); font-size:12.9px; line-height:1.75}
+  .faq details p b{color:#d9def7}
+  .faq details a{color:#a9b6ff}
 
   footer{margin-top:56px; padding-top:22px; border-top:1px solid var(--line); color:var(--dim); font-size:12px; text-align:center}
   footer .disc{
@@ -217,6 +257,7 @@
   @media (max-width:820px){
     .cal-grid{grid-template-columns:1fr}
     .howto{grid-template-columns:1fr}
+    .features{grid-template-columns:1fr}
   }
   @media (max-width:520px){
     .wrap{padding:0 16px 56px}
@@ -245,7 +286,36 @@
     </div>
   </header>
 
+  <div class="notice">
+    <strong>비공식 팬 제작 캘린더</strong>
+    <span>스텔라이브 공식 서비스가 아닙니다. 공식 사이트 공지를 그대로 옮겨 담고, 날짜가 바뀌면 하루 안에 반영합니다.</span>
+  </div>
+
   <main>
+    <section id="about">
+      <div class="sec-head">
+        <h2>이 캘린더는요</h2>
+        <p>한 번 구독하면 알아서 채워져요</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">🎂</div>
+          <h3>생일 · 데뷔 기념일</h3>
+          <p>활동 중인 멤버 14명의 생일과 1~4기 데뷔일, 스텔라이브 결성일. 공식 프로필에서 확인한 날짜만 넣었고 매년 반복됩니다.</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🛍️</div>
+          <h3>굿즈 · 행사 일정</h3>
+          <p>stellive.me 공지에 <b>기간</b>이 적힌 일정만 담습니다. 생일 한정 굿즈, 시즌 굿즈, 팝업스토어 온라인 판매처럼 놓치기 쉬운 것들.</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🔄</div>
+          <h3>매일 아침 자동 갱신</h3>
+          <p>매일 오전 9시(한국 시간)에 공지를 다시 확인합니다. 구독해 두면 새 공지가 알아서 들어와요.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="calendars">
       <div class="sec-head">
         <h2>캘린더 구독하기</h2>
@@ -279,32 +349,65 @@
     </section>
 
     <section id="howto">
-      <div class="sec-head"><h2>구독 방법</h2></div>
+      <div class="sec-head">
+        <h2>구독 방법</h2>
+        <p>기기별로 3단계</p>
+      </div>
       <div class="howto">
         <div class="how">
-          <h3>아이폰 · 아이패드</h3>
+          <h3>🍎 아이폰 · 아이패드</h3>
           <ol>
-            <li>위의 <b>아이폰 캘린더</b> 버튼을 누릅니다.</li>
-            <li>“캘린더 구독” 화면에서 <b>구독</b>을 누릅니다.</li>
-            <li>캘린더 앱의 캘린더 목록에서 켜면 끝.</li>
+            <li>이 페이지를 <b>사파리</b>로 엽니다 (카톡·인스타 안의 브라우저에서는 열리지 않을 수 있어요).</li>
+            <li>위 카드에서 <b>아이폰 캘린더</b> 버튼을 누릅니다.</li>
+            <li>“캘린더 구독” 화면에서 <b>구독</b>을 누르고 이름을 확인한 뒤 <b>저장</b>.</li>
           </ol>
+          <p class="tip">구독한 캘린더는 캘린더 앱 아래쪽 <b>캘린더</b> 목록에서 체크해야 보입니다. 새로고침 주기는 설정 → 캘린더 → 계정 → <b>구독한 캘린더</b>에서 바꿀 수 있어요.</p>
         </div>
         <div class="how">
-          <h3>구글 캘린더</h3>
+          <h3>📅 구글 캘린더</h3>
           <ol>
-            <li><b>구글 캘린더</b> 버튼을 누릅니다.</li>
-            <li>구글 계정으로 로그인되어 있으면 바로 추가됩니다.</li>
-            <li>안 되면 <b>링크 복사</b> 후 구글 캘린더 → 다른 캘린더 → URL로 추가.</li>
+            <li>위 카드에서 <b>구글 캘린더</b> 버튼을 누릅니다.</li>
+            <li>로그인되어 있으면 캘린더가 바로 추가됩니다.</li>
+            <li>“URL을 확인하세요” 오류가 뜨면 카드 아래 <b>URL로 추가</b>를 누르세요. 주소가 복사된 상태로 구글 캘린더 설정이 열리니 붙여넣고 <b>캘린더 추가</b>만 누르면 됩니다.</li>
           </ol>
+          <p class="tip">구글은 구독 캘린더를 12~24시간 간격으로 가져갑니다. 추가 직후에는 일정이 조금 늦게 보일 수 있어요. 새 캘린더는 왼쪽 <b>다른 캘린더</b> 목록에 생깁니다.</p>
         </div>
         <div class="how">
-          <h3>안드로이드 · PC</h3>
+          <h3>🤖 안드로이드 · PC · 아웃룩</h3>
           <ol>
-            <li><b>링크 복사</b>로 주소를 복사합니다.</li>
-            <li>캘린더 앱에서 “인터넷 캘린더 추가”에 붙여넣습니다.</li>
-            <li>구글 캘린더 웹에서 URL로 추가해도 됩니다.</li>
+            <li>카드에서 <b>링크 복사</b>를 누릅니다.</li>
+            <li>구글 캘린더 웹이라면 왼쪽 <b>다른 캘린더 +</b> → <b>URL로 추가</b>를 선택합니다.</li>
+            <li>복사한 주소를 붙여넣고 <b>캘린더 추가</b>를 누릅니다.</li>
           </ol>
+          <p class="tip">삼성 캘린더는 캘린더 → <b>캘린더 추가</b> → <b>인터넷 캘린더</b>, 아웃룩은 캘린더 → <b>캘린더 추가</b> → <b>웹에서 구독</b>에 같은 주소를 넣으면 됩니다.</p>
         </div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>구독했는데 일정이 하나도 안 보여요</summary>
+          <p>대부분 캘린더가 꺼져 있어서입니다. 아이폰은 캘린더 앱 아래쪽 <b>캘린더</b> 목록, 구글은 왼쪽 <b>다른 캘린더</b> 목록에서 새로 추가된 캘린더를 체크해 주세요. 그래도 안 보이면 앱을 껐다 켜거나, 구독을 지우고 다시 추가해 보세요.</p>
+        </details>
+        <details>
+          <summary>업데이트는 언제 되나요?</summary>
+          <p>이 페이지와 <b>.ics 파일</b>은 매일 오전 9시(한국 시간)에 자동으로 새로 만들어집니다. 다만 캘린더 앱이 그 파일을 다시 가져가는 주기는 앱마다 달라서, 아이폰은 몇 시간, 구글은 보통 12~24시간 안에 반영됩니다. 굿즈 공지가 올라온 당일 바로 보이지 않을 수 있어요.</p>
+        </details>
+        <details>
+          <summary>알림(알람)도 오나요?</summary>
+          <p>기본은 <b>알림 없음</b>입니다. 하루 종일 일정으로만 표시되고, 원하면 캘린더 앱에서 그 일정을 열어 알림을 직접 추가할 수 있습니다. 매일 알림이 오는 걸 원하지 않아 일부러 비워 두었어요.</p>
+        </details>
+        <details>
+          <summary>날짜가 틀린 것 같은데요</summary>
+          <p>생일은 <b>stellive.me 공식 멤버 프로필</b>, 데뷔일은 공식 공지와 위키를 대조해 넣었습니다. 그래도 오류가 있으면 <a href="https://github.com/panda-lror7l/stellive-calendar/issues" target="_blank" rel="noopener">GitHub 이슈</a>로 알려 주세요. 확인해서 고치겠습니다.</p>
+        </details>
+        <details>
+          <summary>졸업한 멤버는 왜 없나요?</summary>
+          <p>지금은 활동 중인 멤버만 담았습니다. 졸업한 아이리 칸나(2024년 12월 2일 졸업)는 캘린더에서 빠져 있습니다.</p>
+        </details>
+        <details>
+          <summary>만든 사람이 스텔라이브 관계자인가요?</summary>
+          <p>아니요. <b>팬이 개인적으로 만든 비공식 캘린더</b>이고, 스텔라이브 공식 서비스가 아닙니다. 일정의 원문은 항상 <a href="https://stellive.me/news" target="_blank" rel="noopener">stellive.me 공지</a>를 확인해 주세요.</p>
+        </details>
       </div>
     </section>
   </main>
