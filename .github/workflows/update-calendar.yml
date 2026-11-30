@@ -1,0 +1,47 @@
+name: 캘린더 자동 업데이트
+
+on:
+  schedule:
+    # 매일 00:00 UTC = 09:00 KST
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 받기
+        uses: actions/checkout@v4
+
+      - name: 파이썬 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: stellive.me/news 확인
+        run: python3 scripts/update_events.py
+
+      - name: 캘린더(.ics)와 페이지 생성
+        run: python3 scripts/generate_ics.py
+
+      - name: 테스트
+        run: python3 -m unittest discover -s tests -v
+
+      - name: 바뀐 내용 커밋
+        run: |
+          if [ -z "$(git status --porcelain docs data)" ]; then
+            echo "바뀐 내용이 없습니다."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data
+          git commit -m "chore: 캘린더 자동 갱신 $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push
