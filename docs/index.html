@@ -684,6 +684,9 @@ const ICON_COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const EMOJI = { all: "🌌", anniversary: "🎂", events: "🛍️" };
 const ACCENT = { all: "#8b5cf6", anniversary: "#ff6ec7", events: "#46e0c0" };
 
+const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+function esc(value){ return String(value == null ? "" : value).replace(/[&<>"']/g, (c) => ESCAPES[c]); }
+
 function renderCalendars(){
   const grid = $("cal-grid");
   grid.innerHTML = DATA.calendars.map((cal) => {
@@ -695,9 +698,9 @@ function renderCalendars(){
     return `
       <article class="cal-card" style="--accent:${ACCENT[cal.key] || "#8b5cf6"}">
         <div class="cal-emoji">${EMOJI[cal.key] || "✨"}</div>
-        <h3>${cal.title}</h3>
-        <p class="desc">${cal.desc}</p>
-        <p class="meta">${count}개 일정 · ${cal.file}</p>
+        <h3>${esc(cal.title)}</h3>
+        <p class="desc">${esc(cal.desc)}</p>
+        <p class="meta">${count}개 일정 · ${esc(cal.file)}</p>
         <div class="btns">
           <a class="btn btn-apple" href="${webcalUrl(cal.file)}">${ICON_APPLE}아이폰 캘린더</a>
           <a class="btn btn-google" href="${googleUrl(cal.file)}" target="_blank" rel="noopener">${ICON_GOOGLE}구글 캘린더</a>
@@ -785,8 +788,8 @@ function renderDday(){
     <div class="dday ${item.days === 0 ? "today" : ""}">
       <div class="num">${dLabel(item.days)}</div>
       <div class="who">
-        <strong>${item.title}</strong>
-        <span>${item.kind} · ${item.sub}</span>
+        <strong>${esc(item.title)}</strong>
+        <span>${esc(item.kind)} · ${esc(item.sub)}</span>
       </div>
       <div class="date">${item.date.getMonth() + 1}월 ${item.date.getDate()}일</div>
     </div>`).join("");
@@ -811,11 +814,11 @@ function renderEvents(){
     const state = daysLeft <= 0 ? "오늘 마감" : daysLeft <= 3 ? "마감 임박" : "진행 중";
     const chip = ev.category === "GOODS" ? "굿즈" : "행사";
     return `
-      <a class="ev" href="${ev.url}" target="_blank" rel="noopener">
+      <a class="ev" href="${esc(ev.url)}" target="_blank" rel="noopener">
         <span class="chip ${ev.category === "GOODS" ? "goods" : ""}">${chip}</span>
         <span class="body">
-          <strong>${ev.title}</strong>
-          <span>${fmtPeriod(ev.start, ev.end)}</span>
+          <strong>${esc(ev.title)}</strong>
+          <span>${esc(fmtPeriod(ev.start, ev.end))}</span>
         </span>
         <span class="state ${daysLeft <= 3 ? "soon" : ""}">${state}</span>
       </a>`;
@@ -829,9 +832,9 @@ function renderNews(){
     return;
   }
   $("news-list").innerHTML = items.slice(0, 4).map((item) => `
-    <a class="news" href="${item.url}" target="_blank" rel="noopener">
-      <span class="t">${item.title}</span>
-      <span class="d">${item.date}</span>
+    <a class="news" href="${esc(item.url)}" target="_blank" rel="noopener">
+      <span class="t">${esc(item.title)}</span>
+      <span class="d">${esc(item.date)}</span>
     </a>`).join("");
 }
 
