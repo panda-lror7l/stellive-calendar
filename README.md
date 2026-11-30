@@ -16,8 +16,9 @@
 | 굿즈 · 행사만 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-events.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-events.ics) | `stellive-events.ics` |
 
 - **아이폰**: 위 링크를 누르면 캘린더 앱이 열리고 "구독"을 누르면 끝. (Safari에서 열어 주세요)
-- **구글 캘린더**: 버튼을 눌러 로그인 후 추가. 안 되면 `.ics` 주소를 복사해
-  구글 캘린더 → 다른 캘린더 옆 `+` → **URL로 추가**에 붙여넣으면 됩니다.
+- **구글 캘린더**: 버튼을 눌러 로그인 후 추가. 구글 쪽에서 “URL을 확인하세요” 오류가 뜨면(새로 만든 공개
+  피드에서 가끔 발생) 카드 아래 **URL로 추가** 를 누르세요. 주소가 복사된 채 구글 캘린더의
+  *다른 캘린더 → URL로 추가* 화면이 열리니 붙여넣고 **캘린더 추가**만 누르면 됩니다.
 - **안드로이드/PC**: `.ics` 주소를 캘린더 앱의 "인터넷 캘린더"에 등록하면 됩니다.
 
 ## 담긴 내용

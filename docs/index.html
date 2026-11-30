@@ -140,6 +140,11 @@
   .btn-copy{background:rgba(255,255,255,.06); color:#dde3ff; border-color:rgba(255,255,255,.16)}
   .btn-copy:hover{background:rgba(255,255,255,.11)}
   .btn-copy.copied{background:rgba(70,224,192,.16); border-color:rgba(70,224,192,.5); color:#9df3e3}
+  .alt-link{
+    display:inline-block; margin-top:10px; font-size:11.5px; color:var(--dim);
+    text-decoration:none; border-bottom:1px dotted rgba(255,255,255,.22); align-self:center;
+  }
+  .alt-link:hover{color:#b9c2ea}
 
   /* D-day */
   .dday-list{display:grid; gap:10px}
@@ -706,6 +711,7 @@ function renderCalendars(){
           <a class="btn btn-google" href="${googleUrl(cal.file)}" target="_blank" rel="noopener">${ICON_GOOGLE}구글 캘린더</a>
           <button class="btn btn-copy" type="button" data-copy="${icsUrl(cal.file)}">${ICON_COPY}링크 복사</button>
         </div>
+        <a class="alt-link" href="https://calendar.google.com/calendar/r/settings/addbyurl" target="_blank" rel="noopener" data-copy-first="${icsUrl(cal.file)}">구글에서 “URL을 확인하세요”가 뜨면 · URL로 추가 ↗</a>
       </article>`;
   }).join("");
 }
@@ -732,11 +738,23 @@ async function copyText(text){
 document.addEventListener("click", async (event) => {
   const button = event.target.closest("[data-copy]");
   if(!button) return;
+  event.preventDefault();
+  await copyAndTell(button);
+});
+
+async function copyAndTell(button){
   const ok = await copyText(button.dataset.copy);
   const original = button.innerHTML;
   button.classList.toggle("copied", ok);
   button.innerHTML = ok ? "복사했어요!" : "복사 실패 · 길게 눌러 복사";
   setTimeout(() => { button.innerHTML = original; button.classList.remove("copied"); }, 1800);
+}
+
+// 구글 캘린더 'URL로 추가' 페이지를 열기 전에 주소를 복사해 둔다(붙여넣기만 하면 되도록).
+document.addEventListener("click", (event) => {
+  const link = event.target.closest("[data-copy-first]");
+  if(!link) return;
+  copyText(link.dataset.copyFirst);
 });
 
 function todayKST(){
