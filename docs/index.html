@@ -323,7 +323,7 @@
 
   <div class="notice">
     <strong>비공식 팬 제작 캘린더</strong>
-    <span>스텔라이브 공식 서비스가 아닙니다. 공식 사이트 공지와 StelLight 확정 방송을 그대로 옮겨 담고, 바뀌면 3시간 안에 반영합니다.</span>
+    <span>스텔라이브 공식 서비스가 아닙니다. 공식 사이트 공지와 StelLight 확정 방송을 그대로 옮겨 담고, 매일 오전 9시에 다시 확인합니다.</span>
   </div>
 
   <main>
@@ -350,8 +350,8 @@
         </div>
         <div class="feature">
           <div class="ico">🔄</div>
-          <h3>3시간마다 자동 갱신</h3>
-          <p>3시간마다 공지와 방송 일정을 다시 확인합니다. 구독해 두면 새 일정이 알아서 들어와요.</p>
+          <h3>매일 아침 자동 갱신</h3>
+          <p>매일 오전 9시(한국 시간)에 공지와 방송 일정을 다시 확인합니다. 구독해 두면 새 일정이 알아서 들어와요.</p>
         </div>
       </div>
     </section>
@@ -373,7 +373,7 @@
         <article class="cal-card" style="--accent:#4f9dff" id="bc-all"></article>
         <div class="bc-panel">
           <h3>📺 다가오는 확정 방송</h3>
-          <p class="sub">시간이 바뀌면 3시간 안에 다시 반영돼요</p>
+          <p class="sub">매일 오전 9시에 다시 확인해요</p>
           <div class="bc-list" id="bc-list"></div>
         </div>
       </div>
@@ -460,7 +460,7 @@
         </details>
         <details>
           <summary>업데이트는 언제 되나요?</summary>
-          <p>이 페이지와 <b>.ics 파일</b>은 <b>3시간마다</b> 자동으로 새로 만들어집니다. 다만 캘린더 앱이 그 파일을 다시 가져가는 주기는 앱마다 달라서, 아이폰은 몇 시간, 구글은 보통 12~24시간 안에 반영됩니다. 당일 잡힌 방송도 하루 안에는 들어와요.</p>
+          <p>이 페이지와 <b>.ics 파일</b>은 <b>매일 오전 9시(한국 시간)</b>에 자동으로 새로 만들어집니다. 다만 캘린더 앱이 그 파일을 다시 가져가는 주기는 앱마다 달라서, 아이폰은 몇 시간, 구글은 보통 12~24시간 안에 반영됩니다. 당일 잡힌 방송은 다음 날 아침 갱신에 들어와요.</p>
         </details>
         <details>
           <summary>알림(알람)도 오나요?</summary>
@@ -490,7 +490,7 @@
       <a href="https://github.com/panda-lror7l/stellive-calendar" target="_blank" rel="noopener">GitHub 저장소</a>
       <a href="https://github.com/panda-lror7l/stellive-calendar/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
     </div>
-    <div class="updated">마지막 갱신: 2026.12.02 06:51 KST · 3시간마다 자동 업데이트</div>
+    <div class="updated">마지막 갱신: 2026.12.02 06:51 KST · 매일 오전 9시 자동 업데이트</div>
   </footer>
 </div>
 
@@ -1109,7 +1109,7 @@ function renderBroadcast(){
             </div>
           </div>`;
       }).join("")
-    : '<div class="empty">지금은 시간이 확정된 방송이 없어요. 새로 잡히면 3시간 안에 들어옵니다.</div>';
+    : '<div class="empty">지금은 시간이 확정된 방송이 없어요. 새로 잡히면 다음 갱신(매일 오전 9시)에 들어옵니다.</div>';
 
   const members = bc.members || [];
   $("bc-members").innerHTML = members.map((member) => `
