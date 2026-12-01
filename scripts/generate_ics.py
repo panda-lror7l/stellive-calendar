@@ -140,11 +140,23 @@ def calendar(name: str, description: str, blocks: list[str]) -> str:
     return "\r\n".join(fold(line) if line.startswith(("SUMMARY", "DESCRIPTION", "X-WR-CALDESC", "X-WR-CALNAME")) else line for line in body) + "\r\n"
 
 
+def active_members(anniversaries: dict) -> list[dict]:
+    """지금 활동 중인 멤버만. 졸업한 멤버는 반복 일정에서 완전히 빠진다."""
+    return [m for m in anniversaries.get("members", []) if m.get("status", "active") == "active"]
+
+
+def recurring_units(anniversaries: dict) -> list[dict]:
+    """해체한 유닛(past_units·status=disbanded)은 빼고, 지금 이어지는 기념일만."""
+    return [
+        u
+        for u in anniversaries.get("units", [])
+        if u.get("recurring", True) and u.get("status") != "disbanded"
+    ]
+
+
 def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
     blocks: list[str] = []
-    for member in anniversaries["members"]:
-        if member.get("status") == "graduated":
-            continue
+    for member in active_members(anniversaries):
         month, day = (int(part) for part in member["birthday"].split("-"))
         start = date(BIRTHDAY_BASE_YEAR, month, day)
         end = start + timedelta(days=1)
@@ -165,7 +177,7 @@ def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
             url=member["profile"],
         )
 
-    for unit in anniversaries["units"]:
+    for unit in recurring_units(anniversaries):
         start = date.fromisoformat(unit["date"])
         description = f"{unit['name']} ({unit['date']})\n{unit.get('note', '')}\n{DISCLAIMER}"
         blocks += event_block(
@@ -221,7 +233,7 @@ def event_blocks(events: list[dict], dtstamp: str) -> list[str]:
 def upcoming_birthdays(members: list[dict], today: date, limit: int = 6) -> list[dict]:
     items = []
     for member in members:
-        if member.get("status") == "graduated":
+        if member.get("status", "active") != "active":
             continue
         month, day = (int(part) for part in member["birthday"].split("-"))
         for year in (today.year, today.year + 1):
@@ -307,16 +319,18 @@ def main() -> int:
         (DOCS / name).write_text(content, encoding="utf-8", newline="")
         print(f"docs/{name} · {len(content.encode('utf-8')):,} bytes")
 
-    active_members = [m for m in anniversaries["members"] if m.get("status") != "graduated"]
+    active = active_members(anniversaries)
+    units = recurring_units(anniversaries)
+    past_units = anniversaries.get("past_units", [])
     payload = {
         "updated": generated_at.isoformat(timespec="seconds"),
         "baseUrl": BASE_URL,
         "siteTitle": SITE_TITLE,
         "disclaimer": DISCLAIMER,
         "counts": {
-            "members": len(active_members),
-            "birthdays": len(active_members),
-            "anniversaries": len(anniversaries["units"]),
+            "members": len(active),
+            "birthdays": len(active),
+            "anniversaries": len(units),
             "events": len(events),
         },
         "calendars": [
@@ -339,12 +353,12 @@ def main() -> int:
                 "file": "stellive-events.ics",
             },
         ],
-        "members": active_members,
-        "units": anniversaries["units"],
+        "members": active,
+        "units": units,
+        "pastUnits": past_units,
         "events": events,
         "news": news_payload.get("items", []),
-        "upcoming": upcoming_birthdays(anniversaries["members"], generated_at.date(), 6),
-    }
+        "upcoming": upcoming_birthdays(anniversaries["members"], generated_at.date(), 6),    }
 
     template = (ROOT / "scripts" / "template_index.html").read_text(encoding="utf-8")
     page = render_page(payload, template, generated_at)
