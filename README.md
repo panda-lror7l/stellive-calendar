@@ -1,8 +1,9 @@
 # 📅 스텔라이브 캘린더 (비공식 팬 제작)
 
-스텔라이브 멤버의 **생일 · 데뷔 기념일**과 공식 사이트의 **굿즈·행사 일정**을
+스텔라이브 멤버의 **생일 · 데뷔 기념일**, 공식 사이트의 **굿즈·행사 일정**, 그리고
+[StelLight](https://stellight.fans)에 **시간까지 확정된 방송 일정**을
 아이폰 캘린더 · 구글 캘린더 · 아웃룩에 한 번에 구독하는 캘린더입니다.
-한 번 구독하면 매일 자동으로 갱신되어, 새 공지가 알아서 들어옵니다.
+한 번 구독하면 **3시간마다** 자동으로 갱신되어, 새 공지와 당일 잡힌 방송이 알아서 들어옵니다.
 
 > ⚠️ **비공식 팬 제작 캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.**
 > 일정의 원문은 항상 [stellive.me 공지](https://stellive.me/news)를 확인해 주세요.
@@ -13,11 +14,36 @@
 
 ## 구독 링크
 
+### 생일 · 기념일 · 굿즈
+
 | 캘린더 | 아이폰 | 구글 캘린더 | 파일 |
 | --- | --- | --- | --- |
 | **전체** (생일·기념일 + 굿즈·행사) | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-all.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-all.ics) | `stellive-all.ics` |
 | **생일 · 기념일**만 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-anniversary.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-anniversary.ics) | `stellive-anniversary.ics` |
 | **굿즈 · 행사**만 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-events.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-events.ics) | `stellive-events.ics` |
+
+### 확정 방송 (StelLight 기준)
+
+| 캘린더 | 아이폰 | 구글 캘린더 | 파일 |
+| --- | --- | --- | --- |
+| **확정 방송 전체** | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules.ics) | `schedules.ics` |
+| 아라하시 타비 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/tabi.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Ftabi.ics) | `schedules/tabi.ics` |
+| 아야츠노 유니 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/yuni.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fyuni.ics) | `schedules/yuni.ics` |
+| 시라유키 히나 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/hina.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fhina.ics) | `schedules/hina.ics` |
+| 네네코 마시로 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/mashiro.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fmashiro.ics) | `schedules/mashiro.ics` |
+| 아카네 리제 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/lize.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Flize.ics) | `schedules/lize.ics` |
+| 사키하네 후야 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/huya.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fhuya.ics) | `schedules/huya.ics` |
+| 텐코 시부키 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/shibuki.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fshibuki.ics) | `schedules/shibuki.ics` |
+| 아오쿠모 린 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/rin.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Frin.ics) | `schedules/rin.ics` |
+| 하나코 나나 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/nana.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fnana.ics) | `schedules/nana.ics` |
+| 유즈하 리코 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/riko.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Friko.ics) | `schedules/riko.ics` |
+| 시즈키 토아 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/toa.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Ftoa.ics) | `schedules/toa.ics` |
+| 코가네 랑 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/rang.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Frang.ics) | `schedules/rang.ics` |
+| 하나요 히요리 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/hiyori.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fhiyori.ics) | `schedules/hiyori.ics` |
+| 토키노 메리 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/schedules/mary.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fschedules%2Fmary.ics) | `schedules/mary.ics` |
+
+구독 페이지에서는 멤버 이름 옆 **아이폰 / 구글 / 복사** 버튼으로 바로 추가할 수 있습니다.
+URL에 파일 이름을 바꿔 넣으면 어떤 캘린더든 같은 방식으로 구독됩니다.
 
 ### 아이폰 · 아이패드
 1. 이 페이지를 **사파리**로 엽니다. (카톡·인스타 안의 브라우저에서는 열리지 않을 수 있어요)
@@ -48,6 +74,13 @@
   해체한 1기(미스틱) 데뷔 기념일은 반복 일정으로 넣지 않았고, 1기는 현재 유닛명인 **에버리스** 기준만 남겼습니다.
 - **굿즈·행사** — `stellive.me/news` 공지에 **기간**이 적힌 일정만 옮깁니다.
   (예: 생일 한정 굿즈 예약 판매, 크리스마스 한정 굿즈, 팝업스토어 온라인 판매)
+- **확정 방송** — [StelLight](https://stellight.fans)의 공개 API에서 `isFixedTime: true`인 방송만 옮깁니다.
+  어제부터 30일 뒤까지, 시작 시각은 `Asia/Seoul` 기준. `SUMMARY`는 `🧭 멤버 · 방송 제목`,
+  `DESCRIPTION`에는 멤버명·비고(`remark`)·출처(StelLight, MIT)가 들어갑니다.
+  - 전체(`schedules.ics`)와 **활동 중 14명 멤버별**(`schedules/{member}.ics`) 피드를 따로 만듭니다.
+  - `UID`는 `stellight-{일정 id}@stellive-calendar.panda-lror7l.github.io` 로 고정해, 다시 만들어도 중복 일정이 생기지 않습니다.
+  - 제목이 **“휴방”** 인 항목과 졸업 멤버(아이리 칸나·이브) 일정은 뺍니다. 시간이 확정되지 않은 “방송 예정”도 넣지 않습니다.
+  - StelLight에 종료 시각이 없어서 **1시간** 일정으로 표시합니다.
 
 졸업한 멤버(아이리 칸나, 2024-12-02 졸업)와 해체한 유닛(1기 미스틱)은 `.ics`·다가오는 기념일에서
 빠집니다. 그래서 12월 2일 칸나 생일이나 1월 7일 1기 기념일 같은 **지나간 사람·유닛의 미래 일정은 뜨지 않습니다**.
@@ -56,11 +89,12 @@
 
 ## 자동 업데이트
 
-`.github/workflows/update-calendar.yml`이 **매일 09:00(KST)** 한 번씩
+`.github/workflows/update-calendar.yml`이 **3시간마다**(00·03·06·09·12·15·18·21시 KST)
 
 1. `stellive.me/news` RSS를 읽어 새 공지의 판매 기간을 뽑고 (`scripts/update_events.py`)
-2. `.ics` 3종과 구독 페이지를 다시 만들고 (`scripts/generate_ics.py`)
-3. 내용이 실제로 바뀌었을 때만 커밋합니다.
+2. StelLight API에서 확정 방송 일정을 받고 (`scripts/update_schedules.py`)
+3. `.ics` 피드와 구독 페이지를 다시 만들고 (`scripts/generate_ics.py`)
+4. 테스트를 돌린 뒤, 내용이 실제로 바뀌었을 때만 커밋합니다.
 
 수동 실행은 Actions 탭 → **캘린더 자동 업데이트** → *Run workflow*.
 피드를 못 받아오면 기존 일정을 그대로 두기 때문에, 사이트가 잠깐 막혀도 캘린더가 비지 않습니다.
@@ -68,8 +102,9 @@
 ## 자주 묻는 질문
 
 - **일정이 안 보여요** — 캘린더 앱의 캘린더 목록에서 새 캘린더가 켜져 있는지 확인하세요.
-- **업데이트가 늦어요** — 파일은 매일 새로 만들어지지만, 캘린더 앱이 다시 가져가는 주기는 앱마다 다릅니다(아이폰 몇 시간, 구글 12~24시간).
-- **알림은 오나요?** — 기본은 알림 없음입니다. 하루 종일 일정으로만 표시되고, 원하면 캘린더 앱에서 직접 알림을 추가할 수 있습니다.
+- **업데이트가 늦어요** — 파일은 3시간마다 새로 만들어지지만, 캘린더 앱이 다시 가져가는 주기는 앱마다 다릅니다(아이폰 몇 시간, 구글 12~24시간).
+- **방송 시간이 안 맞아요** — StelLight에 올라온 확정 시각을 그대로 옮깁니다. 방송이 미뤄지면 StelLight가 고친 뒤 다음 갱신에 반영됩니다.
+- **알림은 오나요?** — 기본은 알림 없음입니다. 원하면 캘린더 앱에서 그 일정을 열어 알림을 직접 추가할 수 있습니다.
 - **날짜가 틀렸어요** — 이슈로 알려 주세요. 생일은 공식 프로필, 데뷔일은 공식 공지와 위키를 대조해 넣었습니다.
 
 ## 구조
@@ -79,17 +114,21 @@ data/anniversaries.json      멤버 생일·데뷔일·기수 기념일 (출처 
 data/events.json             공지에서 뽑은 굿즈·행사 기간 (자동 생성)
 data/news.json               구독 페이지에 보여 줄 최신 공지 (자동 생성)
 data/manual_events.json      손으로 추가하는 일정 (자동 갱신에도 지워지지 않음)
+data/schedules.json          StelLight 확정 방송 일정 (자동 생성)
 scripts/update_events.py     stellive.me/news → events.json
-scripts/generate_ics.py      .ics 3종 + docs/index.html 생성
+scripts/update_schedules.py  stellight.fans → schedules.json
+scripts/generate_ics.py      .ics 피드 전체 + docs/index.html 생성
 scripts/template_index.html  구독 페이지 템플릿
 docs/                        GitHub Pages 로 배포되는 결과물
-tests/                       기간 파싱·iCalendar 형식 테스트 (14개)
+docs/schedules/              멤버별 확정 방송 피드 (14개)
+tests/                       기간 파싱·iCalendar 형식·방송 필터 테스트 (32개)
 ```
 
 직접 실행해 보기:
 
 ```bash
 python3 scripts/update_events.py     # 새 공지 확인 (인터넷 필요)
+python3 scripts/update_schedules.py  # 확정 방송 확인 (인터넷 필요)
 python3 scripts/generate_ics.py      # .ics + 페이지 생성
 python3 -m unittest discover -s tests -v
 ```
@@ -99,6 +138,8 @@ python3 -m unittest discover -s tests -v
 - 생일: `stellive.me` 공식 멤버 프로필 (2026-12-01 확인)
 - 데뷔일·기념일: 스텔라이브 공식 공지, 한국어 위키백과 「스텔라이브」 연혁
 - 굿즈·행사: `stellive.me/news` 공지 본문의 판매 일정
+- 확정 방송: **StelLight** <https://stellight.fans> — 오픈소스(MIT) 팬 프로젝트
+  ([doras/stellight-api](https://github.com/doras/stellight-api), [doras/stellight-front](https://github.com/doras/stellight-front))의 공개 API `/api/v1/schedules`)
 
 ## 라이선스
 

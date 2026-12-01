@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:스텔라이브 확정 방송 · 아라하시 타비
+X-WR-CALDESC:아라하시 타비의 확정 방송 일정 2개.
+  StelLight(https://stellight.fans) 기준. 비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+X-LIC-LOCATION:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:stellight-16350@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261201T215111Z
+DTSTART;TZID=Asia/Seoul:20261201T040000
+DTEND;TZID=Asia/Seoul:20261201T050000
+SUMMARY:🧭 저챗 + 스텔 마크 서버 방송
+DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 스텔 마크
+  서버 방송\n시작: 2026.12.01 (화) 04:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16349@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261201T215111Z
+DTSTART;TZID=Asia/Seoul:20261202T200000
+DTEND;TZID=Asia/Seoul:20261202T210000
+SUMMARY:🧭 DUB NIGHT LIVE 합방 예정*
+DESCRIPTION:아라하시 타비 확정 방송\nDUB NIGHT LIVE 합방
+  예정*\n비고: *w. 히나\, 시로\, 리제\n시작: 2026.12.02 (수)
+  20:00 KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+END:VCALENDAR

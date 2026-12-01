@@ -292,7 +292,7 @@ def end_in_future(event: dict, now: datetime) -> bool:
     return end_dt >= now - timedelta(days=1)
 
 
-def main() -> int:
+def news_main() -> int:
     now = datetime.now(KST)
     DATA.mkdir(exist_ok=True)
     events_path = DATA / "events.json"
@@ -360,6 +360,22 @@ def main() -> int:
             handle.write("\n")
         log(f"최신 공지 {len(news_items)}건을 data/news.json 에 저장했습니다.")
     return 0
+
+
+def main() -> int:
+    """공지 확인 + 확정 방송 확인을 한 번에.
+
+    워크플로가 `update_events.py` 한 단계만 돌려도 방송 일정이 함께 갱신되도록
+    여기서 `update_schedules` 를 이어서 돌린다. 방송 쪽이 실패해도 공지 결과는 그대로 둔다.
+    """
+    code = news_main()
+    try:
+        import update_schedules
+
+        update_schedules.main()
+    except Exception as error:  # noqa: BLE001 - 방송 실패가 캘린더 생성을 막지 않게
+        log(f"방송 일정 확인 실패: {error}")
+    return code
 
 
 if __name__ == "__main__":

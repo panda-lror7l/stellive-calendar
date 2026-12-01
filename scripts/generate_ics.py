@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""data/*.json 을 읽어 iCalendar(.ics) 3종과 구독 페이지(docs/index.html)를 만든다.
+"""data/*.json 을 읽어 iCalendar(.ics) 피드와 구독 페이지(docs/index.html)를 만든다.
 
     python scripts/generate_ics.py
 
@@ -7,8 +7,11 @@
     docs/stellive-all.ics          생일·기념일 + 굿즈·행사
     docs/stellive-anniversary.ics  생일·데뷔 기념일만
     docs/stellive-events.ics       공지·굿즈·행사만
+    docs/schedules.ics             확정 방송 전체 (StelLight)
+    docs/schedules/{member}.ics    멤버별 확정 방송 (활동 중 14명)
     docs/index.html                원클릭 구독 페이지
 """
+
 
 from __future__ import annotations
 
@@ -26,6 +29,10 @@ BASE_URL = "https://panda-lror7l.github.io/stellive-calendar"
 SITE_TITLE = "스텔라이브 캘린더"
 PRODID = "-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO"
 UID_DOMAIN = "stellive-calendar.panda-lror7l.github.io"
+
+STELLIGHT_BASE = "https://stellight.fans"
+BROADCAST_MINUTES = 60  # StelLight에는 종료 시각이 없어 1시간으로 표시한다.
+WEEKDAYS = ("월", "화", "수", "목", "금", "토", "일")
 
 BIRTHDAY_BASE_YEAR = 2020
 DISCLAIMER = "비공식 팬 제작 캘린더입니다. 스텔라이브 공식 서비스가 아닙니다."
@@ -194,6 +201,14 @@ def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
     return blocks
 
 
+def parse_local(value: str) -> datetime:
+    """StelLight는 오프셋 없는 KST 로컬 시각을 준다."""
+    parsed = datetime.fromisoformat(value)
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=KST)
+    return parsed.astimezone(KST)
+
+
 def parse_dt(value: str) -> datetime:
     parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
     if parsed.tzinfo is None:
@@ -227,6 +242,46 @@ def event_blocks(events: list[dict], dtstamp: str) -> list[str]:
     return blocks
 
 
+def count_events(blocks: list[str]) -> int:
+    return sum(1 for line in blocks if line == "BEGIN:VEVENT")
+
+
+def broadcast_blocks(
+    broadcasts: list[dict], dtstamp: str, member_name: str | None = None
+) -> list[str]:
+    """확정 방송 VEVENT. member_name 을 주면 그 멤버 방송만 만든다."""
+    blocks: list[str] = []
+    for item in broadcasts:
+        if member_name and item.get("member") != member_name:
+            continue
+        start = parse_local(item["start"])
+        end = start + timedelta(minutes=BROADCAST_MINUTES)
+        emoji = item.get("emoji") or "🎥"
+        summary = (
+            f"{emoji} {item['title']}"
+            if member_name
+            else f"{emoji} {item['member']} · {item['title']}"
+        )
+        rows = [f"{item['member']} 확정 방송", item["title"]]
+        if item.get("remark"):
+            rows.append(f"비고: {item['remark']}")
+        rows.append(f"시작: {start:%Y.%m.%d} ({WEEKDAYS[start.weekday()]}) {start:%H:%M} KST")
+        rows.append(f"종료 시각은 StelLight에 없어 {BROADCAST_MINUTES}분으로 표시합니다.")
+        rows.append(f"출처: StelLight ({STELLIGHT_BASE}, MIT)")
+        rows.append(DISCLAIMER)
+        blocks += event_block(
+            uid=f"stellight-{item['id']}@{UID_DOMAIN}",
+            summary=summary,
+            description="\n".join(rows),
+            categories="확정 방송",
+            dtstamp=dtstamp,
+            dtstart=f"DTSTART;TZID=Asia/Seoul:{start:%Y%m%dT%H%M%S}",
+            dtend=f"DTEND;TZID=Asia/Seoul:{end:%Y%m%dT%H%M%S}",
+            url=STELLIGHT_BASE,
+        )
+    return blocks
+
+
 # ---------------------------------------------------------------- 웹페이지
 
 
@@ -255,6 +310,29 @@ def upcoming_birthdays(members: list[dict], today: date, limit: int = 6) -> list
                 break
     items.sort(key=lambda item: item["days"])
     return items[:limit]
+
+
+def upcoming_broadcasts(broadcasts: list[dict], now: datetime, limit: int = 8) -> list[dict]:
+    soon = []
+    for item in broadcasts:
+        try:
+            start = parse_local(item["start"])
+        except (KeyError, ValueError):
+            continue
+        if start + timedelta(minutes=BROADCAST_MINUTES) < now:
+            continue
+        soon.append(
+            {
+                "id": item.get("id"),
+                "member": item.get("member", ""),
+                "emoji": item.get("emoji", "🎥"),
+                "title": item.get("title", ""),
+                "remark": item.get("remark", ""),
+                "start": start.isoformat(),
+            }
+        )
+    soon.sort(key=lambda item: item["start"])
+    return soon[:limit]
 
 
 def render_page(payload: dict, template: str, generated_at: datetime) -> str:
@@ -293,10 +371,31 @@ def main() -> int:
                 generated_at = generated_at.replace(tzinfo=KST)
         except ValueError:
             generated_at = now
+
+    schedules_payload = load_json(
+        DATA / "schedules.json", {"schedules": [], "members": []}
+    )
+    broadcasts = schedules_payload.get("schedules", [])
+    broadcast_generated = schedules_payload.get("generated")
+    if broadcast_generated:
+        try:
+            stamp_dt = datetime.fromisoformat(broadcast_generated)
+            if stamp_dt.tzinfo is None:
+                stamp_dt = stamp_dt.replace(tzinfo=KST)
+            generated_at = max(generated_at, stamp_dt)
+        except ValueError:
+            pass
     dtstamp = stamp(generated_at)
 
     birthdays = anniversary_blocks(anniversaries, dtstamp)
     event_list = event_blocks(events, dtstamp)
+    broadcast_list = broadcast_blocks(broadcasts, dtstamp)
+
+    active = active_members(anniversaries)
+    member_feeds = []
+    for member in active:
+        member_broadcasts = broadcast_blocks(broadcasts, dtstamp, member_name=member["name"])
+        member_feeds.append((member, member_broadcasts))
 
     files = {
         "stellive-all.ics": calendar(
@@ -314,14 +413,39 @@ def main() -> int:
             "스텔라이브 공지 기반 굿즈 판매·행사 일정. " + DISCLAIMER,
             event_list,
         ),
+        "schedules.ics": calendar(
+            "스텔라이브 확정 방송 (전체)",
+            f"StelLight에 시간이 확정된 방송 일정 {count_events(broadcast_list)}개. " + DISCLAIMER,
+            broadcast_list,
+        ),
     }
+    for member, blocks in member_feeds:
+        files[f"schedules/{member['id']}.ics"] = calendar(
+            f"스텔라이브 확정 방송 · {member['name']}",
+            f"{member['name']}의 확정 방송 일정 {count_events(blocks)}개. StelLight({STELLIGHT_BASE}) 기준. "
+            + DISCLAIMER,
+            blocks,
+        )
     for name, content in files.items():
-        (DOCS / name).write_text(content, encoding="utf-8", newline="")
+        target = DOCS / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(content, encoding="utf-8", newline="")
         print(f"docs/{name} · {len(content.encode('utf-8')):,} bytes")
 
-    active = active_members(anniversaries)
     units = recurring_units(anniversaries)
     past_units = anniversaries.get("past_units", [])
+    broadcast_members = []
+    for member, blocks in member_feeds:
+        broadcast_members.append(
+            {
+                "id": member["id"],
+                "name": member["name"],
+                "unit": f"{member['generation']} {member['unit']}",
+                "emoji": next((b for b in broadcasts if b.get("member") == member["name"] and b.get("emoji")), {}).get("emoji", "🎥"),
+                "file": f"schedules/{member['id']}.ics",
+                "count": count_events(blocks),
+            }
+        )
     payload = {
         "updated": generated_at.isoformat(timespec="seconds"),
         "baseUrl": BASE_URL,
@@ -332,6 +456,7 @@ def main() -> int:
             "birthdays": len(active),
             "anniversaries": len(units),
             "events": len(events),
+            "broadcasts": len(broadcasts),
         },
         "calendars": [
             {
@@ -358,7 +483,15 @@ def main() -> int:
         "pastUnits": past_units,
         "events": events,
         "news": news_payload.get("items", []),
-        "upcoming": upcoming_birthdays(anniversaries["members"], generated_at.date(), 6),    }
+        "upcoming": upcoming_birthdays(anniversaries["members"], generated_at.date(), 6),
+        "broadcast": {
+            "site": STELLIGHT_BASE,
+            "file": "schedules.ics",
+            "count": len(broadcasts),
+            "members": broadcast_members,
+            "upcoming": upcoming_broadcasts(broadcasts, generated_at, 8),
+        },
+    }
 
     template = (ROOT / "scripts" / "template_index.html").read_text(encoding="utf-8")
     page = render_page(payload, template, generated_at)

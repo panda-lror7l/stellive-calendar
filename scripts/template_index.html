@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>스텔라이브 캘린더 · 생일·기념일·굿즈 일정 구독</title>
-<meta name="description" content="스텔라이브 14명 멤버의 생일과 데뷔 기념일, 공지에 올라온 굿즈·행사 일정을 아이폰 캘린더와 구글 캘린더에 한 번에 구독하는 비공식 팬 제작 캘린더입니다." />
+<title>스텔라이브 캘린더 · 생일·기념일·굿즈·확정 방송 구독</title>
+<meta name="description" content="스텔라이브 14명 멤버의 생일과 데뷔 기념일, 공지에 올라온 굿즈·행사 일정, StelLight에 확정된 방송 일정을 아이폰 캘린더와 구글 캘린더에 한 번에 구독하는 비공식 팬 제작 캘린더입니다." />
 <meta name="theme-color" content="#070b1a" />
 <meta property="og:title" content="스텔라이브 캘린더" />
 <meta property="og:description" content="멤버 생일 · 데뷔 기념일 · 굿즈 소식을 캘린더로 한 번에 구독하세요." />
@@ -186,6 +186,39 @@
   .ev .state.soon{color:#ffd166}
   .empty{padding:18px; border-radius:16px; border:1px dashed var(--line); color:var(--dim); font-size:13px; text-align:center}
 
+  /* 확정 방송 */
+  .bc-hero{display:grid; grid-template-columns:1.05fr .95fr; gap:16px; align-items:stretch}
+  .bc-panel{
+    padding:18px; border-radius:var(--radius); border:1px solid var(--line); background:var(--card);
+    display:flex; flex-direction:column;
+  }
+  .bc-panel h3{margin:0 0 4px; font-size:14.5px}
+  .bc-panel .sub{margin:0 0 12px; font-size:11.5px; color:var(--dim)}
+  .bc-list{display:grid; gap:8px}
+  .bc-item{display:flex; gap:10px; align-items:flex-start; padding:10px 12px; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.03)}
+  .bc-item .when{flex:0 0 auto; min-width:54px; text-align:center; font-size:11px; font-weight:700; color:#cbd3f7; font-variant-numeric:tabular-nums; line-height:1.35}
+  .bc-item .when b{display:block; font-size:15px; color:#fff; letter-spacing:-.01em}
+  .bc-item .body{min-width:0}
+  .bc-item .body strong{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:12.8px; font-weight:600; line-height:1.45}
+  .bc-item .body span{display:block; margin-top:2px; font-size:11px; color:var(--dim); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .member-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
+  .member{display:flex; align-items:center; gap:10px; padding:11px 13px; border-radius:14px; border:1px solid var(--line); background:var(--card)}
+  .member .who{min-width:0}
+  .member .who strong{display:block; font-size:13.5px; letter-spacing:-.01em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .member .who span{font-size:11px; color:var(--dim)}
+  .member .mini{margin-left:auto; display:flex; gap:5px; flex:0 0 auto}
+  .mini a,.mini button{
+    font-family:inherit; font-size:11px; font-weight:650; line-height:1.3;
+    padding:5px 8px; border-radius:8px; border:1px solid var(--line);
+    background:rgba(255,255,255,.06); color:#cdd5f5; text-decoration:none; cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .mini a:hover,.mini button:hover{background:rgba(255,255,255,.12)}
+  .mini button.copied{background:rgba(70,224,192,.16); border-color:rgba(70,224,192,.5); color:#9df3e3}
+  .src-note{margin:14px 0 0; font-size:11.5px; color:var(--dim); line-height:1.7}
+  .src-note a{color:#a9b6ff; text-decoration:none}
+  .src-note a:hover{text-decoration:underline}
+
   /* 뉴스 */
   .news-list{display:grid; gap:8px}
   .news{
@@ -258,6 +291,7 @@
     .cal-grid{grid-template-columns:1fr}
     .howto{grid-template-columns:1fr}
     .features{grid-template-columns:1fr}
+    .bc-hero{grid-template-columns:1fr}
   }
   @media (max-width:520px){
     .wrap{padding:0 16px 56px}
@@ -267,6 +301,7 @@
     .stats span{font-size:10.5px}
     .dday .date{display:none}
     section{margin-top:40px}
+    .member-grid{grid-template-columns:1fr}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -277,7 +312,7 @@
   <header class="hero">
     <span class="badge"><i></i>UNOFFICIAL FAN PROJECT</span>
     <h1>스텔라이브 <em>캘린더</em></h1>
-    <p class="lead">멤버 생일 · 데뷔 기념일 · 굿즈 소식을<br />아이폰 캘린더와 구글 캘린더에 한 번에 담아두세요.</p>
+    <p class="lead">멤버 생일 · 데뷔 기념일 · 굿즈 소식 · 확정 방송까지<br />아이폰 캘린더와 구글 캘린더에 한 번에 담아두세요.</p>
     <div class="stats">
       <div><strong id="stat-members">–</strong><span>멤버</span></div>
       <div><strong id="stat-birthdays">–</strong><span>생일</span></div>
@@ -288,7 +323,7 @@
 
   <div class="notice">
     <strong>비공식 팬 제작 캘린더</strong>
-    <span>스텔라이브 공식 서비스가 아닙니다. 공식 사이트 공지를 그대로 옮겨 담고, 날짜가 바뀌면 하루 안에 반영합니다.</span>
+    <span>스텔라이브 공식 서비스가 아닙니다. 공식 사이트 공지와 StelLight 확정 방송을 그대로 옮겨 담고, 바뀌면 3시간 안에 반영합니다.</span>
   </div>
 
   <main>
@@ -309,9 +344,14 @@
           <p>stellive.me 공지에 <b>기간</b>이 적힌 일정만 담습니다. 생일 한정 굿즈, 시즌 굿즈, 팝업스토어 온라인 판매처럼 놓치기 쉬운 것들.</p>
         </div>
         <div class="feature">
+          <div class="ico">📺</div>
+          <h3>확정 방송 일정</h3>
+          <p>StelLight에 <b>시간까지 확정된</b> 방송만 담습니다. 멤버별 피드도 따로 있어서 보고 싶은 멤버만 구독할 수 있어요.</p>
+        </div>
+        <div class="feature">
           <div class="ico">🔄</div>
-          <h3>매일 아침 자동 갱신</h3>
-          <p>매일 오전 9시(한국 시간)에 공지를 다시 확인합니다. 구독해 두면 새 공지가 알아서 들어와요.</p>
+          <h3>3시간마다 자동 갱신</h3>
+          <p>3시간마다 공지와 방송 일정을 다시 확인합니다. 구독해 두면 새 일정이 알아서 들어와요.</p>
         </div>
       </div>
     </section>
@@ -322,6 +362,32 @@
         <p>원하는 것만 골라서</p>
       </div>
       <div class="cal-grid" id="cal-grid"></div>
+    </section>
+
+    <section id="broadcast">
+      <div class="sec-head">
+        <h2>확정 방송 일정</h2>
+        <p>StelLight 기준 · 시간이 확정된 방송만</p>
+      </div>
+      <div class="bc-hero">
+        <article class="cal-card" style="--accent:#4f9dff" id="bc-all"></article>
+        <div class="bc-panel">
+          <h3>📺 다가오는 확정 방송</h3>
+          <p class="sub">시간이 바뀌면 3시간 안에 다시 반영돼요</p>
+          <div class="bc-list" id="bc-list"></div>
+        </div>
+      </div>
+
+      <div class="sec-head" style="margin-top:28px">
+        <h2 style="font-size:16px">멤버별 방송 피드</h2>
+        <p>보고 싶은 멤버만 골라서</p>
+      </div>
+      <div class="member-grid" id="bc-members"></div>
+      <p class="src-note">
+        방송 일정 출처: <a href="https://stellight.fans" target="_blank" rel="noopener">StelLight</a>
+        (MIT 라이선스 오픈소스 팬 프로젝트 · <a href="https://github.com/doras/stellight-api" target="_blank" rel="noopener">stellight-api</a>).
+        공식 확정 전에 바뀔 수 있어요. 종료 시각이 없는 방송은 1시간으로 표시합니다.
+      </p>
     </section>
 
     <section id="dday">
@@ -389,8 +455,12 @@
           <p>대부분 캘린더가 꺼져 있어서입니다. 아이폰은 캘린더 앱 아래쪽 <b>캘린더</b> 목록, 구글은 왼쪽 <b>다른 캘린더</b> 목록에서 새로 추가된 캘린더를 체크해 주세요. 그래도 안 보이면 앱을 껐다 켜거나, 구독을 지우고 다시 추가해 보세요.</p>
         </details>
         <details>
+          <summary>방송 일정은 어디서 오나요?</summary>
+          <p>팬이 만든 일정 사이트 <a href="https://stellight.fans" target="_blank" rel="noopener">StelLight</a>(MIT 라이선스)의 공개 API에서 <b>시간이 확정된(isFixedTime) 방송</b>만 받아옵니다. “휴방”과 졸업한 멤버(아이리 칸나·이브) 일정은 빼고, 오늘 하루 전부터 30일 뒤까지를 담아요. 시간만 확정되지 않은 “방송 예정”은 들어가지 않습니다.</p>
+        </details>
+        <details>
           <summary>업데이트는 언제 되나요?</summary>
-          <p>이 페이지와 <b>.ics 파일</b>은 매일 오전 9시(한국 시간)에 자동으로 새로 만들어집니다. 다만 캘린더 앱이 그 파일을 다시 가져가는 주기는 앱마다 달라서, 아이폰은 몇 시간, 구글은 보통 12~24시간 안에 반영됩니다. 굿즈 공지가 올라온 당일 바로 보이지 않을 수 있어요.</p>
+          <p>이 페이지와 <b>.ics 파일</b>은 <b>3시간마다</b> 자동으로 새로 만들어집니다. 다만 캘린더 앱이 그 파일을 다시 가져가는 주기는 앱마다 달라서, 아이폰은 몇 시간, 구글은 보통 12~24시간 안에 반영됩니다. 당일 잡힌 방송도 하루 안에는 들어와요.</p>
         </details>
         <details>
           <summary>알림(알람)도 오나요?</summary>
@@ -416,10 +486,11 @@
     <div class="disc">비공식 팬 제작 캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.</div>
     <div class="foot-links">
       <a href="https://stellive.me" target="_blank" rel="noopener">스텔라이브 공식 사이트</a>
+      <a href="https://stellight.fans" target="_blank" rel="noopener">StelLight (방송 일정)</a>
       <a href="https://github.com/panda-lror7l/stellive-calendar" target="_blank" rel="noopener">GitHub 저장소</a>
       <a href="https://github.com/panda-lror7l/stellive-calendar/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
     </div>
-    <div class="updated">마지막 갱신: __UPDATED__ · 매일 자동 업데이트</div>
+    <div class="updated">마지막 갱신: __UPDATED__ · 3시간마다 자동 업데이트</div>
   </footer>
 </div>
 
@@ -465,6 +536,70 @@ function renderCalendars(){
         <a class="alt-link" href="https://calendar.google.com/calendar/r/settings/addbyurl" target="_blank" rel="noopener" data-copy-first="${icsUrl(cal.file)}">구글에서 “URL을 확인하세요”가 뜨면 · URL로 추가 ↗</a>
       </article>`;
   }).join("");
+}
+
+function kstParts(iso){
+  const raw = new Date(iso);
+  if(isNaN(raw)) return null;
+  const kst = new Date(raw.getTime() + 9 * 3600000);
+  return {
+    month: kst.getUTCMonth() + 1,
+    day: kst.getUTCDate(),
+    hour: kst.getUTCHours(),
+    minute: kst.getUTCMinutes(),
+    weekday: kst.getUTCDay(),
+  };
+}
+
+const WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
+
+function renderBroadcast(){
+  const bc = DATA.broadcast || { count: 0, file: "schedules.ics", members: [], upcoming: [] };
+
+  $("bc-all").innerHTML = `
+    <div class="cal-emoji">📺</div>
+    <h3>확정 방송 (전체)</h3>
+    <p class="desc">시간이 확정된 방송을 멤버 구분 없이 한 캘린더에</p>
+    <p class="meta">${bc.count}개 방송 · ${esc(bc.file)}</p>
+    <div class="btns">
+      <a class="btn btn-apple" href="${webcalUrl(bc.file)}">${ICON_APPLE}아이폰 캘린더</a>
+      <a class="btn btn-google" href="${googleUrl(bc.file)}" target="_blank" rel="noopener">${ICON_GOOGLE}구글 캘린더</a>
+      <button class="btn btn-copy" type="button" data-copy="${icsUrl(bc.file)}">${ICON_COPY}링크 복사</button>
+    </div>
+    <a class="alt-link" href="https://calendar.google.com/calendar/r/settings/addbyurl" target="_blank" rel="noopener" data-copy-first="${icsUrl(bc.file)}">구글에서 “URL을 확인하세요”가 뜨면 · URL로 추가 ↗</a>`;
+
+  const items = bc.upcoming || [];
+  $("bc-list").innerHTML = items.length
+    ? items.map((item) => {
+        const p = kstParts(item.start);
+        if(!p) return "";
+        const when = `${p.month}/${p.day}(${WEEKDAYS[p.weekday]})`;
+        const time = `${p.hour}:${String(p.minute).padStart(2, "0")}`;
+        return `
+          <div class="bc-item">
+            <div class="when"><b>${when}</b>${time}</div>
+            <div class="body">
+              <strong>${esc(item.emoji || "🎥")} ${esc(item.title)}</strong>
+              <span>${esc(item.member)}${item.remark ? " · " + esc(item.remark) : ""}</span>
+            </div>
+          </div>`;
+      }).join("")
+    : '<div class="empty">지금은 시간이 확정된 방송이 없어요. 새로 잡히면 3시간 안에 들어옵니다.</div>';
+
+  const members = bc.members || [];
+  $("bc-members").innerHTML = members.map((member) => `
+    <div class="member">
+      <span class="ico" style="font-size:18px; line-height:1">${esc(member.emoji || "🎥")}</span>
+      <div class="who">
+        <strong>${esc(member.name)}</strong>
+        <span>${esc(member.unit)} · ${member.count}개</span>
+      </div>
+      <div class="mini">
+        <a href="${webcalUrl(member.file)}" title="아이폰 캘린더로 구독">아이폰</a>
+        <a href="${googleUrl(member.file)}" target="_blank" rel="noopener" title="구글 캘린더에 추가">구글</a>
+        <button type="button" data-copy="${icsUrl(member.file)}" title="피드 주소 복사">복사</button>
+      </div>
+    </div>`).join("");
 }
 
 async function copyText(text){
@@ -613,6 +748,7 @@ $("stat-anniv").textContent = DATA.counts.anniversaries;
 $("stat-events").textContent = DATA.counts.events;
 
 renderCalendars();
+renderBroadcast();
 renderDday();
 renderEvents();
 renderNews();
