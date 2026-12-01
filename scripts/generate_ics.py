@@ -493,7 +493,7 @@ def main() -> int:
             "file": "schedules.ics",
             "count": len(broadcasts),
             "members": broadcast_members,
-            "upcoming": upcoming_broadcasts(broadcasts, generated_at, 8),
+            "upcoming": upcoming_broadcasts(broadcasts, generated_at, 6),
         },
     }
 
