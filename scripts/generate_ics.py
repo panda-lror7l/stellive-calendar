@@ -435,13 +435,17 @@ def main() -> int:
     units = recurring_units(anniversaries)
     past_units = anniversaries.get("past_units", [])
     broadcast_members = []
+    emoji_by_name = {
+        m.get("name"): m.get("emoji") for m in schedules_payload.get("members", []) if m.get("name")
+    }
     for member, blocks in member_feeds:
         broadcast_members.append(
             {
                 "id": member["id"],
                 "name": member["name"],
                 "unit": f"{member['generation']} {member['unit']}",
-                "emoji": next((b for b in broadcasts if b.get("member") == member["name"] and b.get("emoji")), {}).get("emoji", "🎥"),
+                "emoji": emoji_by_name.get(member["name"])
+                or next((b for b in broadcasts if b.get("member") == member["name"] and b.get("emoji")), {}).get("emoji", "🎥"),
                 "file": f"schedules/{member['id']}.ics",
                 "count": count_events(blocks),
             }
