@@ -236,11 +236,11 @@ DTSTAMP:20261201T032719Z
 DTSTART;VALUE=DATE:20221228
 DTEND;VALUE=DATE:20221229
 RRULE:FREQ=YEARLY
-SUMMARY:✨ 스텔라이브 결성 기념일
-DESCRIPTION:스텔라이브 결성 기념일 (2022-12-28)\n2022년 12월
-  28일 그룹 결성 (공식 2주년 공지 2024.12.28)\n비공식 팬
-  제작 캘린더입니다. 스텔라이브 공식 서비스가
-  아닙니다.
+SUMMARY:✨ 스텔라이브 만든 날
+DESCRIPTION:스텔라이브 만든 날 (2022-12-28)\n2022년 12월 28일
+  스텔라이브를 만든 날 (공식 2주년 공지
+  2024.12.28)\n비공식 팬 제작 캘린더입니다. 스텔라이브
+  공식 서비스가 아닙니다.
 CATEGORIES:기념일
 TRANSP:TRANSPARENT
 URL:https://stellive.me/talents
