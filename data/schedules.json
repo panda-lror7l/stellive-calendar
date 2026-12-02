@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:00:51+09:00",
+  "generated": "2026-12-02T20:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -245,7 +245,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + ForgeTax 방송",
+      "title": "저챗 + ForgeTax + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-02T16:55:00"
     },
@@ -299,7 +299,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-02T19:30:00"
     },
