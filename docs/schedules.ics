@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 (전체)
-X-WR-CALDESC:StelLight에 시간이 확정된 방송 일정 23개.
+X-WR-CALDESC:StelLight에 시간이 확정된 방송 일정 24개.
   비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16350@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T040000
 DTEND;TZID=Asia/Seoul:20261201T050000
 SUMMARY:🧭 아라하시 타비 · 저챗 + 스텔 마크 서버 방송
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16353@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T155000
 DTEND;TZID=Asia/Seoul:20261201T165000
 SUMMARY:🧇 네네코 마시로 · 저챗 + DUB NIGHT LIVE + 카페
@@ -54,7 +54,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16345@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T160000
 DTEND;TZID=Asia/Seoul:20261201T170000
 SUMMARY:🐯 코가네 랑 · 저챗 + 세키로: 섀도즈 다이
@@ -71,7 +71,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16304@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T162500
 DTEND;TZID=Asia/Seoul:20261201T172500
 SUMMARY:🪡 토키노 메리 · 저챗 + 카페 탐방 + Storyteller +
@@ -88,7 +88,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16185@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T185000
 DTEND;TZID=Asia/Seoul:20261201T195000
 SUMMARY:🎀 시라유키 히나 · 저챗 + 아주르 프로밀리아
@@ -105,7 +105,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16321@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T200000
 DTEND;TZID=Asia/Seoul:20261201T210000
 SUMMARY:🍷 아카네 리제 · 저챗 + 강지 3D 같이보기 + 스텔
@@ -122,7 +122,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16335@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T210000
 DTEND;TZID=Asia/Seoul:20261201T220000
 SUMMARY:🛼 아오쿠모 린 · 저챗 + 공응연식 공포 진단 +
@@ -139,7 +139,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16362@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261201T230000
 DTEND;TZID=Asia/Seoul:20261202T000000
 SUMMARY:🌸 하나요 히요리 · 스페이스
@@ -154,7 +154,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16379@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T020000
 DTEND;TZID=Asia/Seoul:20261202T030000
 SUMMARY:⚔️ 유즈하 리코 · 스페이스
@@ -169,7 +169,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16355@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T131000
 DTEND;TZID=Asia/Seoul:20261202T141000
 SUMMARY:💜 사키하네 후야 · 아주르 프로밀리아 방송
@@ -184,7 +184,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16382@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T141000
 DTEND;TZID=Asia/Seoul:20261202T151000
 SUMMARY:🥔 강지 · 저챗 + 전력적 팀 전투 방송
@@ -198,12 +198,28 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16378@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261202T063050Z
+DTSTART;TZID=Asia/Seoul:20261202T152500
+DTEND;TZID=Asia/Seoul:20261202T162500
+SUMMARY:☪️ 아야츠노 유니 · 저챗 + 게임 + 스텔 마크
+  서버 방송
+DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + 게임 + 스텔
+  마크 서버 방송\n시작: 2026.12.02 (수) 15:25 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16313@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T153000
 DTEND;TZID=Asia/Seoul:20261202T163000
-SUMMARY:🪦 시즈키 토아 · 방송 예정
-DESCRIPTION:시즈키 토아 확정 방송\n방송 예정\n시작:
+SUMMARY:🪦 시즈키 토아 · 저챗 방송
+DESCRIPTION:시즈키 토아 확정 방송\n저챗 방송\n시작:
   2026.12.02 (수) 15:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -213,24 +229,8 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
-UID:stellight-16378@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
-DTSTART;TZID=Asia/Seoul:20261202T153000
-DTEND;TZID=Asia/Seoul:20261202T163000
-SUMMARY:☪️ 아야츠노 유니 · 저챗 + 게임 + 스텔 마크
-  서버 방송 예정
-DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + 게임 + 스텔
-  마크 서버 방송 예정\n시작: 2026.12.02 (수) 15:30 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16349@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:🧭 아라하시 타비 · -17:00 저챗 + DUB NIGHT LIVE 합방
@@ -247,7 +247,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16380@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:🐯 코가네 랑 · 방송 예정
@@ -262,7 +262,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16347@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T170000
 DTEND;TZID=Asia/Seoul:20261202T180000
 SUMMARY:🧇 네네코 마시로 · 저챗 + ForgeTax + DUB NIGHT LIVE
@@ -279,7 +279,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16381@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T170000
 DTEND;TZID=Asia/Seoul:20261202T180000
 SUMMARY:🪡 토키노 메리 · 방송 예정
@@ -293,8 +293,24 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16332@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261202T063050Z
+DTSTART;TZID=Asia/Seoul:20261202T173000
+DTEND;TZID=Asia/Seoul:20261202T183000
+SUMMARY:🔫 하나코 나나 · 저챗 + 붕괴: 넥서스 아니마
+  방송 예정
+DESCRIPTION:하나코 나나 확정 방송\n저챗 + 붕괴: 넥서스
+  아니마 방송 예정\n시작: 2026.12.02 (수) 17:30 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16346@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T200000
 DTEND;TZID=Asia/Seoul:20261202T210000
 SUMMARY:🎀 시라유키 히나 · DUB NIGHT LIVE 합방 예정*
@@ -310,7 +326,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16348@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261202T200000
 DTEND;TZID=Asia/Seoul:20261202T210000
 SUMMARY:🍷 아카네 리제 · DUB NIGHT LIVE 합방 예정*
@@ -326,7 +342,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16337@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261204T200000
 DTEND;TZID=Asia/Seoul:20261204T210000
 SUMMARY:🛼 아오쿠모 린 · 광고 방송 예정
@@ -341,7 +357,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16246@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261206T200000
 DTEND;TZID=Asia/Seoul:20261206T210000
 SUMMARY:🪦 시즈키 토아 · ASMR 현실합방 (w. 요리)* 예정
@@ -357,7 +373,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16177@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261206T200000
 DTEND;TZID=Asia/Seoul:20261206T210000
 SUMMARY:🌸 하나요 히요리 · ASMR 현실합방 (w. 토아) 예정
@@ -372,7 +388,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16300@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
+DTSTAMP:20261202T063050Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🥔 강지 · 'OUR LITTLE CHRISTMAS' 콘서트 예정

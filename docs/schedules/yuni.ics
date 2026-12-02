@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16378@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T060057Z
-DTSTART;TZID=Asia/Seoul:20261202T153000
-DTEND;TZID=Asia/Seoul:20261202T163000
-SUMMARY:☪️ 저챗 + 게임 + 스텔 마크 서버 방송 예정
+DTSTAMP:20261202T063050Z
+DTSTART;TZID=Asia/Seoul:20261202T152500
+DTEND;TZID=Asia/Seoul:20261202T162500
+SUMMARY:☪️ 저챗 + 게임 + 스텔 마크 서버 방송
 DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + 게임 + 스텔
-  마크 서버 방송 예정\n시작: 2026.12.02 (수) 15:30 KST\n종료
+  마크 서버 방송\n시작: 2026.12.02 (수) 15:25 KST\n종료
   시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
   StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.

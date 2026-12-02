@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:00:57+09:00",
+  "generated": "2026-12-02T15:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -214,20 +214,20 @@
       "start": "2026-12-02T14:10:00"
     },
     {
-      "id": 16313,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "방송 예정",
-      "remark": "",
-      "start": "2026-12-02T15:30:00"
-    },
-    {
       "id": 16378,
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 게임 + 스텔 마크 서버 방송 예정",
+      "title": "저챗 + 게임 + 스텔 마크 서버 방송",
+      "remark": "",
+      "start": "2026-12-02T15:25:00"
+    },
+    {
+      "id": 16313,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-02T15:30:00"
     },
@@ -266,6 +266,15 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2026-12-02T17:00:00"
+    },
+    {
+      "id": 16332,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "저챗 + 붕괴: 넥서스 아니마 방송 예정",
+      "remark": "",
+      "start": "2026-12-02T17:30:00"
     },
     {
       "id": 16346,
