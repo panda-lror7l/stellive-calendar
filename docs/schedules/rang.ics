@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 코가네 랑
-X-WR-CALDESC:코가네 랑의 확정 방송 일정 2개.
+X-WR-CALDESC:코가네 랑의 확정 방송 일정 1개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,25 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16345@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T143052Z
-DTSTART;TZID=Asia/Seoul:20261201T160000
-DTEND;TZID=Asia/Seoul:20261201T170000
-SUMMARY:🐯 저챗 + 세키로: 섀도즈 다이 트와이스 + 스텔
-  마크 서버 방송
-DESCRIPTION:코가네 랑 확정 방송\n저챗 + 세키로: 섀도즈
-  다이 트와이스 + 스텔 마크 서버 방송\n시작: 2026.12.01
-  (화) 16:00 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16380@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T143052Z
+DTSTAMP:20261202T150053Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:🐯 저챗 + 불과 얼음의 춤 + 젓가락질 개론 + 스텔
