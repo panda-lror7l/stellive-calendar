@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T14:01:00+09:00",
+  "generated": "2026-12-02T14:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -203,6 +203,24 @@
       "title": "아주르 프로밀리아 방송",
       "remark": "",
       "start": "2026-12-02T13:10:00"
+    },
+    {
+      "id": 16382,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-02T14:10:00"
+    },
+    {
+      "id": 16313,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-02T15:30:00"
     },
     {
       "id": 16378,
