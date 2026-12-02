@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 토키노 메리
-X-WR-CALDESC:토키노 메리의 확정 방송 일정 1개.
+X-WR-CALDESC:토키노 메리의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16304@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T053051Z
+DTSTAMP:20261202T060057Z
 DTSTART;TZID=Asia/Seoul:20261201T162500
 DTEND;TZID=Asia/Seoul:20261201T172500
 SUMMARY:🪡 저챗 + 카페 탐방 + Storyteller + 스텔 마크 서버
@@ -33,6 +33,21 @@ DESCRIPTION:토키노 메리 확정 방송\n저챗 + 카페 탐방 +
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16381@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261202T060057Z
+DTSTART;TZID=Asia/Seoul:20261202T170000
+DTEND;TZID=Asia/Seoul:20261202T180000
+SUMMARY:🪡 방송 예정
+DESCRIPTION:토키노 메리 확정 방송\n방송 예정\n시작:
+  2026.12.02 (수) 17:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

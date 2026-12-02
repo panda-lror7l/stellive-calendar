@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T14:30:51+09:00",
+  "generated": "2026-12-02T15:00:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -209,7 +209,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 방송",
+      "title": "저챗 + 전력적 팀 전투 방송",
       "remark": "",
       "start": "2026-12-02T14:10:00"
     },
@@ -227,9 +227,27 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "게임 + 스텔 마크 서버 방송 예정",
+      "title": "저챗 + 게임 + 스텔 마크 서버 방송 예정",
       "remark": "",
       "start": "2026-12-02T15:30:00"
+    },
+    {
+      "id": 16349,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "-17:00 저챗 + DUB NIGHT LIVE 합방 예정*",
+      "remark": "*w. 히나, 시로, 리제",
+      "start": "2026-12-02T16:00:00"
+    },
+    {
+      "id": 16380,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-02T16:00:00"
     },
     {
       "id": 16347,
@@ -241,21 +259,21 @@
       "start": "2026-12-02T17:00:00"
     },
     {
+      "id": 16381,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-02T17:00:00"
+    },
+    {
       "id": 16346,
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
       "title": "DUB NIGHT LIVE 합방 예정*",
       "remark": "*w. 시로, 리제, 타비",
-      "start": "2026-12-02T20:00:00"
-    },
-    {
-      "id": 16349,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "DUB NIGHT LIVE 합방 예정*",
-      "remark": "*w. 히나, 시로, 리제",
       "start": "2026-12-02T20:00:00"
     },
     {
