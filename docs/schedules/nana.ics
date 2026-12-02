@@ -22,15 +22,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16332@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T083058Z
-DTSTART;TZID=Asia/Seoul:20261202T173000
-DTEND;TZID=Asia/Seoul:20261202T183000
-SUMMARY:🔫 저챗 + 붕괴: 넥서스 아니마 방송 예정
+DTSTAMP:20261202T090055Z
+DTSTART;TZID=Asia/Seoul:20261202T173500
+DTEND;TZID=Asia/Seoul:20261202T183500
+SUMMARY:🔫 저챗 + 붕괴: 넥서스 아니마 방송
 DESCRIPTION:하나코 나나 확정 방송\n저챗 + 붕괴: 넥서스
-  아니마 방송 예정\n시작: 2026.12.02 (수) 17:30 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  아니마 방송\n시작: 2026.12.02 (수) 17:35 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

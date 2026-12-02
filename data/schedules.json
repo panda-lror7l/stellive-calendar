@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T17:30:58+09:00",
+  "generated": "2026-12-02T18:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -218,7 +218,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + DUB NIGHT LIVE 합방*",
+      "title": "저챗 + 카페 탐방 + DUB NIGHT LIVE 합방*",
       "remark": "*w. 히나, 시로, 리제",
       "start": "2026-12-02T16:00:00"
     },
@@ -236,7 +236,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 공응연식 공포 진단 + DUB NIGHT LIVE 합방*",
+      "title": "저챗 + 공응연식 공포 진단 + 스텔 마크 서버 + DUB NIGHT LIVE 합방*",
       "remark": "*w. 히나, 리제, 타비",
       "start": "2026-12-02T16:40:00"
     },
@@ -245,7 +245,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 방송",
+      "title": "저챗 + ForgeTax 방송",
       "remark": "",
       "start": "2026-12-02T16:55:00"
     },
@@ -263,9 +263,9 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 붕괴: 넥서스 아니마 방송 예정",
+      "title": "저챗 + 붕괴: 넥서스 아니마 방송",
       "remark": "",
-      "start": "2026-12-02T17:30:00"
+      "start": "2026-12-02T17:35:00"
     },
     {
       "id": 16346,
