@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T13:30:51+09:00",
+  "generated": "2026-12-02T14:01:00+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -205,6 +205,15 @@
       "start": "2026-12-02T13:10:00"
     },
     {
+      "id": 16378,
+      "stellarId": 2,
+      "member": "아야츠노 유니",
+      "emoji": "☪️",
+      "title": "게임 + 스텔 마크 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-02T15:30:00"
+    },
+    {
       "id": 16347,
       "stellarId": 4,
       "member": "네네코 마시로",
@@ -237,7 +246,7 @@
       "member": "아카네 리제",
       "emoji": "🍷",
       "title": "DUB NIGHT LIVE 합방 예정*",
-      "remark": "w. 히나, 시로, 타비",
+      "remark": "*w. 히나, 시로, 타비",
       "start": "2026-12-02T20:00:00"
     },
     {
