@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16185@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T073051Z
+DTSTAMP:20261202T080051Z
 DTSTART;TZID=Asia/Seoul:20261201T185000
 DTEND;TZID=Asia/Seoul:20261201T195000
 SUMMARY:🎀 저챗 + 아주르 프로밀리아 광고 + 카페 탐방 +
@@ -39,13 +39,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16346@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T073051Z
-DTSTART;TZID=Asia/Seoul:20261202T200000
-DTEND;TZID=Asia/Seoul:20261202T210000
-SUMMARY:🎀 DUB NIGHT LIVE 합방 예정*
-DESCRIPTION:시라유키 히나 확정 방송\nDUB NIGHT LIVE 합방
-  예정*\n비고: *w. 시로\, 리제\, 타비\n시작: 2026.12.02 (수)
-  20:00 KST\n종료 시각은 StelLight에 없어 60분으로
+DTSTAMP:20261202T080051Z
+DTSTART;TZID=Asia/Seoul:20261202T183000
+DTEND;TZID=Asia/Seoul:20261202T193000
+SUMMARY:🎀 DUB NIGHT LIVE 합방* 예정
+DESCRIPTION:시라유키 히나 확정 방송\nDUB NIGHT LIVE 합방*
+  예정\n비고: *w. 시로\, 리제\, 타비\n시작: 2026.12.02 (수)
+  18:30 KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.

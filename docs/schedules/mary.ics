@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16304@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T073051Z
+DTSTAMP:20261202T080051Z
 DTSTART;TZID=Asia/Seoul:20261201T162500
 DTEND;TZID=Asia/Seoul:20261201T172500
 SUMMARY:🪡 저챗 + 카페 탐방 + Storyteller + 스텔 마크 서버
@@ -39,12 +39,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16381@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261202T073051Z
-DTSTART;TZID=Asia/Seoul:20261202T170000
-DTEND;TZID=Asia/Seoul:20261202T180000
-SUMMARY:🪡 방송 예정
-DESCRIPTION:토키노 메리 확정 방송\n방송 예정\n시작:
-  2026.12.02 (수) 17:00 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20261202T080051Z
+DTSTART;TZID=Asia/Seoul:20261202T165500
+DTEND;TZID=Asia/Seoul:20261202T175500
+SUMMARY:🪡 저챗 방송
+DESCRIPTION:토키노 메리 확정 방송\n저챗 방송\n시작:
+  2026.12.02 (수) 16:55 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.

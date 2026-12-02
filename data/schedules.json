@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T16:30:51+09:00",
+  "generated": "2026-12-02T17:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -191,7 +191,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 전력적 팀 전투 방송",
+      "title": "저챗 + 전력적 팀 전투 + TCG Card Shop Simulator 방송",
       "remark": "",
       "start": "2026-12-02T14:10:00"
     },
@@ -200,7 +200,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 포트나이트 + 스텔 마크 서버 방송",
+      "title": "저챗 + 포트나이트 + 고시원 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-02T15:20:00"
     },
@@ -209,7 +209,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + 공응연식 공포 진단 방송",
       "remark": "",
       "start": "2026-12-02T15:30:00"
     },
@@ -236,25 +236,25 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + ForgeTax + DUB NIGHT LIVE 합방 예정*",
+      "title": "저챗 + 공응연식 공포 진단 + DUB NIGHT LIVE 합방*",
       "remark": "*w. 히나, 리제, 타비",
-      "start": "2026-12-02T17:00:00"
-    },
-    {
-      "id": 16326,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저채ㅐㅅ",
-      "remark": "",
-      "start": "2026-12-02T17:00:00"
+      "start": "2026-12-02T16:40:00"
     },
     {
       "id": 16381,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "방송 예정",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-02T16:55:00"
+    },
+    {
+      "id": 16326,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "저챗 + 더 롱 다크 방송 예정",
       "remark": "",
       "start": "2026-12-02T17:00:00"
     },
@@ -272,16 +272,16 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "DUB NIGHT LIVE 합방 예정*",
+      "title": "DUB NIGHT LIVE 합방* 예정",
       "remark": "*w. 시로, 리제, 타비",
-      "start": "2026-12-02T20:00:00"
+      "start": "2026-12-02T18:30:00"
     },
     {
       "id": 16348,
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "DUB NIGHT LIVE 합방 예정*",
+      "title": "DUB NIGHT LIVE 합방* 예정",
       "remark": "*w. 히나, 시로, 타비",
       "start": "2026-12-02T20:00:00"
     },
