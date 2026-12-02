@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:30:57+09:00",
+  "generated": "2026-12-03T01:00:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -119,7 +119,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 전력적 팀 전투 + TCG Card Shop Simulator + 배틀그라운드 합방 (w. 쩡혁, 백곰파, 후추)",
+      "title": "저챗 + 전력적 팀 전투 + TCG Card Shop Simulator + 배틀그라운드/발로란트 합방 (w. 쩡혁, 백곰파, 후추)",
       "remark": "",
       "start": "2026-12-02T14:10:00"
     },
@@ -232,11 +232,20 @@
       "start": "2026-12-02T19:30:00"
     },
     {
+      "id": 16364,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "- 16:30 저챗 + ForgeTax 방송 예정",
+      "remark": "",
+      "start": "2026-12-03T16:00:00"
+    },
+    {
       "id": 16394,
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "-19:00 저챗 + 테라리아 방송 예정",
+      "title": "- 19:00 저챗 + 테라리아 방송 예정",
       "remark": "",
       "start": "2026-12-03T18:00:00"
     },
