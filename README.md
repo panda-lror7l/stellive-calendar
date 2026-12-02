@@ -143,4 +143,12 @@ python3 -m unittest discover -s tests -v
 
 ## 라이선스
 
-MIT License · Copyright (c) 2026 panda-lror7l
+이 저장소의 **코드는 커스텀 라이선스**를 따릅니다. — `Panda-LrOr7l Custom Source License (Non-Publication, Attribution Required)` · `Copyright (c) 2026 panda-lror7l`
+전문은 [LICENSE](LICENSE)에 있으며, 요약하면 다음과 같습니다.
+
+- **허용** — 비상업적·개인적 목적에 한해 **사용 · 복사 · 수정 · 병합**
+- **금지** — 원작자의 사전 서면 허가 없는 **출판**(인쇄물·전자책·상업용 패키지·유료 서비스 등)과 상업적·영리적 판매·제공
+- **배포 시** — 비상업적 공유라도 원작자(`panda-lror7l`) 표시, 원본 저장소 출처, 라이선스 전문을 그대로 함께 표시
+- **위반 시** — 부여된 권리가 즉시 자동 종료
+
+본 라이선스는 이 저장소의 코드에만 적용되며, 스텔라이브(STELLIVE) 및 각 원저작자(StelLight 등)의 이름·프로필·일정·음원·영상·아트워크 등 제3자 콘텐츠에는 적용되지 않습니다.
