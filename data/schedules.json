@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T00:31:01+09:00",
+  "generated": "2026-12-04T01:00:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -203,6 +203,24 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-04T00:00:00"
+    },
+    {
+      "id": 16412,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-04T00:30:00"
+    },
+    {
+      "id": 16413,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-04T00:40:08"
     },
     {
       "id": 16405,
