@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 네네코 마시로
-X-WR-CALDESC:네네코 마시로의 확정 방송 일정 2개.
+X-WR-CALDESC:네네코 마시로의 확정 방송 일정 1개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,25 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16347@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T133057Z
-DTSTART;TZID=Asia/Seoul:20261202T164000
-DTEND;TZID=Asia/Seoul:20261202T174000
-SUMMARY:🧇 저챗 + 공응연식 공포 진단 + 스텔 마크 서버 +
-  DUB NIGHT LIVE 합방*
-DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 공응연식
-  공포 진단 + 스텔 마크 서버 + DUB NIGHT LIVE 합방*\n비고:
-  *w. 히나\, 리제\, 타비\n시작: 2026.12.02 (수) 16:40 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16364@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T133057Z
+DTSTAMP:20261203T150053Z
 DTSTART;TZID=Asia/Seoul:20261203T161500
 DTEND;TZID=Asia/Seoul:20261203T171500
 SUMMARY:🧇 저챗 + ForgeTax + DUB NIGHT LIVE* + 카페 탐방 방송
