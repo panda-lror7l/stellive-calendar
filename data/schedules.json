@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:30:51+09:00",
+  "generated": "2026-12-03T20:00:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,7 +272,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 그림 + 젠레스 존 제로 방송",
+      "title": "저챗 + 그림 + 젠레스 존 제로 + 로블록스 방송",
       "remark": "",
       "start": "2026-12-03T17:25:00"
     },
@@ -299,7 +299,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 테라리아 방송",
+      "title": "저챗 + 카페 탐방 + 테라리아 방송",
       "remark": "",
       "start": "2026-12-03T19:00:00"
     },
