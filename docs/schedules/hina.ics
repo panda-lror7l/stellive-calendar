@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16346@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T093052Z
+DTSTAMP:20261203T100051Z
 DTSTART;TZID=Asia/Seoul:20261202T183000
 DTEND;TZID=Asia/Seoul:20261202T193000
 SUMMARY:🎀 저챗 + DUB NIGHT LIVE 합방*
@@ -38,11 +38,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16358@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T093052Z
+DTSTAMP:20261203T100051Z
 DTSTART;TZID=Asia/Seoul:20261203T183000
 DTEND;TZID=Asia/Seoul:20261203T193000
-SUMMARY:🎀 방송 예정
-DESCRIPTION:시라유키 히나 확정 방송\n방송 예정\n시작:
+SUMMARY:🎀 저챗 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
   2026.12.03 (목) 18:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
