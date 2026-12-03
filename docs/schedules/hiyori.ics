@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나요 히요리
-X-WR-CALDESC:하나요 히요리의 확정 방송 일정 2개.
+X-WR-CALDESC:하나요 히요리의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16391@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T173052Z
+DTSTAMP:20261203T210051Z
 DTSTART;TZID=Asia/Seoul:20261203T213000
 DTEND;TZID=Asia/Seoul:20261203T223000
 SUMMARY:🌸 스텔 마크 서버 + 저챗 + IQ 테스트 + 공응연식
@@ -38,8 +38,23 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16415@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261203T210051Z
+DTSTART;TZID=Asia/Seoul:20261204T210000
+DTEND;TZID=Asia/Seoul:20261204T220000
+SUMMARY:🌸 방송 예정
+DESCRIPTION:하나요 히요리 확정 방송\n방송 예정\n시작:
+  2026.12.04 (금) 21:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16177@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T173052Z
+DTSTAMP:20261203T210051Z
 DTSTART;TZID=Asia/Seoul:20261206T200000
 DTEND;TZID=Asia/Seoul:20261206T210000
 SUMMARY:🌸 ASMR 현실합방 (w. 토아) 예정

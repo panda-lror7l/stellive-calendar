@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T02:30:52+09:00",
+  "generated": "2026-12-04T06:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -248,6 +248,15 @@
       "title": "광고 방송 예정",
       "remark": "",
       "start": "2026-12-04T20:00:00"
+    },
+    {
+      "id": 16415,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-04T21:00:00"
     },
     {
       "id": 16406,
