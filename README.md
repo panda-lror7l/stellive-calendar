@@ -78,7 +78,8 @@ URL에 파일 이름을 바꿔 넣으면 어떤 캘린더든 같은 방식으로
   어제부터 30일 뒤까지, 시작 시각은 `Asia/Seoul` 기준. `SUMMARY`는 `🧭 멤버 · 방송 제목`,
   `DESCRIPTION`에는 멤버명·비고(`remark`)·출처(StelLight, MIT)가 들어갑니다.
   - 전체(`schedules.ics`)와 **활동 중 14명 멤버별**(`schedules/{member}.ics`) 피드를 따로 만듭니다.
-  - `UID`는 `stellight-{일정 id}@stellive-calendar.panda-lror7l.github.io` 로 고정해, 다시 만들어도 중복 일정이 생기지 않습니다.
+  - 전체 피드(`schedules.ics`)에는 방송과 함께 **멤버 생일·데뷔 기념일·기수 기념일**도 하루 종일 일정(`VALUE=DATE`, `RRULE:FREQ=YEARLY`)으로 들어갑니다. 30분 크론이 다시 만들어도 같은 자리에 다시 들어갑니다.
+  - `UID`는 방송이 `stellight-{일정 id}@…`, 생일이 `birthday-{멤버 id}@…`, 데뷔 기념일이 `debut-{멤버 id}@…` 로 고정돼, 다시 만들어도 중복 일정이 생기지 않습니다.
   - 제목이 **“휴방”** 인 항목과 졸업 멤버(아이리 칸나·이브) 일정은 뺍니다. 시간이 확정되지 않은 “방송 예정”도 넣지 않습니다.
   - StelLight에 종료 시각이 없어서 **1시간** 일정으로 표시합니다.
 

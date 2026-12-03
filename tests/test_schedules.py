@@ -154,10 +154,43 @@ class BroadcastFeedTest(unittest.TestCase):
         lines = unfold(self.raw_all)
         uids = [line for line in lines if line.startswith("UID:")]
         self.assertTrue(uids)
+        prefixes = ("stellight-", "birthday-", "debut-", "anniversary-")
         for uid in uids:
-            self.assertTrue(uid.startswith("UID:stellight-"), uid)
+            self.assertTrue(any(uid.startswith("UID:" + p) for p in prefixes), uid)
             self.assertTrue(uid.endswith("@" + gen.UID_DOMAIN), uid)
         self.assertEqual(len(uids), len(set(uids)))
+
+    def test_includes_member_birthdays_and_debut_anniversaries(self):
+        lines = unfold(self.raw_all)
+        joined = "\n".join(lines)
+        self.assertIn("UID:birthday-tabi@" + gen.UID_DOMAIN, joined)
+        self.assertIn("SUMMARY:🎂 아라하시 타비 생일", joined)
+        self.assertIn("UID:debut-tabi@" + gen.UID_DOMAIN, joined)
+        self.assertIn("SUMMARY:🎉 아라하시 타비 데뷔 기념일", joined)
+        # 생일·데뷔 기념일은 종일 일정(VALUE=DATE)이고 매년 반복된다.
+        events: list[list[str]] = []
+        current: list[str] = []
+        for line in lines:
+            if line == "BEGIN:VEVENT":
+                current = []
+            elif line == "END:VEVENT":
+                events.append(current)
+            else:
+                current.append(line)
+        anniversary = [e for e in events if any(l.startswith("UID:birthday-") or l.startswith("UID:debut-") for l in e)]
+        self.assertEqual(len(anniversary), 28)
+        for event in anniversary:
+            self.assertIn("DTSTART;VALUE=DATE:", "\n".join(event))
+            self.assertIn("RRULE:FREQ=YEARLY", event)
+            self.assertIn("DTEND;VALUE=DATE:", "\n".join(event))
+
+    def test_birthdays_survive_on_every_run(self):
+        # 크론이 위에서 덮어씌워도 생일·기념일이 빠지지 않는다.
+        first = (ROOT / "docs" / "schedules.ics").read_bytes().decode("utf-8")
+        gen.main()
+        second = (ROOT / "docs" / "schedules.ics").read_bytes().decode("utf-8")
+        self.assertEqual(first, second)
+        self.assertIn("UID:birthday-yuni@" + gen.UID_DOMAIN, "\n".join(unfold(second)))
 
     def test_seoul_times_and_one_hour(self):
         lines = unfold(self.raw_all)

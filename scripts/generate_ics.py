@@ -201,6 +201,30 @@ def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
     return blocks
 
 
+def debut_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
+    """활동 멤버의 데뷔 기념일. 데뷔한 날을 시작으로 매년 같은 날짜에 반복한다."""
+    blocks: list[str] = []
+    for member in active_members(anniversaries):
+        start = date.fromisoformat(member["debut"])
+        description = (
+            f"{member['name']} ({member['generation']} {member['unit']}) 데뷔 기념일\n"
+            f"데뷔: {start.year}.{start.month:02d}.{start.day:02d}\n"
+            f"공식 프로필: {member['profile']}\n{DISCLAIMER}"
+        )
+        blocks += event_block(
+            uid=f"debut-{member['id']}@{UID_DOMAIN}",
+            summary=f"🎉 {member['name']} 데뷔 기념일",
+            description=description,
+            categories="데뷔 기념일",
+            dtstamp=dtstamp,
+            dtstart=date_line("DTSTART", start),
+            dtend=date_line("DTEND", start + timedelta(days=1)),
+            rrule="FREQ=YEARLY",
+            url=member["profile"],
+        )
+    return blocks
+
+
 def parse_local(value: str) -> datetime:
     """StelLight는 오프셋 없는 KST 로컬 시각을 준다."""
     parsed = datetime.fromisoformat(value)
@@ -388,6 +412,7 @@ def main() -> int:
     dtstamp = stamp(generated_at)
 
     birthdays = anniversary_blocks(anniversaries, dtstamp)
+    debuts = debut_blocks(anniversaries, dtstamp)
     event_list = event_blocks(events, dtstamp)
     broadcast_list = broadcast_blocks(broadcasts, dtstamp)
 
@@ -413,10 +438,14 @@ def main() -> int:
             "스텔라이브 공지 기반 굿즈 판매·행사 일정. " + DISCLAIMER,
             event_list,
         ),
+        # 확정 방송 피드에도 생일·데뷔 기념일을 함께 담는다. 30분 크론이 다시 만들어도
+        # 이 함수가 매번 같은 블록을 넣으므로 사라지지 않는다.
         "schedules.ics": calendar(
             "스텔라이브 확정 방송 (전체)",
-            f"StelLight에 시간이 확정된 방송 일정 {count_events(broadcast_list)}개. " + DISCLAIMER,
-            broadcast_list,
+            f"StelLight에 시간이 확정된 방송 일정 {count_events(broadcast_list)}개와 "
+            f"멤버 생일·데뷔 기념일 {count_events(birthdays) + count_events(debuts)}개(기수 기념일 포함). "
+            + DISCLAIMER,
+            birthdays + debuts + broadcast_list,
         ),
     }
     for member, blocks in member_feeds:
