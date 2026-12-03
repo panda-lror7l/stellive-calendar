@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T15:00:51+09:00",
+  "generated": "2026-12-03T16:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -236,9 +236,18 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-03T15:30:00"
+    },
+    {
+      "id": 16400,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-03T15:55:00"
     },
     {
       "id": 16364,
@@ -250,20 +259,11 @@
       "start": "2026-12-03T16:00:00"
     },
     {
-      "id": 16400,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "방송 예정",
-      "remark": "",
-      "start": "2026-12-03T16:00:00"
-    },
-    {
       "id": 16331,
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 마법소녀의 마녀재판 방송 예정",
+      "title": "저챗 + 마법소녀의 마녀재판 방송",
       "remark": "",
       "start": "2026-12-03T16:00:00"
     },
@@ -274,6 +274,15 @@
       "emoji": "💜",
       "title": "- 19:00 저챗 + 테라리아 방송 예정",
       "remark": "",
+      "start": "2026-12-03T18:00:00"
+    },
+    {
+      "id": 16393,
+      "stellarId": 2,
+      "member": "아야츠노 유니",
+      "emoji": "☪️",
+      "title": "방송 예정",
+      "remark": "커버곡은 일정이 안 맞아서 미뤄짐",
       "start": "2026-12-03T18:00:00"
     },
     {

@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16332@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T060051Z
+DTSTAMP:20261203T070051Z
 DTSTART;TZID=Asia/Seoul:20261202T173500
 DTEND;TZID=Asia/Seoul:20261202T183500
 SUMMARY:🔫 저챗 + 붕괴: 넥서스 아니마 + 이터널 리턴 방송
@@ -38,12 +38,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16331@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T060051Z
+DTSTAMP:20261203T070051Z
 DTSTART;TZID=Asia/Seoul:20261203T160000
 DTEND;TZID=Asia/Seoul:20261203T170000
-SUMMARY:🔫 저챗 + 마법소녀의 마녀재판 방송 예정
+SUMMARY:🔫 저챗 + 마법소녀의 마녀재판 방송
 DESCRIPTION:하나코 나나 확정 방송\n저챗 + 마법소녀의
-  마녀재판 방송 예정\n시작: 2026.12.03 (목) 16:00 KST\n종료
+  마녀재판 방송\n시작: 2026.12.03 (목) 16:00 KST\n종료
   시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
   StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
