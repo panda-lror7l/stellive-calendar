@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T20:00:53+09:00",
+  "generated": "2026-12-03T20:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -245,7 +245,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 공응연식 공포 진단 방송",
+      "title": "저챗 + 공응연식 공포 진단 + 카페 탐방 + 소시지에 관한 이상한 게임 방송",
       "remark": "",
       "start": "2026-12-03T15:55:00"
     },
@@ -263,8 +263,8 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + ForgeTax 방송",
-      "remark": "",
+      "title": "저챗 + ForgeTax + DUB NIGHT LIVE* + 카페 탐방 방송",
+      "remark": "*유니버스 합방 다시보기",
       "start": "2026-12-03T16:15:00"
     },
     {
@@ -281,7 +281,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 유튜버 가챠 방송",
+      "title": "저챗 + 유튜버 가챠 + 헬테이커 방송",
       "remark": "",
       "start": "2026-12-03T18:00:00"
     },
@@ -290,7 +290,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 방송",
+      "title": "저챗 + 포켓몬 성격 테스트 방송",
       "remark": "",
       "start": "2026-12-03T18:30:00"
     },
@@ -299,7 +299,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 카페 탐방 + 테라리아 방송",
+      "title": "저챗 + 카페 탐방 + 공응연식 공포 진단 + 테라리아 방송",
       "remark": "",
       "start": "2026-12-03T19:00:00"
     },
