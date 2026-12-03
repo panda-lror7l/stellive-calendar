@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16378@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T083053Z
+DTSTAMP:20261203T090242Z
 DTSTART;TZID=Asia/Seoul:20261202T152000
 DTEND;TZID=Asia/Seoul:20261202T162000
 SUMMARY:☪️ 저챗 + 포트나이트 + 고시원 + 스텔 마크 서버
@@ -39,16 +39,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16393@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T083053Z
+DTSTAMP:20261203T090242Z
 DTSTART;TZID=Asia/Seoul:20261203T180000
 DTEND;TZID=Asia/Seoul:20261203T190000
-SUMMARY:☪️ 방송 예정
-DESCRIPTION:아야츠노 유니 확정 방송\n방송 예정\n비고:
-  커버곡은 일정이 안 맞아서 미뤄짐\n시작: 2026.12.03 (목)
-  18:00 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+SUMMARY:☪️ 저챗 방송
+DESCRIPTION:아야츠노 유니 확정 방송\n저챗 방송\n시작:
+  2026.12.03 (목) 18:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
