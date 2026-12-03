@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:00:52+09:00",
+  "generated": "2026-12-03T14:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -232,11 +232,29 @@
       "start": "2026-12-02T19:30:00"
     },
     {
+      "id": 16314,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-03T15:30:00"
+    },
+    {
       "id": 16364,
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
       "title": "- 16:30 저챗 + ForgeTax 방송 예정",
+      "remark": "",
+      "start": "2026-12-03T16:00:00"
+    },
+    {
+      "id": 16400,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "방송 예정",
       "remark": "",
       "start": "2026-12-03T16:00:00"
     },
