@@ -31,6 +31,21 @@ def unfold(raw: str) -> list[str]:
     return logical
 
 
+def event_map(raw: str) -> dict[str, str]:
+    """UID 를 키로 VEVENT 본문을 모은다."""
+    events: dict[str, str] = {}
+    current: list[str] = []
+    for line in unfold(raw):
+        if line == "BEGIN:VEVENT":
+            current = []
+        elif line == "END:VEVENT":
+            uid = next((l for l in current if l.startswith("UID:")), "")
+            events[uid] = "\n".join(current)
+        else:
+            current.append(line)
+    return events
+
+
 class IcsFormatTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -78,17 +93,39 @@ class IcsFormatTest(unittest.TestCase):
 
     def test_birthdays_repeat_yearly(self):
         lines = unfold(self.raw["stellive-anniversary.ics"])
-        # 활동 멤버 14명 생일 + 이어지는 기념일 5개 (해체한 1기 기념일 제외)
-        self.assertEqual(sum(1 for line in lines if line == "RRULE:FREQ=YEARLY"), 19)
+        # 활동 멤버 14명 생일 + 설립·에버리스 기념일 2개 + 1~4기 데뷔 기념일 4개
+        self.assertEqual(sum(1 for line in lines if line == "RRULE:FREQ=YEARLY"), 20)
+
+    def test_generation_debut_anniversaries(self):
+        # 1~4기 기수 데뷔 기념일은 전체·생일 기념일·확정 방송 피드에 모두 하루 종일로 들어간다.
+        expected = {
+            "gen1": ("20230107", "✨ 1기 데뷔 기념일"),
+            "gen2": ("20230610", "✨ 2기 유니버스 데뷔 기념일"),
+            "gen3": ("20240518", "✨ 3기 클리셰 데뷔 기념일"),
+            "gen4": ("20261017", "✨ 4기 어비스 데뷔 기념일"),
+        }
+        raw = dict(self.raw)
+        raw["schedules.ics"] = (ROOT / "docs" / "schedules.ics").read_bytes().decode("utf-8")
+        for name in ("stellive-all.ics", "stellive-anniversary.ics", "schedules.ics"):
+            events = event_map(raw[name])
+            for gen_id, (day, summary) in expected.items():
+                uid = f"UID:generation-{gen_id}@{gen.UID_DOMAIN}"
+                self.assertIn(uid, events, name)
+                body = events[uid]
+                self.assertIn(f"DTSTART;VALUE=DATE:{day}", body, name)
+                self.assertIn("RRULE:FREQ=YEARLY", body, name)
+                self.assertIn(f"SUMMARY:{summary}", body, name)
 
     def test_no_disbanded_or_graduated_future_events(self):
         for name in ("stellive-all.ics", "stellive-anniversary.ics"):
             joined = "\n".join(unfold(self.raw[name]))
-            self.assertNotIn("1기 데뷔 기념일", joined, name)
-            self.assertNotIn("anniversary-gen1", joined, name)
-            self.assertNotIn("아이리 칸나", joined, name)
+            # 해체한 유닛(미스틱) 자체는 반복 일정으로 넣지 않는다. 1기 데뷔 기념일은 generation-gen1 로 따로 들어간다.
+            self.assertNotIn("anniversary-mystic", joined, name)
             self.assertNotIn("Mystic", joined, name)
+            self.assertNotIn("미스틱", joined, name)
+            # 졸업한 멤버의 생일은 넣지 않는다.
             self.assertNotIn("birthday-kanna", joined, name)
+            self.assertNotIn("🎂 아이리 칸나 생일", joined, name)
         summaries = [l for l in unfold(self.raw["stellive-all.ics"]) if l.startswith("SUMMARY:")]
         self.assertTrue(any("에버리스" in s for s in summaries), summaries)
 
@@ -109,8 +146,13 @@ class IcsFormatTest(unittest.TestCase):
     def test_recurring_units_and_active_members(self):
         data = json.loads((ROOT / "data" / "anniversaries.json").read_text(encoding="utf-8"))
         unit_ids = [u["id"] for u in gen.recurring_units(data)]
-        self.assertNotIn("gen1", unit_ids)
+        self.assertNotIn("mystic", unit_ids)
         self.assertIn("everys", unit_ids)
+        generations = {g["id"]: g["date"] for g in gen.recurring_generations(data)}
+        self.assertEqual(
+            generations,
+            {"gen1": "2023-01-07", "gen2": "2023-06-10", "gen3": "2024-05-18", "gen4": "2026-10-17"},
+        )
         member_ids = [m["id"] for m in gen.active_members(data)]
         self.assertNotIn("kanna", member_ids)
         self.assertEqual(len(member_ids), 14)

@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 (전체)
 X-WR-CALDESC:StelLight에 시간이 확정된 방송 일정 20개와
-  멤버 생일·데뷔 기념일 33개(기수 기념일 포함).
-  비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+  멤버 생일·데뷔·기수 기념일 34개. 비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -247,36 +246,6 @@ TRANSP:TRANSPARENT
 URL:https://stellive.me/talents
 END:VEVENT
 BEGIN:VEVENT
-UID:anniversary-gen2@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T210051Z
-DTSTART;VALUE=DATE:20230610
-DTEND;VALUE=DATE:20230611
-RRULE:FREQ=YEARLY
-SUMMARY:✨ 2기 유니버스 데뷔 기념일
-DESCRIPTION:2기 유니버스 데뷔 기념일 (2023-06-10)\n2023년 6월
-  10일 시라유키 히나·네네코 마시로\, 6월 11일 아카네
-  리제·아라하시 타비 데뷔\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:기념일
-TRANSP:TRANSPARENT
-URL:https://stellive.me/talents
-END:VEVENT
-BEGIN:VEVENT
-UID:anniversary-gen3@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T210051Z
-DTSTART;VALUE=DATE:20240518
-DTEND;VALUE=DATE:20240519
-RRULE:FREQ=YEARLY
-SUMMARY:✨ 3기 클리셰 데뷔 기념일
-DESCRIPTION:3기 클리셰 데뷔 기념일 (2024-05-18)\n2024년 5월
-  18일 텐코 시부키·아오쿠모 린\, 5월 19일 하나코
-  나나·유즈하 리코 데뷔\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:기념일
-TRANSP:TRANSPARENT
-URL:https://stellive.me/talents
-END:VEVENT
-BEGIN:VEVENT
 UID:anniversary-everys@stellive-calendar.panda-lror7l.github.io
 DTSTAMP:20261203T210051Z
 DTSTART;VALUE=DATE:20250920
@@ -292,17 +261,67 @@ TRANSP:TRANSPARENT
 URL:https://stellive.me/talents
 END:VEVENT
 BEGIN:VEVENT
-UID:anniversary-gen4@stellive-calendar.panda-lror7l.github.io
+UID:generation-gen1@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261203T210051Z
+DTSTART;VALUE=DATE:20230107
+DTEND;VALUE=DATE:20230108
+RRULE:FREQ=YEARLY
+SUMMARY:✨ 1기 데뷔 기념일
+DESCRIPTION:1기 데뷔 기념일 · 2023.01.07\n아이리 칸나
+  2023.01.07 데뷔 (2024.12.02 졸업)\n아야츠노 유니 2023.01.08
+  데뷔\n출처: https://ko.wikipedia.org/wiki/스텔라이브\n비공식
+  팬 제작 캘린더입니다. 스텔라이브 공식 서비스가
+  아닙니다.
+CATEGORIES:기수 기념일
+TRANSP:TRANSPARENT
+URL:https://stellive.me/talents
+END:VEVENT
+BEGIN:VEVENT
+UID:generation-gen2@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261203T210051Z
+DTSTART;VALUE=DATE:20230610
+DTEND;VALUE=DATE:20230611
+RRULE:FREQ=YEARLY
+SUMMARY:✨ 2기 유니버스 데뷔 기념일
+DESCRIPTION:2기 유니버스 데뷔 기념일 · 2023.06.10\n시라유키
+  히나 2023.06.10 데뷔\n네네코 마시로 2023.06.10
+  데뷔\n아카네 리제 2023.06.11 데뷔\n아라하시 타비
+  2023.06.11 데뷔\n출처: https://ko.wikipedia.org/wiki/스텔라이브
+ \n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:기수 기념일
+TRANSP:TRANSPARENT
+URL:https://stellive.me/talents
+END:VEVENT
+BEGIN:VEVENT
+UID:generation-gen3@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261203T210051Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+RRULE:FREQ=YEARLY
+SUMMARY:✨ 3기 클리셰 데뷔 기념일
+DESCRIPTION:3기 클리셰 데뷔 기념일 · 2024.05.18\n텐코
+  시부키 2024.05.18 데뷔\n아오쿠모 린 2024.05.18
+  데뷔\n하나코 나나 2024.05.19 데뷔\n유즈하 리코 2024.05.19
+  데뷔\n출처: https://stellive.me/news/2258\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:기수 기념일
+TRANSP:TRANSPARENT
+URL:https://stellive.me/talents
+END:VEVENT
+BEGIN:VEVENT
+UID:generation-gen4@stellive-calendar.panda-lror7l.github.io
 DTSTAMP:20261203T210051Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 RRULE:FREQ=YEARLY
 SUMMARY:✨ 4기 어비스 데뷔 기념일
-DESCRIPTION:4기 어비스 데뷔 기념일 (2026-10-17)\n2026년 10월
-  17일 시즈키 토아·코가네 랑\, 10월 18일 하나요
-  히요리·토키노 메리 데뷔\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:기념일
+DESCRIPTION:4기 어비스 데뷔 기념일 · 2026.10.17\n시즈키
+  토아 2026.10.17 데뷔\n코가네 랑 2026.10.17 데뷔\n하나요
+  히요리 2026.10.18 데뷔\n토키노 메리 2026.10.18 데뷔\n출처:
+  https://stellive.me/news/14262\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:기수 기념일
 TRANSP:TRANSPARENT
 URL:https://stellive.me/talents
 END:VEVENT

@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "스텔라이브 멤버 생일 · 데뷔 기념일",
-    "updated": "2026-12-02",
-    "note": "생일은 stellive.me 공식 멤버 프로필(2026-12-01 확인) 기준, 데뷔일은 공식 공지와 위키(한국어 위키백과·나무위키) 교차 확인. 졸업 멤버(status=graduated)와 해체 유닛(past_units)은 반복 일정에서 제외합니다.",
+    "updated": "2026-12-04",
+    "note": "생일은 stellive.me 공식 멤버 프로필(2026-12-01 확인) 기준, 데뷔일은 공식 공지와 위키(한국어 위키백과) 교차 확인. 졸업 멤버(status=graduated)의 생일과 해체 유닛(past_units)은 반복 일정에서 빼고, 1~4기 데뷔 기념일은 generations 에서 따로 관리해 매년 반복합니다.",
     "sources": [
       "https://stellive.me/talents",
-      "https://ko.wikipedia.org/wiki/스텔라이브",
-      "https://stellive.me/news"
+      "https://stellive.me/news",
+      "https://ko.wikipedia.org/wiki/스텔라이브"
     ]
   },
   "units": [
@@ -18,42 +18,99 @@
       "note": "2022년 12월 28일 스텔라이브 설립 날 (공식 2주년 공지 2024.12.28)"
     },
     {
-      "id": "gen2",
-      "name": "2기 유니버스 데뷔 기념일",
-      "short": "2기 유니버스",
-      "date": "2023-06-10",
-      "note": "2023년 6월 10일 시라유키 히나·네네코 마시로, 6월 11일 아카네 리제·아라하시 타비 데뷔"
-    },
-    {
-      "id": "gen3",
-      "name": "3기 클리셰 데뷔 기념일",
-      "short": "3기 클리셰",
-      "date": "2024-05-18",
-      "note": "2024년 5월 18일 텐코 시부키·아오쿠모 린, 5월 19일 하나코 나나·유즈하 리코 데뷔"
-    },
-    {
       "id": "everys",
       "name": "에버리스(Everys) 재편 기념일",
       "short": "에버리스",
       "date": "2025-09-20",
       "note": "2025년 9월 20일 사키하네 후야 편입 및 1기 유닛명 에버리스 개편 (2026.09.20 에버리스 1주년 공지)"
+    }
+  ],
+  "generations": [
+    {
+      "id": "gen1",
+      "name": "1기 데뷔 기념일",
+      "short": "1기",
+      "order": 1,
+      "unit_at_debut": "미스틱",
+      "date": "2023-01-07",
+      "members": [
+        { "name": "아이리 칸나", "debut": "2023-01-07", "graduated": "2024-12-02" },
+        { "name": "아야츠노 유니", "debut": "2023-01-08" }
+      ],
+      "note": "2023년 1월 7일 아이리 칸나, 1월 8일 아야츠노 유니 데뷔. 당시 유닛명은 미스틱이었고, 2025년 9월 20일 1기 유닛명이 에버리스로 바뀌었습니다.",
+      "sources": [
+        "https://ko.wikipedia.org/wiki/스텔라이브",
+        "https://stellive.me/news/975"
+      ]
+    },
+    {
+      "id": "gen2",
+      "name": "2기 유니버스 데뷔 기념일",
+      "short": "2기 유니버스",
+      "order": 2,
+      "unit_at_debut": "유니버스",
+      "date": "2023-06-10",
+      "members": [
+        { "name": "시라유키 히나", "debut": "2023-06-10" },
+        { "name": "네네코 마시로", "debut": "2023-06-10" },
+        { "name": "아카네 리제", "debut": "2023-06-11" },
+        { "name": "아라하시 타비", "debut": "2023-06-11" }
+      ],
+      "note": "2023년 6월 10일 시라유키 히나·네네코 마시로, 6월 11일 아카네 리제·아라하시 타비 데뷔",
+      "sources": [
+        "https://ko.wikipedia.org/wiki/스텔라이브",
+        "https://www.youtube.com/watch?v=M7CQ5HnFdsw"
+      ]
+    },
+    {
+      "id": "gen3",
+      "name": "3기 클리셰 데뷔 기념일",
+      "short": "3기 클리셰",
+      "order": 3,
+      "unit_at_debut": "클리셰",
+      "date": "2024-05-18",
+      "members": [
+        { "name": "텐코 시부키", "debut": "2024-05-18" },
+        { "name": "아오쿠모 린", "debut": "2024-05-18" },
+        { "name": "하나코 나나", "debut": "2024-05-19" },
+        { "name": "유즈하 리코", "debut": "2024-05-19" }
+      ],
+      "note": "2024년 5월 18일 텐코 시부키·아오쿠모 린, 5월 19일 하나코 나나·유즈하 리코 데뷔",
+      "sources": [
+        "https://stellive.me/news/2258",
+        "https://stellive.me/news/2203"
+      ]
     },
     {
       "id": "gen4",
       "name": "4기 어비스 데뷔 기념일",
       "short": "4기 어비스",
+      "order": 4,
+      "unit_at_debut": "어비스",
       "date": "2026-10-17",
-      "note": "2026년 10월 17일 시즈키 토아·코가네 랑, 10월 18일 하나요 히요리·토키노 메리 데뷔"
+      "members": [
+        { "name": "시즈키 토아", "debut": "2026-10-17" },
+        { "name": "코가네 랑", "debut": "2026-10-17" },
+        { "name": "하나요 히요리", "debut": "2026-10-18" },
+        { "name": "토키노 메리", "debut": "2026-10-18" }
+      ],
+      "note": "2026년 10월 17일 시즈키 토아·코가네 랑, 10월 18일 하나요 히요리·토키노 메리 데뷔 (10.19 데뷔 완료 공지)",
+      "sources": [
+        "https://stellive.me/news/14262",
+        "https://stellive.me/news/14594",
+        "https://stellive.me/news/14633",
+        "https://stellive.me/news/14696"
+      ]
     }
   ],
   "past_units": [
     {
-      "id": "gen1",
-      "name": "1기 데뷔 기념일",
-      "short": "1기",
+      "id": "mystic",
+      "name": "미스틱 (해체 유닛)",
+      "short": "미스틱",
       "date": "2023-01-07",
       "status": "disbanded",
-      "note": "2023년 1월 7일 아이리 칸나, 1월 8일 아야츠노 유니 데뷔 (당시 유닛명 Mystic). 해체한 유닛이라 반복 일정으로 넣지 않고 기록으로만 남깁니다. 현재 1기는 에버리스(2025-09-20) 기준입니다."
+      "note": "2023년 1월 7일 데뷔한 1기 유닛. 2025년 9월 20일 1기 유닛명이 에버리스로 개편되며 없어진 이름이라 유닛 자체는 반복 일정에 넣지 않습니다. 1기 데뷔일은 generations 의 gen1 로 매년 반복합니다."
     }
   ],
   "members": [

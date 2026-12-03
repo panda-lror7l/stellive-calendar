@@ -5,7 +5,7 @@
 
 결과
     docs/stellive-all.ics          생일·기념일 + 굿즈·행사
-    docs/stellive-anniversary.ics  생일·데뷔 기념일만
+    docs/stellive-anniversary.ics  생일·데뷔·기수 기념일만
     docs/stellive-events.ics       공지·굿즈·행사만
     docs/schedules.ics             확정 방송 전체 (StelLight)
     docs/schedules/{member}.ics    멤버별 확정 방송 (활동 중 14명)
@@ -161,6 +161,43 @@ def recurring_units(anniversaries: dict) -> list[dict]:
     ]
 
 
+def recurring_generations(anniversaries: dict) -> list[dict]:
+    """기수 데뷔 기념일. 데뷔일이 확인된 기수(1~4기)를 모두 해마다 반복한다."""
+    return [
+        g
+        for g in anniversaries.get("generations", [])
+        if g.get("date") and g.get("status") != "disbanded"
+    ]
+
+
+def anniversary_entries(anniversaries: dict) -> list[dict]:
+    """구독 페이지가 쓰는 기념일 목록. 설립·재편 기념일과 기수 데뷔 기념일을 한 줄로 맞춘다."""
+    entries = []
+    for unit in recurring_units(anniversaries):
+        entries.append(
+            {
+                "id": unit["id"],
+                "name": unit["name"],
+                "short": unit.get("short", unit["name"]),
+                "date": unit["date"],
+                "note": unit.get("note", ""),
+                "kind": "unit",
+            }
+        )
+    for gen in recurring_generations(anniversaries):
+        entries.append(
+            {
+                "id": gen["id"],
+                "name": gen["name"],
+                "short": gen.get("short", gen["name"]),
+                "date": gen["date"],
+                "note": gen.get("note", ""),
+                "kind": "generation",
+            }
+        )
+    return entries
+
+
 def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
     blocks: list[str] = []
     for member in active_members(anniversaries):
@@ -192,6 +229,36 @@ def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
             summary=f"✨ {unit['name']}",
             description=description,
             categories="기념일",
+            dtstamp=dtstamp,
+            dtstart=date_line("DTSTART", start),
+            dtend=date_line("DTEND", start + timedelta(days=1)),
+            rrule="FREQ=YEARLY",
+            url="https://stellive.me/talents",
+        )
+    return blocks
+
+
+def generation_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
+    """기수 데뷔 기념일. 멤버 한 명이 아니라 기수 전체의 데뷔 날이라 데뷔일 기준으로 매년 반복한다."""
+    blocks: list[str] = []
+    for gen in recurring_generations(anniversaries):
+        start = date.fromisoformat(gen["date"])
+        rows = [f"{gen['name']} · {start.year}.{start.month:02d}.{start.day:02d}"]
+        for member in gen.get("members", []):
+            when = date.fromisoformat(member["debut"])
+            line = f"{member['name']} {when.year}.{when.month:02d}.{when.day:02d} 데뷔"
+            if member.get("graduated"):
+                ended = date.fromisoformat(member["graduated"])
+                line += f" ({ended.year}.{ended.month:02d}.{ended.day:02d} 졸업)"
+            rows.append(line)
+        if gen.get("sources"):
+            rows.append(f"출처: {gen['sources'][0]}")
+        rows.append(DISCLAIMER)
+        blocks += event_block(
+            uid=f"generation-{gen['id']}@{UID_DOMAIN}",
+            summary=f"✨ {gen['name']}",
+            description="\n".join(rows),
+            categories="기수 기념일",
             dtstamp=dtstamp,
             dtstart=date_line("DTSTART", start),
             dtend=date_line("DTEND", start + timedelta(days=1)),
@@ -412,6 +479,7 @@ def main() -> int:
     dtstamp = stamp(generated_at)
 
     birthdays = anniversary_blocks(anniversaries, dtstamp)
+    generations = generation_blocks(anniversaries, dtstamp)
     debuts = debut_blocks(anniversaries, dtstamp)
     event_list = event_blocks(events, dtstamp)
     broadcast_list = broadcast_blocks(broadcasts, dtstamp)
@@ -425,13 +493,13 @@ def main() -> int:
     files = {
         "stellive-all.ics": calendar(
             "스텔라이브 전체 캘린더",
-            "스텔라이브 멤버 생일·데뷔 기념일과 공지·굿즈 일정. " + DISCLAIMER,
-            birthdays + event_list,
+            "스텔라이브 멤버 생일·데뷔 기념일, 1~4기 기수 데뷔 기념일과 공지·굿즈 일정. " + DISCLAIMER,
+            birthdays + generations + event_list,
         ),
         "stellive-anniversary.ics": calendar(
             "스텔라이브 생일·기념일",
-            "스텔라이브 멤버 생일과 데뷔 기념일. " + DISCLAIMER,
-            birthdays,
+            "스텔라이브 멤버 생일과 데뷔 기념일, 1~4기 기수 데뷔 기념일. " + DISCLAIMER,
+            birthdays + generations,
         ),
         "stellive-events.ics": calendar(
             "스텔라이브 굿즈·행사",
@@ -443,9 +511,9 @@ def main() -> int:
         "schedules.ics": calendar(
             "스텔라이브 확정 방송 (전체)",
             f"StelLight에 시간이 확정된 방송 일정 {count_events(broadcast_list)}개와 "
-            f"멤버 생일·데뷔 기념일 {count_events(birthdays) + count_events(debuts)}개(기수 기념일 포함). "
+            f"멤버 생일·데뷔·기수 기념일 {count_events(birthdays) + count_events(generations) + count_events(debuts)}개. "
             + DISCLAIMER,
-            birthdays + debuts + broadcast_list,
+            birthdays + generations + debuts + broadcast_list,
         ),
     }
     for member, blocks in member_feeds:
@@ -461,7 +529,7 @@ def main() -> int:
         target.write_text(content, encoding="utf-8", newline="")
         print(f"docs/{name} · {len(content.encode('utf-8')):,} bytes")
 
-    units = recurring_units(anniversaries)
+    units = anniversary_entries(anniversaries)
     past_units = anniversaries.get("past_units", [])
     broadcast_members = []
     emoji_by_name = {

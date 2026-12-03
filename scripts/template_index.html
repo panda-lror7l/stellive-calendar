@@ -474,7 +474,7 @@
         </details>
         <details>
           <summary>졸업한 멤버는 왜 없나요?</summary>
-          <p>지금 활동 중인 멤버와 지금 이어지는 기념일만 담았습니다. 졸업한 아이리 칸나(2024년 12월 2일 졸업)와 해체한 1기(미스틱) 데뷔 기념일은 캘린더에서 빠져 있고, 1기는 현재 유닛명인 에버리스(2025년 9월 20일) 기준으로 나옵니다.</p>
+          <p>생일과 방송은 지금 활동 중인 멤버만 담습니다. 졸업한 아이리 칸나(2024년 12월 2일 졸업)의 생일은 빠져 있고, 1기는 현재 유닛명인 에버리스(2025년 9월 20일) 기준으로 나옵니다. 다만 기수 기록인 <b>1기 데뷔 기념일(1월 7일)</b>은 1~4기와 함께 넣어 두었습니다.</p>
         </details>
         <details>
           <summary>만든 사람이 스텔라이브 관계자인가요?</summary>
@@ -682,7 +682,7 @@ function renderDday(){
     if(!when) return;
     items.push({
       title: unit.name,
-      sub: "스텔라이브",
+      sub: unit.kind === "generation" ? "기수 기념일" : "스텔라이브",
       date: when,
       days: Math.round((when - today) / 86400000),
       kind: "기념일",

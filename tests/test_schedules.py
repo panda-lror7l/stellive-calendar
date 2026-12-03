@@ -154,7 +154,7 @@ class BroadcastFeedTest(unittest.TestCase):
         lines = unfold(self.raw_all)
         uids = [line for line in lines if line.startswith("UID:")]
         self.assertTrue(uids)
-        prefixes = ("stellight-", "birthday-", "debut-", "anniversary-")
+        prefixes = ("stellight-", "birthday-", "debut-", "anniversary-", "generation-")
         for uid in uids:
             self.assertTrue(any(uid.startswith("UID:" + p) for p in prefixes), uid)
             self.assertTrue(uid.endswith("@" + gen.UID_DOMAIN), uid)
@@ -210,7 +210,10 @@ class BroadcastFeedTest(unittest.TestCase):
 
     def test_no_holiday_or_graduated(self):
         joined = "\n".join(unfold(self.raw_all))
-        self.assertNotIn("아이리 칸나", joined)
+        # 졸업 멤버의 생일·데뷔·방송은 넣지 않는다. 1기 데뷔 기념일 설명에 이름만 남는다.
+        self.assertNotIn("UID:birthday-kanna", joined)
+        self.assertNotIn("UID:debut-kanna", joined)
+        self.assertNotIn("SUMMARY:🎂 아이리 칸나 생일", joined)
         self.assertNotIn("SUMMARY:🎥 휴방", joined)
         summary_lines = [l for l in unfold(self.raw_all) if l.startswith("SUMMARY:")]
         self.assertTrue(all(not s.endswith(" 휴방") for s in summary_lines))
