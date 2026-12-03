@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:00:51+09:00",
+  "generated": "2026-12-03T16:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -250,15 +250,6 @@
       "start": "2026-12-03T15:55:00"
     },
     {
-      "id": 16364,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "- 16:30 저챗 + ForgeTax 방송 예정",
-      "remark": "",
-      "start": "2026-12-03T16:00:00"
-    },
-    {
       "id": 16331,
       "stellarId": 10,
       "member": "하나코 나나",
@@ -266,6 +257,15 @@
       "title": "저챗 + 마법소녀의 마녀재판 방송",
       "remark": "",
       "start": "2026-12-03T16:00:00"
+    },
+    {
+      "id": 16364,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "저챗 + ForgeTax 방송",
+      "remark": "",
+      "start": "2026-12-03T16:15:00"
     },
     {
       "id": 16394,

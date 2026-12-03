@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16347@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T070051Z
+DTSTAMP:20261203T073054Z
 DTSTART;TZID=Asia/Seoul:20261202T164000
 DTEND;TZID=Asia/Seoul:20261202T174000
 SUMMARY:🧇 저챗 + 공응연식 공포 진단 + 스텔 마크 서버 +
@@ -39,12 +39,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16364@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T070051Z
-DTSTART;TZID=Asia/Seoul:20261203T160000
-DTEND;TZID=Asia/Seoul:20261203T170000
-SUMMARY:🧇 - 16:30 저챗 + ForgeTax 방송 예정
-DESCRIPTION:네네코 마시로 확정 방송\n- 16:30 저챗 + ForgeTax
-  방송 예정\n시작: 2026.12.03 (목) 16:00 KST\n종료 시각은
+DTSTAMP:20261203T073054Z
+DTSTART;TZID=Asia/Seoul:20261203T161500
+DTEND;TZID=Asia/Seoul:20261203T171500
+SUMMARY:🧇 저챗 + ForgeTax 방송
+DESCRIPTION:네네코 마시로 확정 방송\n저챗 + ForgeTax
+  방송\n시작: 2026.12.03 (목) 16:15 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
