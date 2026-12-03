@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16349@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T080237Z
+DTSTAMP:20261203T083053Z
 DTSTART;TZID=Asia/Seoul:20261202T160000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:🧭 저챗 + 카페 탐방 + DUB NIGHT LIVE 합방*
@@ -38,15 +38,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16400@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T080237Z
+DTSTAMP:20261203T083053Z
 DTSTART;TZID=Asia/Seoul:20261203T155500
 DTEND;TZID=Asia/Seoul:20261203T165500
-SUMMARY:🧭 저챗 방송
-DESCRIPTION:아라하시 타비 확정 방송\n저챗 방송\n시작:
-  2026.12.03 (목) 15:55 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+SUMMARY:🧭 저챗 + 공응연식 공포 진단 방송
+DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 공응연식
+  공포 진단 방송\n시작: 2026.12.03 (목) 15:55 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
