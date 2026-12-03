@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T22:00:51+09:00",
+  "generated": "2026-12-03T22:30:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -281,7 +281,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 유튜버 가챠 + Haishin 방송",
+      "title": "저챗 + 유튜버 가챠 + Haishin + 노래 방송",
       "remark": "",
       "start": "2026-12-03T18:00:00"
     },
@@ -308,9 +308,18 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "스텔 마크 서버 + 저챗 방송",
+      "title": "스텔 마크 서버 + 저챗 + IQ 테스트 방송",
       "remark": "",
       "start": "2026-12-03T21:30:00"
+    },
+    {
+      "id": 16405,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + DUB NIGHT LIVE 합방* 예정",
+      "remark": "*w. 달콤레나, 채현찌, 지누, 김뿡, 너불",
+      "start": "2026-12-04T17:00:00"
     },
     {
       "id": 16337,
@@ -320,6 +329,15 @@
       "title": "광고 방송 예정",
       "remark": "",
       "start": "2026-12-04T20:00:00"
+    },
+    {
+      "id": 16406,
+      "stellarId": 2,
+      "member": "아야츠노 유니",
+      "emoji": "☪️",
+      "title": "유니모닝 예정",
+      "remark": "",
+      "start": "2026-12-06T11:00:00"
     },
     {
       "id": 16246,
