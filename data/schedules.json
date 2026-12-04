@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:30:52+09:00",
+  "generated": "2026-12-04T15:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,7 +227,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "-16:00 저챗 + DUB NIGHT LIVE 합방* 예정",
+      "title": "- 16:00 저챗 + DUB NIGHT LIVE 합방* 예정",
       "remark": "*w. 달콤레나, 채현찌, 지누, 김뿡, 너불",
       "start": "2026-12-04T15:00:00"
     },
@@ -241,11 +241,20 @@
       "start": "2026-12-04T16:00:00"
     },
     {
+      "id": 16410,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "저챗 + 마법소녀의 마녀재판 방송 예정",
+      "remark": "",
+      "start": "2026-12-04T16:00:00"
+    },
+    {
       "id": 16414,
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "-21:00 저챗 + 테라리아 방송 예정",
+      "title": "- 21:00 저챗 + 테라리아 방송 예정",
       "remark": "",
       "start": "2026-12-04T20:00:00"
     },
@@ -254,7 +263,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "광고 방송 예정",
+      "title": "왈츠 앤 잼 광고 방송 예정",
       "remark": "",
       "start": "2026-12-04T20:00:00"
     },
