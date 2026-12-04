@@ -1,17 +1,7 @@
 {
-  "generated": "2026-12-01T12:27:19+09:00",
+  "generated": "2026-12-05T00:00:50+09:00",
   "source": "https://stellive.me/news/rss + data/manual_events.json",
   "events": [
-    {
-      "uid": "news-16341@stellive-calendar",
-      "title": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 판매 안내 공지",
-      "start": "2026-11-03T12:00:00+09:00",
-      "end": "2026-12-03T23:59:00+09:00",
-      "all_day": false,
-      "category": "GOODS",
-      "url": "https://stellive.me/news/16341",
-      "summary": "<2026 STELLIVE POP-UP STELLA MODE:ON> 온라인 판매 안내 공지 (2026.11.03 12:00 ~ 2026.12.03 23:59)"
-    },
     {
       "uid": "news-16758@stellive-calendar",
       "title": "2026 시즈키 토아 생일 한정 굿즈 예약 판매 오픈!",

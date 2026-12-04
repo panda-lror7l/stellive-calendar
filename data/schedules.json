@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T23:30:52+09:00",
+  "generated": "2026-12-05T00:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-03T00:00:00",
-    "before": "2027-01-03T23:59:59"
+    "after": "2026-12-04T00:00:00",
+    "before": "2027-01-04T23:59:59"
   },
   "members": [
     {
@@ -115,87 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16314,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + 스컬: 더 히어로 슬레이어 방송",
-      "remark": "",
-      "start": "2026-12-03T15:30:00"
-    },
-    {
-      "id": 16400,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + 공응연식 공포 진단 + 카페 탐방 + 소시지에 관한 이상한 게임 + 카페 탐방 방송",
-      "remark": "",
-      "start": "2026-12-03T15:55:00"
-    },
-    {
-      "id": 16331,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 마법소녀의 마녀재판 방송",
-      "remark": "",
-      "start": "2026-12-03T16:00:00"
-    },
-    {
-      "id": 16364,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + ForgeTax + DUB NIGHT LIVE* + 카페 탐방 방송",
-      "remark": "*유니버스 합방 다시보기",
-      "start": "2026-12-03T16:15:00"
-    },
-    {
-      "id": 16395,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + 그림 + 젠레스 존 제로 + 로블록스 방송",
-      "remark": "",
-      "start": "2026-12-03T17:25:00"
-    },
-    {
-      "id": 16393,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "저챗 + 유튜버 가챠 + Haishin + 노래 방송",
-      "remark": "",
-      "start": "2026-12-03T18:00:00"
-    },
-    {
-      "id": 16358,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 포켓몬 성격 테스트 방송",
-      "remark": "",
-      "start": "2026-12-03T18:30:00"
-    },
-    {
-      "id": 16394,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 카페 탐방 + 공응연식 공포 진단 + 테라리아 방송",
-      "remark": "",
-      "start": "2026-12-03T19:00:00"
-    },
-    {
-      "id": 16391,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + IQ 테스트 + 공응연식 공포 진단 + slither.io + 리그 오브 레전드 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-03T21:30:00"
-    },
-    {
       "id": 16408,
       "stellarId": 15,
       "member": "코가네 랑",
@@ -290,7 +209,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 슬레이 더 스파이어 2 방송",
+      "title": "저챗 + 슬레이 더 스파이어 2 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-04T18:00:00"
     },
