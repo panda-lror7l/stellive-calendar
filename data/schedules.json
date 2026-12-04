@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:00:49+09:00",
+  "generated": "2026-12-04T19:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,7 +272,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 유튜버 가챠 방송",
+      "title": "저챗 + 유튜버 가챠 + 노래 방송",
       "remark": "",
       "start": "2026-12-04T16:40:00"
     },
@@ -290,7 +290,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 방송",
+      "title": "저챗 + 슬레이 더 스파이어 2 방송",
       "remark": "",
       "start": "2026-12-04T18:00:00"
     },
@@ -308,7 +308,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "공응연식 공포진단 방송 예정",
+      "title": "저챗 + 공응연식 공포 진단 방송 예정",
       "remark": "",
       "start": "2026-12-04T19:30:00"
     },
