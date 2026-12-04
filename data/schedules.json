@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:00:57+09:00",
+  "generated": "2026-12-04T17:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,7 +227,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + 카페 탐방 + 발로란트 방송",
       "remark": "",
       "start": "2026-12-04T15:20:35"
     },
@@ -245,7 +245,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 치즈 스케치 방송",
+      "title": "저챗 + 치즈 스케치 + No Results Found 방송",
       "remark": "",
       "start": "2026-12-04T16:00:00"
     },
@@ -263,7 +263,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 방송",
+      "title": "저챗 + 벅샷 룰렛 방송",
       "remark": "",
       "start": "2026-12-04T16:25:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 방송",
+      "title": "저챗 + 유튜버 가챠 방송",
       "remark": "",
       "start": "2026-12-04T16:40:00"
     },
@@ -281,9 +281,9 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-04T18:00:00"
+      "start": "2026-12-04T17:25:00"
     },
     {
       "id": 16401,

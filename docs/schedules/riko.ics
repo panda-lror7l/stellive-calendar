@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16395@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T080057Z
+DTSTAMP:20261204T083051Z
 DTSTART;TZID=Asia/Seoul:20261203T172500
 DTEND;TZID=Asia/Seoul:20261203T182500
 SUMMARY:⚔️ 저챗 + 그림 + 젠레스 존 제로 + 로블록스 방송
@@ -38,13 +38,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16425@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T080057Z
+DTSTAMP:20261204T083051Z
 DTSTART;TZID=Asia/Seoul:20261204T164000
 DTEND;TZID=Asia/Seoul:20261204T174000
-SUMMARY:⚔️ 저챗 방송
-DESCRIPTION:유즈하 리코 확정 방송\n저챗 방송\n시작:
-  2026.12.04 (금) 16:40 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+SUMMARY:⚔️ 저챗 + 유튜버 가챠 방송
+DESCRIPTION:유즈하 리코 확정 방송\n저챗 + 유튜버 가챠
+  방송\n시작: 2026.12.04 (금) 16:40 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
