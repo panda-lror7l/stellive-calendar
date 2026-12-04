@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16400@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T043058Z
+DTSTAMP:20261204T053052Z
 DTSTART;TZID=Asia/Seoul:20261203T155500
 DTEND;TZID=Asia/Seoul:20261203T165500
 SUMMARY:🧭 저챗 + 공응연식 공포 진단 + 카페 탐방 +
@@ -39,13 +39,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16405@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T043058Z
-DTSTART;TZID=Asia/Seoul:20261204T170000
-DTEND;TZID=Asia/Seoul:20261204T180000
-SUMMARY:🧭 저챗 + DUB NIGHT LIVE 합방* 예정
-DESCRIPTION:아라하시 타비 확정 방송\n저챗 + DUB NIGHT LIVE
-  합방* 예정\n비고: *w. 달콤레나\, 채현찌\, 지누\, 김뿡\,
-  너불\n시작: 2026.12.04 (금) 17:00 KST\n종료 시각은
+DTSTAMP:20261204T053052Z
+DTSTART;TZID=Asia/Seoul:20261204T150000
+DTEND;TZID=Asia/Seoul:20261204T160000
+SUMMARY:🧭 -16:00 저챗 + DUB NIGHT LIVE 합방* 예정
+DESCRIPTION:아라하시 타비 확정 방송\n-16:00 저챗 + DUB NIGHT
+  LIVE 합방* 예정\n비고: *w. 달콤레나\, 채현찌\, 지누\,
+  김뿡\, 너불\n시작: 2026.12.04 (금) 15:00 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
