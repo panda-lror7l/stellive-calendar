@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16400@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T130050Z
+DTSTAMP:20261204T133051Z
 DTSTART;TZID=Asia/Seoul:20261203T155500
 DTEND;TZID=Asia/Seoul:20261203T165500
 SUMMARY:🧭 저챗 + 공응연식 공포 진단 + 카페 탐방 +
@@ -39,13 +39,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16405@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T130050Z
+DTSTAMP:20261204T133051Z
 DTSTART;TZID=Asia/Seoul:20261204T152500
 DTEND;TZID=Asia/Seoul:20261204T162500
 SUMMARY:🧭 저챗 + 카페 탐방 + DUB NIGHT LIVE 합방* +
-  로블록스 방송
+  로블록스 + Dumpster Gang 합방 (w. 달콤레나\, 이춘향\,
+  티뭉)
 DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 카페 탐방 +
-  DUB NIGHT LIVE 합방* + 로블록스 방송\n비고: *w. 달콤레나\,
+  DUB NIGHT LIVE 합방* + 로블록스 + Dumpster Gang 합방 (w.
+  달콤레나\, 이춘향\, 티뭉)\n비고: *w. 달콤레나\,
   채현찌\, 지누\, 김뿡\, 너불\n시작: 2026.12.04 (금) 15:25
   KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
