@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:30:50+09:00",
+  "generated": "2026-12-04T20:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -308,7 +308,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 공응연식 공포 진단 방송 예정",
+      "title": "저챗 + 공응연식 공포 진단 방송",
       "remark": "",
       "start": "2026-12-04T19:30:00"
     },
@@ -317,9 +317,9 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "왈츠앤잼 광고 방송 예정",
+      "title": "저챗 + 왈츠앤잼 광고 방송",
       "remark": "",
-      "start": "2026-12-04T20:00:00"
+      "start": "2026-12-04T19:50:00"
     },
     {
       "id": 16414,
