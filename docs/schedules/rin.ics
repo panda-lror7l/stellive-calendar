@@ -22,11 +22,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16337@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T060050Z
+DTSTAMP:20261204T063050Z
 DTSTART;TZID=Asia/Seoul:20261204T200000
 DTEND;TZID=Asia/Seoul:20261204T210000
-SUMMARY:🛼 왈츠 앤 잼 광고 방송 예정
-DESCRIPTION:아오쿠모 린 확정 방송\n왈츠 앤 잼 광고 방송
+SUMMARY:🛼 왈츠앤잼 광고 방송 예정
+DESCRIPTION:아오쿠모 린 확정 방송\n왈츠앤잼 광고 방송
   예정\n시작: 2026.12.04 (금) 20:00 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
