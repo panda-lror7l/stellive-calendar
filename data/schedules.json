@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T16:00:51+09:00",
+  "generated": "2026-12-04T16:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,7 +227,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-04T15:20:35"
     },
@@ -236,7 +236,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + DUB NIGHT LIVE 합방*",
+      "title": "저챗 + 카페 탐방 + DUB NIGHT LIVE 합방*",
       "remark": "*w. 달콤레나, 채현찌, 지누, 김뿡, 너불",
       "start": "2026-12-04T15:25:00"
     },
@@ -254,7 +254,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 마법소녀의 마녀재판 방송 예정",
+      "title": "저챗 + 마법소녀의 마녀재판 방송",
       "remark": "",
       "start": "2026-12-04T16:00:00"
     },
@@ -263,9 +263,27 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-04T16:25:00"
+    },
+    {
+      "id": 16425,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
       "title": "방송 예정",
       "remark": "",
-      "start": "2026-12-04T16:30:00"
+      "start": "2026-12-04T17:00:00"
+    },
+    {
+      "id": 16375,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-04T18:00:00"
     },
     {
       "id": 16414,
@@ -320,6 +338,15 @@
       "title": "ASMR 현실합방 (w. 토아) 예정",
       "remark": "",
       "start": "2026-12-06T20:00:00"
+    },
+    {
+      "id": 16424,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "봄바나나! 합방 (w. 쩡혁, 에일리) 예정",
+      "remark": "",
+      "start": "2026-12-18T21:00:00"
     },
     {
       "id": 16300,
