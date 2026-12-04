@@ -134,7 +134,7 @@ scripts/generate_ics.py      .ics 피드 전체 + docs/index.html 생성
 scripts/template_index.html  구독 페이지 템플릿
 docs/                        GitHub Pages 로 배포되는 결과물
 docs/schedules/              멤버별 확정 방송 피드 (14개)
-tests/                       기간 파싱·iCalendar 형식·방송 필터·구독 페이지 테스트 (41개)
+tests/                       기간 파싱·iCalendar 형식·방송 필터·구독 페이지 테스트 (39개)
 ```
 
 직접 실행해 보기:
