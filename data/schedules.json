@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:00:50+09:00",
+  "generated": "2026-12-04T20:30:58+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -281,7 +281,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 노래 방송",
+      "title": "저챗 + 노래 + Just Weeding 방송",
       "remark": "",
       "start": "2026-12-04T17:25:00"
     },
