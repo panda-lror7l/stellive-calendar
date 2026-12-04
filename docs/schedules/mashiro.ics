@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16364@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T133051Z
+DTSTAMP:20261204T140050Z
 DTSTART;TZID=Asia/Seoul:20261203T161500
 DTEND;TZID=Asia/Seoul:20261203T171500
 SUMMARY:🧇 저챗 + ForgeTax + DUB NIGHT LIVE* + 카페 탐방 방송
@@ -38,13 +38,14 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16375@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T133051Z
+DTSTAMP:20261204T140050Z
 DTSTART;TZID=Asia/Seoul:20261204T172500
 DTEND;TZID=Asia/Seoul:20261204T182500
-SUMMARY:🧇 저챗 + 노래 + Just Weeding + 로블록스 방송
+SUMMARY:🧇 저챗 + 노래 + Just Weeding + 로블록스 + 스텔 마크
+  서버 방송
 DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 노래 + Just
-  Weeding + 로블록스 방송\n시작: 2026.12.04 (금) 17:25
-  KST\n종료 시각은 StelLight에 없어 60분으로
+  Weeding + 로블록스 + 스텔 마크 서버 방송\n시작: 2026.12.04
+  (금) 17:25 KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
