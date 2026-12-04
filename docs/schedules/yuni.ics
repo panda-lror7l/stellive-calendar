@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16393@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T113058Z
+DTSTAMP:20261204T120050Z
 DTSTART;TZID=Asia/Seoul:20261203T180000
 DTEND;TZID=Asia/Seoul:20261203T190000
 SUMMARY:☪️ 저챗 + 유튜버 가챠 + Haishin + 노래 방송
@@ -37,11 +37,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16406@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261204T113058Z
+DTSTAMP:20261204T120050Z
 DTSTART;TZID=Asia/Seoul:20261206T110000
 DTEND;TZID=Asia/Seoul:20261206T120000
-SUMMARY:☪️ 유니모닝 예정
-DESCRIPTION:아야츠노 유니 확정 방송\n유니모닝
+SUMMARY:☪️ 유니모닝 방송 예정
+DESCRIPTION:아야츠노 유니 확정 방송\n유니모닝 방송
   예정\n시작: 2026.12.06 (일) 11:00 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.

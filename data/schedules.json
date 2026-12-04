@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:30:58+09:00",
+  "generated": "2026-12-04T21:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,7 +227,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 카페 탐방 + 발로란트 방송",
+      "title": "저챗 + 카페 탐방 + 발로란트 + 쁘띠플래닛 방송",
       "remark": "",
       "start": "2026-12-04T15:20:35"
     },
@@ -326,9 +326,9 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 테라리아 방송 예정",
+      "title": "저챗 + 테라리아 방송",
       "remark": "",
-      "start": "2026-12-04T21:00:00"
+      "start": "2026-12-04T20:55:00"
     },
     {
       "id": 16415,
@@ -340,11 +340,20 @@
       "start": "2026-12-04T21:00:00"
     },
     {
+      "id": 16357,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "- 19:00 노래 방송 예정",
+      "remark": "",
+      "start": "2026-12-05T18:00:00"
+    },
+    {
       "id": 16406,
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "유니모닝 예정",
+      "title": "유니모닝 방송 예정",
       "remark": "",
       "start": "2026-12-06T11:00:00"
     },
