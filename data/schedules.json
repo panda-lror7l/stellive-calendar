@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T18:00:51+09:00",
+  "generated": "2026-12-04T18:31:00+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -290,7 +290,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-04T18:00:00"
     },
