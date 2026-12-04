@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import generate_ics as gen  # noqa: E402
 
-FILES = ["stellive-all.ics", "stellive-anniversary.ics", "stellive-events.ics"]
+FILES = ["stellive-all.ics", "stellive-anniversary.ics", "stellive-birthdays.ics", "stellive-events.ics"]
 
 
 def unfold(raw: str) -> list[str]:
@@ -93,13 +93,28 @@ class IcsFormatTest(unittest.TestCase):
 
     def test_birthdays_repeat_yearly(self):
         lines = unfold(self.raw["stellive-anniversary.ics"])
-        # 활동 멤버 14명 생일 + 설립·에버리스 기념일 2개 + 1~4기 데뷔 기념일 4개
-        self.assertEqual(sum(1 for line in lines if line == "RRULE:FREQ=YEARLY"), 20)
+        # 활동 멤버 14명 생일 + 설립·1기 에버리스 기념일 2개 + 2~4기 데뷔 기념일 3개
+        self.assertEqual(sum(1 for line in lines if line == "RRULE:FREQ=YEARLY"), 19)
+
+    def test_birthday_only_feed(self):
+        raw = self.raw["stellive-birthdays.ics"]
+        events = event_map(raw)
+        self.assertEqual(len(events), 14)
+        for uid, body in events.items():
+            self.assertTrue(uid.startswith("UID:birthday-"), uid)
+            self.assertIn("RRULE:FREQ=YEARLY", body)
+            self.assertIn("DTSTART;VALUE=DATE:", body)
+            self.assertIn("CATEGORIES:생일", body)
+        joined = "\n".join(unfold(raw))
+        self.assertNotIn("UID:debut-", joined)
+        self.assertNotIn("UID:anniversary-", joined)
+        self.assertNotIn("UID:generation-", joined)
+        self.assertNotIn("데뷔 기념일", joined)
+        self.assertIn("SUMMARY:🎂 아라하시 타비 생일", joined)
 
     def test_generation_debut_anniversaries(self):
-        # 1~4기 기수 데뷔 기념일은 전체·생일 기념일·확정 방송 피드에 모두 하루 종일로 들어간다.
+        # 2~4기 기수 데뷔 기념일은 전체·생일 기념일·확정 방송 피드에 모두 하루 종일로 들어간다.
         expected = {
-            "gen1": ("20230107", "✨ 1기 데뷔 기념일"),
             "gen2": ("20230610", "✨ 2기 유니버스 데뷔 기념일"),
             "gen3": ("20240518", "✨ 3기 클리셰 데뷔 기념일"),
             "gen4": ("20261017", "✨ 4기 어비스 데뷔 기념일"),
@@ -115,14 +130,19 @@ class IcsFormatTest(unittest.TestCase):
                 self.assertIn(f"DTSTART;VALUE=DATE:{day}", body, name)
                 self.assertIn("RRULE:FREQ=YEARLY", body, name)
                 self.assertIn(f"SUMMARY:{summary}", body, name)
+            self.assertNotIn(f"UID:generation-gen1@{gen.UID_DOMAIN}", events, name)
+            self.assertNotIn("1기 데뷔 기념일", "\n".join(unfold(raw[name])), name)
 
     def test_no_disbanded_or_graduated_future_events(self):
-        for name in ("stellive-all.ics", "stellive-anniversary.ics"):
-            joined = "\n".join(unfold(self.raw[name]))
-            # 해체한 유닛(미스틱) 자체는 반복 일정으로 넣지 않는다. 1기 데뷔 기념일은 generation-gen1 로 따로 들어간다.
+        for name in ("stellive-all.ics", "stellive-anniversary.ics", "stellive-birthdays.ics", "schedules.ics"):
+            raw = self.raw.get(name) or (ROOT / "docs" / name).read_bytes().decode("utf-8")
+            joined = "\n".join(unfold(raw))
+            # 해체한 유닛 자체도, 1기 해체 데뷔일 기념일도 공개 피드에는 넣지 않는다.
             self.assertNotIn("anniversary-mystic", joined, name)
             self.assertNotIn("Mystic", joined, name)
             self.assertNotIn("미스틱", joined, name)
+            self.assertNotIn("1기 데뷔 기념일", joined, name)
+            self.assertNotIn("generation-gen1", joined, name)
             # 졸업한 멤버의 생일은 넣지 않는다.
             self.assertNotIn("birthday-kanna", joined, name)
             self.assertNotIn("🎂 아이리 칸나 생일", joined, name)
@@ -145,13 +165,14 @@ class IcsFormatTest(unittest.TestCase):
 
     def test_recurring_units_and_active_members(self):
         data = json.loads((ROOT / "data" / "anniversaries.json").read_text(encoding="utf-8"))
-        unit_ids = [u["id"] for u in gen.recurring_units(data)]
-        self.assertNotIn("mystic", unit_ids)
-        self.assertIn("everys", unit_ids)
+        units = {u["id"]: u for u in gen.recurring_units(data)}
+        self.assertNotIn("mystic", units)
+        self.assertIn("everys", units)
+        self.assertIn("에버리스", units["everys"]["name"])
         generations = {g["id"]: g["date"] for g in gen.recurring_generations(data)}
         self.assertEqual(
             generations,
-            {"gen1": "2023-01-07", "gen2": "2023-06-10", "gen3": "2024-05-18", "gen4": "2026-10-17"},
+            {"gen2": "2023-06-10", "gen3": "2024-05-18", "gen4": "2026-10-17"},
         )
         member_ids = [m["id"] for m in gen.active_members(data)]
         self.assertNotIn("kanna", member_ids)
@@ -164,6 +185,38 @@ class IcsFormatTest(unittest.TestCase):
         self.assertTrue(starts)
         for line in starts:
             self.assertIn("TZID=Asia/Seoul", line)
+
+
+class PageTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        gen.main()
+        cls.page = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        cls.readme = (ROOT / "README.md").read_text(encoding="utf-8")
+
+    def test_birthday_only_card_and_copy(self):
+        self.assertIn('"key": "birthdays"', self.page)
+        self.assertIn("stellive-birthdays.ics", self.page)
+        self.assertIn("생일만", self.page)
+        self.assertIn(
+            'data-copy="${icsUrl(cal.file)}"',
+            self.page,
+        )
+        self.assertIn("webcalUrl(cal.file)", self.page)
+
+    def test_year_section_dims_past_days(self):
+        self.assertIn('id="year-list"', self.page)
+        self.assertIn(".yrow.past", self.page)
+        self.assertIn("renderYear()", self.page)
+        self.assertIn("지난 날은 흐리게", self.page)
+
+    def test_page_hides_disbanded_unit_and_gen1(self):
+        for text in (self.page, self.readme):
+            self.assertNotIn("미스틱", text)
+            self.assertNotIn("1기 데뷔 기념일", text)
+        self.assertNotIn("pastUnits", self.page)
+        self.assertIn("1기 에버리스 기념일", self.page)
+        self.assertIn("stellive-birthdays.ics", self.readme)
 
 
 if __name__ == "__main__":

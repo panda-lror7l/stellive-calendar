@@ -6,6 +6,7 @@
 결과
     docs/stellive-all.ics          생일·기념일 + 굿즈·행사
     docs/stellive-anniversary.ics  생일·데뷔·기수 기념일만
+    docs/stellive-birthdays.ics    활동 멤버 생일만
     docs/stellive-events.ics       공지·굿즈·행사만
     docs/schedules.ics             확정 방송 전체 (StelLight)
     docs/schedules/{member}.ics    멤버별 확정 방송 (활동 중 14명)
@@ -198,7 +199,8 @@ def anniversary_entries(anniversaries: dict) -> list[dict]:
     return entries
 
 
-def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
+def birthday_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
+    """활동 중인 멤버의 생일만. 데뷔일·기념일은 들어가지 않는다."""
     blocks: list[str] = []
     for member in active_members(anniversaries):
         month, day = (int(part) for part in member["birthday"].split("-"))
@@ -220,7 +222,11 @@ def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
             rrule="FREQ=YEARLY",
             url=member["profile"],
         )
+    return blocks
 
+
+def anniversary_blocks(anniversaries: dict, dtstamp: str) -> list[str]:
+    blocks = birthday_blocks(anniversaries, dtstamp)
     for unit in recurring_units(anniversaries):
         start = date.fromisoformat(unit["date"])
         description = f"{unit['name']} ({unit['date']})\n{unit.get('note', '')}\n{DISCLAIMER}"
@@ -478,7 +484,8 @@ def main() -> int:
             pass
     dtstamp = stamp(generated_at)
 
-    birthdays = anniversary_blocks(anniversaries, dtstamp)
+    birthdays = birthday_blocks(anniversaries, dtstamp)
+    anniversary_list = anniversary_blocks(anniversaries, dtstamp)
     generations = generation_blocks(anniversaries, dtstamp)
     debuts = debut_blocks(anniversaries, dtstamp)
     event_list = event_blocks(events, dtstamp)
@@ -493,13 +500,19 @@ def main() -> int:
     files = {
         "stellive-all.ics": calendar(
             "스텔라이브 전체 캘린더",
-            "스텔라이브 멤버 생일·데뷔 기념일, 1~4기 기수 데뷔 기념일과 공지·굿즈 일정. " + DISCLAIMER,
-            birthdays + generations + event_list,
+            "스텔라이브 멤버 생일·데뷔 기념일, 1기 에버리스·2~4기 기수 데뷔 기념일과 공지·굿즈 일정. " + DISCLAIMER,
+            anniversary_list + generations + event_list,
         ),
         "stellive-anniversary.ics": calendar(
             "스텔라이브 생일·기념일",
-            "스텔라이브 멤버 생일과 데뷔 기념일, 1~4기 기수 데뷔 기념일. " + DISCLAIMER,
-            birthdays + generations,
+            "스텔라이브 멤버 생일과 데뷔 기념일, 1기 에버리스·2~4기 기수 데뷔 기념일. " + DISCLAIMER,
+            anniversary_list + generations,
+        ),
+        "stellive-birthdays.ics": calendar(
+            "스텔라이브 생일만",
+            f"활동 중인 멤버 {len(active)}명의 생일만 매년 반복합니다. 데뷔·기수 기념일과 굿즈·방송은 들어가지 않습니다. "
+            + DISCLAIMER,
+            birthdays,
         ),
         "stellive-events.ics": calendar(
             "스텔라이브 굿즈·행사",
@@ -530,7 +543,6 @@ def main() -> int:
         print(f"docs/{name} · {len(content.encode('utf-8')):,} bytes")
 
     units = anniversary_entries(anniversaries)
-    past_units = anniversaries.get("past_units", [])
     broadcast_members = []
     emoji_by_name = {
         m.get("name"): m.get("emoji") for m in schedules_payload.get("members", []) if m.get("name")
@@ -567,6 +579,12 @@ def main() -> int:
                 "file": "stellive-all.ics",
             },
             {
+                "key": "birthdays",
+                "title": "생일만",
+                "desc": f"활동 중인 멤버 {len(active)}명의 생일만",
+                "file": "stellive-birthdays.ics",
+            },
+            {
                 "key": "anniversary",
                 "title": "생일 · 기념일",
                 "desc": "멤버 생일과 데뷔 기념일만",
@@ -581,7 +599,6 @@ def main() -> int:
         ],
         "members": active,
         "units": units,
-        "pastUnits": past_units,
         "events": events,
         "news": news_payload.get("items", []),
         "upcoming": upcoming_birthdays(anniversaries["members"], generated_at.date(), 6),

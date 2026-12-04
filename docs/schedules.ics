@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 (전체)
 X-WR-CALDESC:StelLight에 시간이 확정된 방송 일정 20개와
-  멤버 생일·데뷔·기수 기념일 34개. 비공식 팬 제작
+  멤버 생일·데뷔·기수 기념일 31개. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
@@ -229,52 +229,6 @@ DESCRIPTION:토키노 메리 (4기 어비스) 생일\n데뷔:
 CATEGORIES:생일
 TRANSP:TRANSPARENT
 URL:https://stellive.me/mary
-END:VEVENT
-BEGIN:VEVENT
-UID:anniversary-stellive@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T210051Z
-DTSTART;VALUE=DATE:20221228
-DTEND;VALUE=DATE:20221229
-RRULE:FREQ=YEARLY
-SUMMARY:✨ 스텔라이브 설립 날
-DESCRIPTION:스텔라이브 설립 날 (2022-12-28)\n2022년 12월 28일
-  스텔라이브 설립 날 (공식 2주년 공지 2024.12.28)\n비공식
-  팬 제작 캘린더입니다. 스텔라이브 공식 서비스가
-  아닙니다.
-CATEGORIES:기념일
-TRANSP:TRANSPARENT
-URL:https://stellive.me/talents
-END:VEVENT
-BEGIN:VEVENT
-UID:anniversary-everys@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T210051Z
-DTSTART;VALUE=DATE:20250920
-DTEND;VALUE=DATE:20250921
-RRULE:FREQ=YEARLY
-SUMMARY:✨ 에버리스(Everys) 재편 기념일
-DESCRIPTION:에버리스(Everys) 재편 기념일 (2025-09-20)\n2025년
-  9월 20일 사키하네 후야 편입 및 1기 유닛명 에버리스
-  개편 (2026.09.20 에버리스 1주년 공지)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:기념일
-TRANSP:TRANSPARENT
-URL:https://stellive.me/talents
-END:VEVENT
-BEGIN:VEVENT
-UID:generation-gen1@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T210051Z
-DTSTART;VALUE=DATE:20230107
-DTEND;VALUE=DATE:20230108
-RRULE:FREQ=YEARLY
-SUMMARY:✨ 1기 데뷔 기념일
-DESCRIPTION:1기 데뷔 기념일 · 2023.01.07\n아이리 칸나
-  2023.01.07 데뷔 (2024.12.02 졸업)\n아야츠노 유니 2023.01.08
-  데뷔\n출처: https://ko.wikipedia.org/wiki/스텔라이브\n비공식
-  팬 제작 캘린더입니다. 스텔라이브 공식 서비스가
-  아닙니다.
-CATEGORIES:기수 기념일
-TRANSP:TRANSPARENT
-URL:https://stellive.me/talents
 END:VEVENT
 BEGIN:VEVENT
 UID:generation-gen2@stellive-calendar.panda-lror7l.github.io

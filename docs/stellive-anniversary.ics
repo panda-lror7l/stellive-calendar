@@ -4,9 +4,9 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 생일·기념일
-X-WR-CALDESC:스텔라이브 멤버 생일과 데뷔 기념일\, 1~4기
-  기수 데뷔 기념일. 비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+X-WR-CALDESC:스텔라이브 멤버 생일과 데뷔 기념일\, 1기
+  에버리스·2~4기 기수 데뷔 기념일. 비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -251,28 +251,13 @@ DTSTAMP:20261203T210051Z
 DTSTART;VALUE=DATE:20250920
 DTEND;VALUE=DATE:20250921
 RRULE:FREQ=YEARLY
-SUMMARY:✨ 에버리스(Everys) 재편 기념일
-DESCRIPTION:에버리스(Everys) 재편 기념일 (2025-09-20)\n2025년
-  9월 20일 사키하네 후야 편입 및 1기 유닛명 에버리스
-  개편 (2026.09.20 에버리스 1주년 공지)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:기념일
-TRANSP:TRANSPARENT
-URL:https://stellive.me/talents
-END:VEVENT
-BEGIN:VEVENT
-UID:generation-gen1@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261203T210051Z
-DTSTART;VALUE=DATE:20230107
-DTEND;VALUE=DATE:20230108
-RRULE:FREQ=YEARLY
-SUMMARY:✨ 1기 데뷔 기념일
-DESCRIPTION:1기 데뷔 기념일 · 2023.01.07\n아이리 칸나
-  2023.01.07 데뷔 (2024.12.02 졸업)\n아야츠노 유니 2023.01.08
-  데뷔\n출처: https://ko.wikipedia.org/wiki/스텔라이브\n비공식
+SUMMARY:✨ 1기 에버리스 기념일
+DESCRIPTION:1기 에버리스 기념일 (2025-09-20)\n2025년 9월 20일
+  사키하네 후야 편입과 함께 1기 유닛명이 에버리스로
+  새로 시작한 날 (2026.09.20 에버리스 1주년 공지)\n비공식
   팬 제작 캘린더입니다. 스텔라이브 공식 서비스가
   아닙니다.
-CATEGORIES:기수 기념일
+CATEGORIES:기념일
 TRANSP:TRANSPARENT
 URL:https://stellive.me/talents
 END:VEVENT

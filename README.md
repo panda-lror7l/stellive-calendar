@@ -19,6 +19,7 @@
 | 캘린더 | 아이폰 | 구글 캘린더 | 파일 |
 | --- | --- | --- | --- |
 | **전체** (생일·기념일 + 굿즈·행사) | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-all.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-all.ics) | `stellive-all.ics` |
+| **생일만** (활동 중 14명) | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-birthdays.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-birthdays.ics) | `stellive-birthdays.ics` |
 | **생일 · 기념일**만 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-anniversary.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-anniversary.ics) | `stellive-anniversary.ics` |
 | **굿즈 · 행사**만 | [구독](webcal://panda-lror7l.github.io/stellive-calendar/stellive-events.ics) | [추가](https://calendar.google.com/calendar/render?cid=https%3A%2F%2Fpanda-lror7l.github.io%2Fstellive-calendar%2Fstellive-events.ics) | `stellive-events.ics` |
 
@@ -70,9 +71,11 @@ URL에 파일 이름을 바꿔 넣으면 어떤 캘린더든 같은 방식으로
 
 - **생일** — 활동 중인 14명 (1기 에버리스 2명, 2기 유니버스 4명, 3기 클리셰 4명, 4기 어비스 4명).
   매년 반복(`RRULE:FREQ=YEARLY`)되는 하루 종일 일정입니다.
-- **기념일** — 스텔라이브 설립 날(2022-12-28), 에버리스 재편일(2025-09-20), **1~4기 데뷔 기념일**
-  (1기 2023-01-07 · 2기 2023-06-10 · 3기 2024-05-18 · 4기 2026-10-17).
+  **생일만** 받는 전용 피드(`stellive-birthdays.ics`)에는 이 14명의 생일만 들어가고, 데뷔·기수 기념일과 굿즈·방송은 들어가지 않습니다.
+- **기념일** — 스텔라이브 설립 날(2022-12-28), **1기 에버리스 기념일**(2025-09-20), **2~4기 데뷔 기념일**
+  (2기 2023-06-10 · 3기 2024-05-18 · 4기 2026-10-17).
   모두 매년 반복(`RRULE:FREQ=YEARLY`)되는 하루 종일 일정입니다.
+  1기는 지금 쓰는 유닛명인 에버리스 기준으로 넣었습니다.
   기수 데뷔일은 `stellive.me` 공식 공지(4기 `/news/14262`·`/news/14594`·`/news/14633`,
   3기 `/news/2258`)와 한국어 위키백과 「스텔라이브」 연혁을 대조해 넣었고, 4기 어비스는
   2026년 10월 17일(토아·랑)·18일(히요리·메리) 데뷔로 공식 공지에서 확인했습니다.
@@ -88,11 +91,14 @@ URL에 파일 이름을 바꿔 넣으면 어떤 캘린더든 같은 방식으로
   - 제목이 **“휴방”** 인 항목과 졸업 멤버(아이리 칸나·이브) 일정은 뺍니다. 시간이 확정되지 않은 “방송 예정”도 넣지 않습니다.
   - StelLight에 종료 시각이 없어서 **1시간** 일정으로 표시합니다.
 
-졸업한 멤버(아이리 칸나, 2024-12-02 졸업)의 생일과, 지금은 쓰지 않는 유닛(1기 미스틱) 자체는
-`.ics`·다가오는 기념일에서 빠집니다. 다만 **1기 데뷔 기념일은 기수 기록**이라 1~4기 모두 넣었고,
-1기 일정 설명에는 그날 데뷔한 멤버와 졸업일이 함께 적힙니다.
-기록은 `data/anniversaries.json`의 `past_units`·`status` 값으로 남아 있어, 필요하면 다시 켤 수 있습니다.
+졸업한 멤버(아이리 칸나, 2024-12-02 졸업)의 생일과, 지금은 쓰지 않는 유닛 자체는
+`.ics`·다가오는 기념일에서 빠집니다. 1기는 지금 쓰는 유닛명인 에버리스(2025-09-20) 기념일로 들어가고,
+2~4기는 기수 데뷔 기념일도 함께 넣었습니다.
+기록은 `data/anniversaries.json`의 `past_units`·`status` 값으로만 남아 있습니다.
 (칸나는 `members`의 `status`를 `active`로 바꾸면 됩니다.)
+
+구독 페이지의 **올해 기념일** 목록은 올해 이미 지난 날을 흐리게, 오늘부터 연말까지 남은 날을
+진하게(D-day 뱃지) 보여 줍니다.
 
 ## 자동 업데이트
 
@@ -128,7 +134,7 @@ scripts/generate_ics.py      .ics 피드 전체 + docs/index.html 생성
 scripts/template_index.html  구독 페이지 템플릿
 docs/                        GitHub Pages 로 배포되는 결과물
 docs/schedules/              멤버별 확정 방송 피드 (14개)
-tests/                       기간 파싱·iCalendar 형식·방송 필터 테스트 (35개)
+tests/                       기간 파싱·iCalendar 형식·방송 필터·구독 페이지 테스트 (41개)
 ```
 
 직접 실행해 보기:
@@ -144,7 +150,6 @@ python3 -m unittest discover -s tests -v
 
 - 생일: `stellive.me` 공식 멤버 프로필 (2026-12-01 확인)
 - 기수 데뷔일: `stellive.me` 공식 공지(기수 데뷔 D-day·데뷔 완료 안내)와 한국어 위키백과 「스텔라이브」 연혁
-  - 1기 2023-01-07: 위키백과 연혁, 공식 「미스틱 1주년 기념 Q&A방송 안내」(`/news/975`, 1월 7일)
   - 2기 2023-06-10: 공식 채널 「2기생 STELLIVE UNIVERSE Debut PV Teaser」("6월 10, 11일 데뷔")
   - 3기 2024-05-18: 공식 「Stellive 『Cliché』 Debut D-day」(`/news/2258`)
   - 4기 2026-10-17: 공식 「STELLIVE 4th Generation 『ABYSS』」(`/news/14262`), 데뷔 D-day(`/news/14594`·`/news/14633`), 데뷔 완료(`/news/14696`)

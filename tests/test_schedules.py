@@ -210,10 +210,11 @@ class BroadcastFeedTest(unittest.TestCase):
 
     def test_no_holiday_or_graduated(self):
         joined = "\n".join(unfold(self.raw_all))
-        # 졸업 멤버의 생일·데뷔·방송은 넣지 않는다. 1기 데뷔 기념일 설명에 이름만 남는다.
+        # 졸업 멤버의 생일·데뷔·방송은 넣지 않는다.
         self.assertNotIn("UID:birthday-kanna", joined)
         self.assertNotIn("UID:debut-kanna", joined)
         self.assertNotIn("SUMMARY:🎂 아이리 칸나 생일", joined)
+        self.assertNotIn("1기 데뷔 기념일", joined)
         self.assertNotIn("SUMMARY:🎥 휴방", joined)
         summary_lines = [l for l in unfold(self.raw_all) if l.startswith("SUMMARY:")]
         self.assertTrue(all(not s.endswith(" 휴방") for s in summary_lines))

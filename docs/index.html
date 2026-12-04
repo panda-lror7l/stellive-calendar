@@ -100,7 +100,7 @@
   .sec-head p{margin:0; color:var(--dim); font-size:12.5px}
 
   /* 캘린더 카드 */
-  .cal-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+  .cal-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
   .cal-card{
     position:relative; overflow:hidden;
     padding:22px 20px 18px;
@@ -164,6 +164,31 @@
   .dday .who strong{display:block; font-size:14.5px; letter-spacing:-.01em}
   .dday .who span{font-size:12px; color:var(--dim)}
   .dday .date{margin-left:auto; font-size:12.5px; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap}
+
+  /* 올해 기념일 — 지난 날은 흐리게, 남은 날은 진하게 */
+  .year-list{display:grid; grid-template-columns:repeat(2,1fr); gap:8px}
+  .yrow{
+    display:flex; align-items:center; gap:12px;
+    padding:11px 14px; border-radius:14px;
+    border:1px solid var(--line); background:var(--card);
+  }
+  .yrow .yd{
+    flex:0 0 auto; min-width:46px; font-size:12.5px; font-weight:800;
+    color:#d9cbff; font-variant-numeric:tabular-nums;
+  }
+  .yrow .who{min-width:0}
+  .yrow .who strong{display:block; font-size:13px; font-weight:650; letter-spacing:-.01em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .yrow .who span{font-size:11px; color:var(--dim)}
+  .yrow .badge{
+    margin-left:auto; flex:0 0 auto; padding:3px 9px; border-radius:999px;
+    font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap;
+    background:rgba(139,92,246,.18); border:1px solid rgba(139,92,246,.4); color:#d9cbff;
+  }
+  .yrow.past{opacity:.4}
+  .yrow.past .badge{background:rgba(255,255,255,.05); border-color:var(--line); color:var(--dim)}
+  .yrow.today{background:rgba(255,110,199,.1); border-color:rgba(255,110,199,.45)}
+  .yrow.today .yd{color:#ff9ad5}
+  .yrow.today .badge{background:rgba(255,110,199,.2); border-color:rgba(255,110,199,.55); color:#ffd3ee}
 
   /* 이벤트 */
   .ev-list{display:grid; gap:10px}
@@ -288,7 +313,7 @@
   .updated{font-variant-numeric:tabular-nums}
 
   @media (max-width:820px){
-    .cal-grid{grid-template-columns:1fr}
+    .cal-grid{grid-template-columns:repeat(2,1fr)}
     .howto{grid-template-columns:1fr}
     .features{grid-template-columns:1fr}
     .bc-hero{grid-template-columns:1fr}
@@ -300,6 +325,7 @@
     .stats strong{font-size:17px}
     .stats span{font-size:10.5px}
     .dday .date{display:none}
+    .year-list{grid-template-columns:1fr}
     section{margin-top:40px}
     .member-grid{grid-template-columns:1fr}
     .sec-head{flex-direction:column; align-items:flex-start; gap:4px}
@@ -338,7 +364,7 @@
         <div class="feature">
           <div class="ico">🎂</div>
           <h3>생일 · 데뷔 기념일</h3>
-          <p>활동 중인 멤버 14명의 생일과 1~4기 데뷔일, 스텔라이브 설립 날. 공식 공지와 프로필에서 확인한 날짜만 넣었고 매년 반복됩니다.</p>
+          <p>활동 중인 멤버 14명의 생일과 1기 에버리스·2~4기 데뷔일, 스텔라이브 설립 날. 공식 공지와 프로필에서 확인한 날짜만 넣었고 매년 반복됩니다. 생일만 따로 받는 캘린더도 있어요.</p>
         </div>
         <div class="feature">
           <div class="ico">🛍️</div>
@@ -398,6 +424,15 @@
         <p>생일 · 데뷔일</p>
       </div>
       <div class="dday-list" id="dday-list"></div>
+    </section>
+
+    <section id="year">
+      <div class="sec-head">
+        <h2>올해 기념일</h2>
+        <p>지난 날은 흐리게 · 남은 날은 진하게</p>
+      </div>
+      <div class="year-list" id="year-list"></div>
+      <p class="src-note" id="year-note"></p>
     </section>
 
     <section id="goods">
@@ -474,7 +509,7 @@
         </details>
         <details>
           <summary>졸업한 멤버는 왜 없나요?</summary>
-          <p>생일과 방송은 지금 활동 중인 멤버만 담습니다. 졸업한 아이리 칸나(2024년 12월 2일 졸업)의 생일은 빠져 있고, 1기는 현재 유닛명인 에버리스(2025년 9월 20일) 기준으로 나옵니다. 다만 기수 기록인 <b>1기 데뷔 기념일(1월 7일)</b>은 1~4기와 함께 넣어 두었습니다.</p>
+          <p>생일과 방송은 지금 활동 중인 멤버만 담습니다. 졸업한 아이리 칸나(2024년 12월 2일 졸업)의 생일은 빠져 있고, 1기는 지금 유닛명인 <b>에버리스</b>(2025년 9월 20일) 기념일로 들어갑니다. 2~4기는 기수 데뷔 기념일도 함께 넣어 두었습니다.</p>
         </details>
         <details>
           <summary>만든 사람이 스텔라이브 관계자인가요?</summary>
@@ -505,7 +540,7 @@ const DATA = {
   "counts": {
     "members": 14,
     "birthdays": 14,
-    "anniversaries": 6,
+    "anniversaries": 5,
     "events": 3,
     "broadcasts": 20
   },
@@ -515,6 +550,12 @@ const DATA = {
       "title": "전체 캘린더",
       "desc": "생일·기념일 + 굿즈·행사 전부",
       "file": "stellive-all.ics"
+    },
+    {
+      "key": "birthdays",
+      "title": "생일만",
+      "desc": "활동 중인 멤버 14명의 생일만",
+      "file": "stellive-birthdays.ics"
     },
     {
       "key": "anniversary",
@@ -697,19 +738,11 @@ const DATA = {
     },
     {
       "id": "everys",
-      "name": "에버리스(Everys) 재편 기념일",
-      "short": "에버리스",
+      "name": "1기 에버리스 기념일",
+      "short": "1기 에버리스",
       "date": "2025-09-20",
-      "note": "2025년 9월 20일 사키하네 후야 편입 및 1기 유닛명 에버리스 개편 (2026.09.20 에버리스 1주년 공지)",
+      "note": "2025년 9월 20일 사키하네 후야 편입과 함께 1기 유닛명이 에버리스로 새로 시작한 날 (2026.09.20 에버리스 1주년 공지)",
       "kind": "unit"
-    },
-    {
-      "id": "gen1",
-      "name": "1기 데뷔 기념일",
-      "short": "1기",
-      "date": "2023-01-07",
-      "note": "2023년 1월 7일 아이리 칸나, 1월 8일 아야츠노 유니 데뷔. 당시 유닛명은 미스틱이었고, 2025년 9월 20일 1기 유닛명이 에버리스로 바뀌었습니다.",
-      "kind": "generation"
     },
     {
       "id": "gen2",
@@ -734,16 +767,6 @@ const DATA = {
       "date": "2026-10-17",
       "note": "2026년 10월 17일 시즈키 토아·코가네 랑, 10월 18일 하나요 히요리·토키노 메리 데뷔 (10.19 데뷔 완료 공지)",
       "kind": "generation"
-    }
-  ],
-  "pastUnits": [
-    {
-      "id": "mystic",
-      "name": "미스틱 (해체 유닛)",
-      "short": "미스틱",
-      "date": "2023-01-07",
-      "status": "disbanded",
-      "note": "2023년 1월 7일 데뷔한 1기 유닛. 2025년 9월 20일 1기 유닛명이 에버리스로 개편되며 없어진 이름이라 유닛 자체는 반복 일정에 넣지 않습니다. 1기 데뷔일은 1기 데뷔 기념일 일정으로 매년 반복합니다."
     }
   ],
   "events": [
@@ -1048,8 +1071,8 @@ const ICON_APPLE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="tr
 const ICON_GOOGLE = '<svg viewBox="0 0 18 18" aria-hidden="true"><path fill="#4285F4" d="M17.64 9.2c0-.64-.06-1.25-.16-1.84H9v3.48h4.84a4.14 4.14 0 0 1-1.8 2.72v2.26h2.92c1.7-1.57 2.68-3.88 2.68-6.62z"/><path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.18l-2.92-2.26c-.8.54-1.84.86-3.04.86-2.34 0-4.32-1.58-5.03-3.7H.98v2.33A9 9 0 0 0 9 18z"/><path fill="#FBBC05" d="M3.97 10.72a5.4 5.4 0 0 1 0-3.44V4.95H.98a9 9 0 0 0 0 8.1l2.99-2.33z"/><path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35l2.58-2.58C13.46.89 11.43 0 9 0A9 9 0 0 0 .98 4.95l2.99 2.33C4.68 5.16 6.66 3.58 9 3.58z"/></svg>';
 const ICON_COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></svg>';
 
-const EMOJI = { all: "🌌", anniversary: "🎂", events: "🛍️" };
-const ACCENT = { all: "#8b5cf6", anniversary: "#ff6ec7", events: "#46e0c0" };
+const EMOJI = { all: "🌌", birthdays: "🎂", anniversary: "✨", events: "🛍️" };
+const ACCENT = { all: "#8b5cf6", birthdays: "#ff6ec7", anniversary: "#4f9dff", events: "#46e0c0" };
 
 const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 function esc(value){ return String(value == null ? "" : value).replace(/[&<>"']/g, (c) => ESCAPES[c]); }
@@ -1059,9 +1082,11 @@ function renderCalendars(){
   grid.innerHTML = DATA.calendars.map((cal) => {
     const count = cal.key === "all"
       ? DATA.counts.birthdays + DATA.counts.anniversaries + DATA.counts.events
-      : cal.key === "anniversary"
-        ? DATA.counts.birthdays + DATA.counts.anniversaries
-        : DATA.counts.events;
+      : cal.key === "birthdays"
+        ? DATA.counts.birthdays
+        : cal.key === "anniversary"
+          ? DATA.counts.birthdays + DATA.counts.anniversaries
+          : DATA.counts.events;
     return `
       <article class="cal-card" style="--accent:${ACCENT[cal.key] || "#8b5cf6"}">
         <div class="cal-emoji">${EMOJI[cal.key] || "✨"}</div>
@@ -1220,7 +1245,7 @@ function renderDday(){
     if(!when) return;
     items.push({
       title: unit.name,
-      sub: unit.kind === "generation" ? "기수 기념일" : "스텔라이브",
+      sub: unit.kind === "generation" ? "기수 기념일" : (unit.short || "스텔라이브"),
       date: when,
       days: Math.round((when - today) / 86400000),
       kind: "기념일",
@@ -1237,6 +1262,47 @@ function renderDday(){
       </div>
       <div class="date">${item.date.getMonth() + 1}월 ${item.date.getDate()}일</div>
     </div>`).join("");
+}
+
+function renderYear(){
+  const today = todayKST();
+  const year = today.getFullYear();
+  const rows = [];
+  DATA.members.forEach((member) => {
+    const [m, d] = member.birthday.split("-").map(Number);
+    rows.push({ month: m, day: d, title: member.name, kind: "생일", sub: member.generation + " " + member.unit });
+  });
+  DATA.units.forEach((unit) => {
+    const [, m, d] = unit.date.split("-").map(Number);
+    rows.push({
+      month: m,
+      day: d,
+      title: unit.name,
+      kind: unit.kind === "generation" ? "기수" : "기념일",
+      sub: unit.kind === "generation" ? "데뷔 기념일" : (unit.short || "스텔라이브"),
+    });
+  });
+  rows.sort((a, b) => (a.month - b.month) || (a.day - b.day));
+
+  let past = 0;
+  let left = 0;
+  $("year-list").innerHTML = rows.map((row) => {
+    const when = new Date(year, row.month - 1, row.day);
+    const days = Math.round((when - today) / 86400000);
+    const state = days < 0 ? "past" : days === 0 ? "today" : "soon";
+    const badge = days < 0 ? "지남" : days === 0 ? "오늘!" : "D-" + days;
+    if(days < 0) past += 1; else left += 1;
+    return `
+      <div class="yrow ${state}">
+        <div class="yd">${row.month}/${row.day}</div>
+        <div class="who">
+          <strong>${esc(row.title)}</strong>
+          <span>${esc(row.kind)} · ${esc(row.sub)}</span>
+        </div>
+        <span class="badge">${badge}</span>
+      </div>`;
+  }).join("");
+  $("year-note").textContent = `${year}년 기념일 ${rows.length}개 · 이미 지난 날 ${past}개는 흐리게, 남은 날 ${left}개는 진하게 표시했어요.`;
 }
 
 function fmtPeriod(start, end){
@@ -1290,6 +1356,7 @@ $("stat-events").textContent = DATA.counts.events;
 renderCalendars();
 renderBroadcast();
 renderDday();
+renderYear();
 renderEvents();
 renderNews();
 </script>
