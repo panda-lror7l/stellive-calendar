@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:00:50+09:00",
+  "generated": "2026-12-05T14:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -284,6 +284,24 @@
       "title": "소녀전선2: 망명 2주년 OST 'Tomato Time!' M/V 공개",
       "remark": "",
       "start": "2026-12-05T13:30:00"
+    },
+    {
+      "id": 16315,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-05T15:30:00"
+    },
+    {
+      "id": 16434,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 테라리아 방송 예정",
+      "remark": "",
+      "start": "2026-12-05T16:00:00"
     },
     {
       "id": 16357,
