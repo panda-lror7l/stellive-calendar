@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T18:30:49+09:00",
+  "generated": "2026-12-05T19:00:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -353,16 +353,16 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "리썰 컴퍼니 합방* 예정",
+      "title": "저챗 + 리썰 컴퍼니 합방*",
       "remark": "*w. 타비, 부키, 랑",
-      "start": "2026-12-05T19:00:00"
+      "start": "2026-12-05T18:45:00"
     },
     {
       "id": 16357,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "노래 방송 예정",
+      "title": "노래 방송",
       "remark": "",
       "start": "2026-12-05T19:00:00"
     },
