@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16415@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T113050Z
+DTSTAMP:20261205T120050Z
 DTSTART;TZID=Asia/Seoul:20261204T210000
 DTEND;TZID=Asia/Seoul:20261204T220000
 SUMMARY:🌸 저챗 + 로블록스 + 스텔 마크 서버 방송
@@ -37,11 +37,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16416@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T113050Z
+DTSTAMP:20261205T120050Z
 DTSTART;TZID=Asia/Seoul:20261205T210000
 DTEND;TZID=Asia/Seoul:20261205T220000
-SUMMARY:🌸 방송 예정
-DESCRIPTION:하나요 히요리 확정 방송\n방송 예정\n시작:
+SUMMARY:🌸 저챗 방송
+DESCRIPTION:하나요 히요리 확정 방송\n저챗 방송\n시작:
   2026.12.05 (토) 21:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16177@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T113050Z
+DTSTAMP:20261205T120050Z
 DTSTART;TZID=Asia/Seoul:20261206T200000
 DTEND;TZID=Asia/Seoul:20261206T210000
 SUMMARY:🌸 ASMR 현실합방 (w. 토아) 예정

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T20:30:50+09:00",
+  "generated": "2026-12-05T21:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -309,7 +309,7 @@
       "member": "아라하시 타비",
       "emoji": "🧭",
       "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 부키, 린, 랑",
+      "remark": "*w. 리제, 부키, 린, 랑",
       "start": "2026-12-05T16:30:00"
     },
     {
@@ -336,7 +336,7 @@
       "member": "코가네 랑",
       "emoji": "🐯",
       "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 타비, 부키, 린",
+      "remark": "*w. 리제, 타비, 부키, 린",
       "start": "2026-12-05T18:00:00"
     },
     {
@@ -345,7 +345,7 @@
       "member": "텐코 시부키",
       "emoji": "⛩️",
       "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 타비, 린, 랑",
+      "remark": "*w. 리제, 타비, 린, 랑",
       "start": "2026-12-05T18:00:00"
     },
     {
@@ -354,7 +354,7 @@
       "member": "아오쿠모 린",
       "emoji": "🛼",
       "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 타비, 부키, 랑",
+      "remark": "*w. 리제, 타비, 부키, 랑",
       "start": "2026-12-05T18:45:00"
     },
     {
@@ -371,8 +371,8 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 방송",
-      "remark": "",
+      "title": "저챗 + 리썰 컴퍼니 합방*",
+      "remark": "*w. 타비, 부키, 린, 랑",
       "start": "2026-12-05T20:00:00"
     },
     {
@@ -380,7 +380,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-05T21:00:00"
     },
