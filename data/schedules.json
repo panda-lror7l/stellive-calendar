@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T00:00:51+09:00",
+  "generated": "2026-12-06T01:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -200,7 +200,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 리썰 컴퍼니 합방*",
+      "title": "저챗 + 리썰 컴퍼니 합방* + 리그 오브 레전드 합방 (w. 리제)",
       "remark": "*w. 리제, 타비, 린, 랑",
       "start": "2026-12-05T18:00:00"
     },
@@ -227,7 +227,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 리썰 컴퍼니 합방*",
+      "title": "저챗 + 리썰 컴퍼니 합방* + 리그 오브 레전드 합방 (w. 부키)",
       "remark": "*w. 타비, 부키, 린, 랑",
       "start": "2026-12-05T20:00:00"
     },
