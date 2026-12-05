@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T21:00:50+09:00",
+  "generated": "2026-12-05T22:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -380,7 +380,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 방송",
+      "title": "저챗 + IQ 테스트 방송",
       "remark": "",
       "start": "2026-12-05T21:00:00"
     },
