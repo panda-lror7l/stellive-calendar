@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T22:00:50+09:00",
+  "generated": "2026-12-06T00:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-04T00:00:00",
-    "before": "2027-01-04T23:59:59"
+    "after": "2026-12-05T00:00:00",
+    "before": "2027-01-05T23:59:59"
   },
   "members": [
     {
@@ -114,150 +114,6 @@
     }
   ],
   "schedules": [
-    {
-      "id": 16408,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-04T00:00:00"
-    },
-    {
-      "id": 16412,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-04T00:30:00"
-    },
-    {
-      "id": 16413,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-04T00:40:08"
-    },
-    {
-      "id": 16417,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 카페 탐방 + 발로란트 + 쁘띠플래닛 + TCG Card Shop Simulator 방송",
-      "remark": "",
-      "start": "2026-12-04T15:20:35"
-    },
-    {
-      "id": 16405,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + 카페 탐방 + DUB NIGHT LIVE 합방* + 로블록스 + Dumpster Gang 합방 (w. 달콤레나, 이춘향, 티뭉)",
-      "remark": "*w. 달콤레나, 채현찌, 지누, 김뿡, 너불",
-      "start": "2026-12-04T15:25:00"
-    },
-    {
-      "id": 16388,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "저챗 + 치즈 스케치 + No Results Found + 공응연식 공포 진단 방송",
-      "remark": "",
-      "start": "2026-12-04T16:00:00"
-    },
-    {
-      "id": 16410,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 마법소녀의 마녀재판 방송",
-      "remark": "",
-      "start": "2026-12-04T16:00:00"
-    },
-    {
-      "id": 16404,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 벅샷 룰렛 + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-04T16:25:00"
-    },
-    {
-      "id": 16425,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + 유튜버 가챠 + 노래 방송",
-      "remark": "",
-      "start": "2026-12-04T16:40:00"
-    },
-    {
-      "id": 16375,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 노래 + Just Weeding + 로블록스 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-04T17:25:00"
-    },
-    {
-      "id": 16401,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 슬레이 더 스파이어 2 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-04T18:00:00"
-    },
-    {
-      "id": 16427,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-04T18:40:00"
-    },
-    {
-      "id": 16398,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 공응연식 공포 진단 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-04T19:30:00"
-    },
-    {
-      "id": 16337,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "저챗 + 왈츠앤잼 광고 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-04T19:50:00"
-    },
-    {
-      "id": 16414,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 테라리아 방송",
-      "remark": "",
-      "start": "2026-12-04T20:55:00"
-    },
-    {
-      "id": 16415,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 로블록스 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-04T21:00:00"
-    },
     {
       "id": 16436,
       "stellarId": 14,
@@ -380,9 +236,18 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 + IQ 테스트 방송",
+      "title": "저챗 + IQ 테스트 + DON'T SCREAM 방송",
       "remark": "",
       "start": "2026-12-05T21:00:00"
+    },
+    {
+      "id": 16433,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-05T23:55:00"
     },
     {
       "id": 16406,
