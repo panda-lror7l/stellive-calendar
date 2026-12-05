@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:00:49+09:00",
+  "generated": "2026-12-05T19:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -317,7 +317,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 공응연식 공포 진단 방송",
+      "title": "저챗 + 공응연식 공포 진단 + 리나의 청소 이야기 방송",
       "remark": "",
       "start": "2026-12-05T17:00:00"
     },
@@ -326,7 +326,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 방송",
+      "title": "저챗 + 공응연식 공포 진단 방송",
       "remark": "",
       "start": "2026-12-05T17:10:00"
     },
