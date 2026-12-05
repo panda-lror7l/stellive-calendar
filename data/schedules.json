@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T04:00:52+09:00",
+  "generated": "2026-12-05T13:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -266,6 +266,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-05T01:50:00"
+    },
+    {
+      "id": 16423,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "2026 치지직컵 같이보기 방송",
+      "remark": "",
+      "start": "2026-12-05T13:05:00"
     },
     {
       "id": 16357,
