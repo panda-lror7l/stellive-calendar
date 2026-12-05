@@ -22,22 +22,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16416@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T163050Z
+DTSTAMP:20261205T173057Z
 DTSTART;TZID=Asia/Seoul:20261205T210000
 DTEND;TZID=Asia/Seoul:20261205T220000
-SUMMARY:🌸 저챗 + IQ 테스트 + DON'T SCREAM 방송
+SUMMARY:🌸 저챗 + IQ 테스트 + DON'T SCREAM + 리그 오브
+  레전드 방송
 DESCRIPTION:하나요 히요리 확정 방송\n저챗 + IQ 테스트 +
-  DON'T SCREAM 방송\n시작: 2026.12.05 (토) 21:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  DON'T SCREAM + 리그 오브 레전드 방송\n시작: 2026.12.05 (토)
+  21:00 KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16177@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T163050Z
+DTSTAMP:20261205T173057Z
 DTSTART;TZID=Asia/Seoul:20261206T200000
 DTEND;TZID=Asia/Seoul:20261206T210000
 SUMMARY:🌸 ASMR 현실합방 (w. 토아) 예정
