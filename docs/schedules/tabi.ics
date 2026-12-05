@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16405@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T073050Z
+DTSTAMP:20261205T080049Z
 DTSTART;TZID=Asia/Seoul:20261204T152500
 DTEND;TZID=Asia/Seoul:20261204T162500
 SUMMARY:🧭 저챗 + 카페 탐방 + DUB NIGHT LIVE 합방* +
@@ -42,16 +42,16 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16437@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261205T073050Z
-DTSTART;TZID=Asia/Seoul:20261205T160000
-DTEND;TZID=Asia/Seoul:20261205T170000
-SUMMARY:🧭 - 17:00 저챗 + 리썰 컴퍼니 합방* 예정
-DESCRIPTION:아라하시 타비 확정 방송\n- 17:00 저챗 + 리썰
-  컴퍼니 합방* 예정\n비고: *w. 부키\, 린\, 랑\n시작:
-  2026.12.05 (토) 16:00 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+DTSTAMP:20261205T080049Z
+DTSTART;TZID=Asia/Seoul:20261205T163000
+DTEND;TZID=Asia/Seoul:20261205T173000
+SUMMARY:🧭 저챗 + 리썰 컴퍼니 합방*
+DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 리썰 컴퍼니
+  합방*\n비고: *w. 부키\, 린\, 랑\n시작: 2026.12.05 (토) 16:30
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
