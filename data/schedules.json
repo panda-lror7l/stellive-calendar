@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:30:50+09:00",
+  "generated": "2026-12-05T15:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -286,15 +286,6 @@
       "start": "2026-12-05T13:30:00"
     },
     {
-      "id": 16315,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "방송 예정",
-      "remark": "",
-      "start": "2026-12-05T15:30:00"
-    },
-    {
       "id": 16434,
       "stellarId": 13,
       "member": "사키하네 후야",
@@ -302,6 +293,51 @@
       "title": "저챗 + 테라리아 방송 예정",
       "remark": "",
       "start": "2026-12-05T16:00:00"
+    },
+    {
+      "id": 16437,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "- 17:00 저챗 + 리썰 컴퍼니 합방* 예정",
+      "remark": "*w. 부키, 린, 랑",
+      "start": "2026-12-05T16:00:00"
+    },
+    {
+      "id": 16409,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "저챗 + 공응연식 공포 진단 방송 예정",
+      "remark": "",
+      "start": "2026-12-05T17:00:00"
+    },
+    {
+      "id": 16390,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "저챗 + 리썰 컴퍼니 합방* 예정",
+      "remark": "*w. 타비, 부키, 린",
+      "start": "2026-12-05T18:00:00"
+    },
+    {
+      "id": 16402,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "저챗 + 리썰 컴퍼니 합방* 예정",
+      "remark": "*w. 타비, 린, 랑",
+      "start": "2026-12-05T18:00:00"
+    },
+    {
+      "id": 16338,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "리썰 컴퍼니 합방* 예정",
+      "remark": "*w. 타비, 부키, 랑",
+      "start": "2026-12-05T19:00:00"
     },
     {
       "id": 16357,
