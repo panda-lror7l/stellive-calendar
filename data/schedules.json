@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T19:30:51+09:00",
+  "generated": "2026-12-05T20:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,7 +272,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "2026 치지직컵 같이보기 방송",
+      "title": "2026 치지직컵 같이보기 + 리그 오브 레전드 합방 (w. 이춘향, 김뿡, 삐부, 고수달)",
       "remark": "",
       "start": "2026-12-05T13:05:00"
     },
@@ -326,7 +326,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 + 공응연식 공포 진단 방송",
+      "title": "저챗 + 공응연식 공포 진단 + IQ 테스트 방송",
       "remark": "",
       "start": "2026-12-05T17:10:00"
     },
@@ -371,7 +371,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 스텔 마크 서버 방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-05T20:00:00"
     },
