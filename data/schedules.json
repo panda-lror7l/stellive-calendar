@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:00:53+09:00",
+  "generated": "2026-12-06T16:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "유니모닝 + 레이튼 교수와 악마의 상자 + 합방 (w. 랑)",
+      "title": "유니모닝 + 레이튼 교수와 악마의 상자 + 전략적 팀 전투 + 세계 게임전집 51 합방 (w. 랑)",
       "remark": "",
       "start": "2026-12-06T11:05:00"
     },
@@ -299,9 +299,18 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 합방 (w. 유니) 예정",
+      "title": "저챗 + 세계 게임전집 51 합방 (w. 유니) 예정",
       "remark": "",
       "start": "2026-12-06T17:00:00"
+    },
+    {
+      "id": 16339,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "쁘띠플래닛 광고 합방 (w. 타비, 부키) 예정",
+      "remark": "",
+      "start": "2026-12-06T19:00:00"
     },
     {
       "id": 16246,
