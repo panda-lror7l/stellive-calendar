@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T23:30:51+09:00",
+  "generated": "2026-12-07T00:00:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-05T00:00:00",
-    "before": "2027-01-05T23:59:59"
+    "after": "2026-12-06T00:00:00",
+    "before": "2027-01-06T23:59:59"
   },
   "members": [
     {
@@ -115,141 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16436,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-05T01:50:00"
-    },
-    {
-      "id": 16423,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "2026 치지직컵 같이보기 + 리그 오브 레전드 합방 (w. 이춘향, 김뿡, 삐부, 고수달)",
-      "remark": "",
-      "start": "2026-12-05T13:05:00"
-    },
-    {
-      "id": 16447,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "소녀전선2: 망명 2주년 OST 'Tomato Time!' M/V 공개",
-      "remark": "",
-      "start": "2026-12-05T13:30:00"
-    },
-    {
-      "id": 16315,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + IQ 테스트 + 버튜버로 살아가기 방송",
-      "remark": "",
-      "start": "2026-12-05T15:50:00"
-    },
-    {
-      "id": 16434,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 카페 탐방 + 테라리아 방송",
-      "remark": "",
-      "start": "2026-12-05T15:55:00"
-    },
-    {
-      "id": 16437,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 리제, 부키, 린, 랑",
-      "start": "2026-12-05T16:30:00"
-    },
-    {
-      "id": 16409,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 공응연식 공포 진단 + 리나의 청소 이야기 방송",
-      "remark": "",
-      "start": "2026-12-05T17:00:00"
-    },
-    {
-      "id": 16360,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 공응연식 공포 진단 + IQ 테스트 방송",
-      "remark": "",
-      "start": "2026-12-05T17:10:00"
-    },
-    {
-      "id": 16390,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 리제, 타비, 부키, 린",
-      "start": "2026-12-05T18:00:00"
-    },
-    {
-      "id": 16402,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 리썰 컴퍼니 합방* + 리그 오브 레전드 합방 (w. 리제)",
-      "remark": "*w. 리제, 타비, 린, 랑",
-      "start": "2026-12-05T18:00:00"
-    },
-    {
-      "id": 16338,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "저챗 + 리썰 컴퍼니 합방*",
-      "remark": "*w. 리제, 타비, 부키, 랑",
-      "start": "2026-12-05T18:45:00"
-    },
-    {
-      "id": 16357,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "노래 방송",
-      "remark": "",
-      "start": "2026-12-05T19:00:00"
-    },
-    {
-      "id": 16399,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 리썰 컴퍼니 합방* + 리그 오브 레전드 합방 (w. 부키)",
-      "remark": "*w. 타비, 부키, 린, 랑",
-      "start": "2026-12-05T20:00:00"
-    },
-    {
-      "id": 16416,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + IQ 테스트 + DON'T SCREAM + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-05T21:00:00"
-    },
-    {
-      "id": 16433,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-05T23:55:00"
-    },
-    {
       "id": 16406,
       "stellarId": 2,
       "member": "아야츠노 유니",
@@ -308,7 +173,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 타비, 린)",
+      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 타비, 린) + 리그 오브 레전드 방송",
       "remark": "",
       "start": "2026-12-06T18:00:00"
     },

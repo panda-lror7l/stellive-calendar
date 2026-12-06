@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 텐코 시부키
-X-WR-CALDESC:텐코 시부키의 확정 방송 일정 3개.
+X-WR-CALDESC:텐코 시부키의 확정 방송 일정 1개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,50 +21,18 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16447@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T143051Z
-DTSTART;TZID=Asia/Seoul:20261205T133000
-DTEND;TZID=Asia/Seoul:20261205T143000
-SUMMARY:⛩️ 소녀전선2: 망명 2주년 OST 'Tomato Time!' M/V 공개
-DESCRIPTION:텐코 시부키 확정 방송\n소녀전선2: 망명 2주년
-  OST 'Tomato Time!' M/V 공개\n시작: 2026.12.05 (토) 13:30
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16402@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T143051Z
-DTSTART;TZID=Asia/Seoul:20261205T180000
-DTEND;TZID=Asia/Seoul:20261205T190000
-SUMMARY:⛩️ 저챗 + 리썰 컴퍼니 합방* + 리그 오브 레전드
-  합방 (w. 리제)
-DESCRIPTION:텐코 시부키 확정 방송\n저챗 + 리썰 컴퍼니
-  합방* + 리그 오브 레전드 합방 (w. 리제)\n비고: *w.
-  리제\, 타비\, 린\, 랑\n시작: 2026.12.05 (토) 18:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16403@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T143051Z
+DTSTAMP:20261206T150056Z
 DTSTART;TZID=Asia/Seoul:20261206T180000
 DTEND;TZID=Asia/Seoul:20261206T190000
-SUMMARY:⛩️ 저챗 + 쁘띠플래닛 광고 합방 (w. 타비\, 린)
+SUMMARY:⛩️ 저챗 + 쁘띠플래닛 광고 합방 (w. 타비\, 린) +
+  리그 오브 레전드 방송
 DESCRIPTION:텐코 시부키 확정 방송\n저챗 + 쁘띠플래닛
-  광고 합방 (w. 타비\, 린)\n시작: 2026.12.06 (일) 18:00
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+  광고 합방 (w. 타비\, 린) + 리그 오브 레전드
+  방송\n시작: 2026.12.06 (일) 18:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
