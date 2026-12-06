@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:00:50+09:00",
+  "generated": "2026-12-06T15:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "유니모닝 + 레이튼 교수와 악마의 상자 + 합방 (w. ??)",
+      "title": "유니모닝 + 레이튼 교수와 악마의 상자 + 합방 (w. 랑)",
       "remark": "",
       "start": "2026-12-06T11:05:00"
     },
@@ -272,9 +272,9 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-06T15:30:00"
+      "start": "2026-12-06T15:25:00"
     },
     {
       "id": 16435,
@@ -286,22 +286,40 @@
       "start": "2026-12-06T16:00:00"
     },
     {
+      "id": 16472,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-06T16:00:00"
+    },
+    {
+      "id": 16387,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "저챗 + 합방 (w. 유니) 예정",
+      "remark": "",
+      "start": "2026-12-06T17:00:00"
+    },
+    {
       "id": 16246,
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "ASMR 현실합방 (w. 요리)* 예정",
+      "title": "-21:00 ASMR 현실합방 (w. 요리)* 예정",
       "remark": "*요리 방송에서 진행",
-      "start": "2026-12-06T20:00:00"
+      "start": "2026-12-06T20:30:00"
     },
     {
       "id": 16177,
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "ASMR 현실합방 (w. 토아) 예정",
+      "title": "-21:00 ASMR 현실합방 (w. 토아) 예정",
       "remark": "",
-      "start": "2026-12-06T20:00:00"
+      "start": "2026-12-06T20:30:00"
     },
     {
       "id": 16424,
