@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T13:00:49+09:00",
+  "generated": "2026-12-06T13:30:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -257,6 +257,15 @@
       "title": "유니모닝 + 레이튼 교수와 악마의 상자 + 합방 (w. ??)",
       "remark": "",
       "start": "2026-12-06T11:05:00"
+    },
+    {
+      "id": 16462,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "2026 치지직컵 같이보기 방송",
+      "remark": "",
+      "start": "2026-12-06T13:00:00"
     },
     {
       "id": 16246,
