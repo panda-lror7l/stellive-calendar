@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 시즈키 토아
-X-WR-CALDESC:시즈키 토아의 확정 방송 일정 3개.
+X-WR-CALDESC:시즈키 토아의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16436@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T123050Z
+DTSTAMP:20261206T130049Z
 DTSTART;TZID=Asia/Seoul:20261205T015000
 DTEND;TZID=Asia/Seoul:20261205T025000
 SUMMARY:🪦 스페이스
@@ -37,29 +37,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16315@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T123050Z
+DTSTAMP:20261206T130049Z
 DTSTART;TZID=Asia/Seoul:20261205T155000
 DTEND;TZID=Asia/Seoul:20261205T165000
 SUMMARY:🪦 저챗 + IQ 테스트 + 버튜버로 살아가기 방송
 DESCRIPTION:시즈키 토아 확정 방송\n저챗 + IQ 테스트 +
   버튜버로 살아가기 방송\n시작: 2026.12.05 (토) 15:50
   KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16246@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T123050Z
-DTSTART;TZID=Asia/Seoul:20261206T213000
-DTEND;TZID=Asia/Seoul:20261206T223000
-SUMMARY:🪦 ASMR 현실합방 (w. 요리)* 예정
-DESCRIPTION:시즈키 토아 확정 방송\nASMR 현실합방 (w. 요리)*
-  예정\n비고: *요리 방송에서 진행\n시작: 2026.12.06 (일)
-  21:30 KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
