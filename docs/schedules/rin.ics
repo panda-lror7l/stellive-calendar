@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16338@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T090236Z
+DTSTAMP:20261206T100055Z
 DTSTART;TZID=Asia/Seoul:20261205T184500
 DTEND;TZID=Asia/Seoul:20261205T194500
 SUMMARY:🛼 저챗 + 리썰 컴퍼니 합방*
@@ -38,15 +38,16 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16339@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T090236Z
-DTSTART;TZID=Asia/Seoul:20261206T190000
-DTEND;TZID=Asia/Seoul:20261206T200000
-SUMMARY:🛼 쁘띠플래닛 광고 합방 (w. 타비\, 부키) 예정
-DESCRIPTION:아오쿠모 린 확정 방송\n쁘띠플래닛 광고 합방
-  (w. 타비\, 부키) 예정\n시작: 2026.12.06 (일) 19:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+DTSTAMP:20261206T100055Z
+DTSTART;TZID=Asia/Seoul:20261206T185000
+DTEND;TZID=Asia/Seoul:20261206T195000
+SUMMARY:🛼 저챗 + 쁘띠플래닛 광고 합방 (w. 타비\, 부키)
+DESCRIPTION:아오쿠모 린 확정 방송\n저챗 + 쁘띠플래닛
+  광고 합방 (w. 타비\, 부키)\n시작: 2026.12.06 (일) 18:50
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
