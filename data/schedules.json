@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:02:36+09:00",
+  "generated": "2026-12-06T18:02:36+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -263,7 +263,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "2026 치지직컵 같이보기 방송",
+      "title": "2026 치지직컵 같이보기 + 전략적 팀 전투 방송",
       "remark": "",
       "start": "2026-12-06T13:00:00"
     },
@@ -290,7 +290,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 부키, 린) 예정",
+      "title": "저챗 + 스텔 마크 서버 + 쁘띠플래닛 광고 합방 (w. 부키, 린) 예정",
       "remark": "",
       "start": "2026-12-06T16:45:00"
     },
@@ -308,7 +308,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 타비, 린) 예정",
+      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 타비, 린)",
       "remark": "",
       "start": "2026-12-06T18:00:00"
     },
