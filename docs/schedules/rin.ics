@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아오쿠모 린
-X-WR-CALDESC:아오쿠모 린의 확정 방송 일정 2개.
+X-WR-CALDESC:아오쿠모 린의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16338@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T140050Z
+DTSTAMP:20261206T143051Z
 DTSTART;TZID=Asia/Seoul:20261205T184500
 DTEND;TZID=Asia/Seoul:20261205T194500
 SUMMARY:🛼 저챗 + 리썰 컴퍼니 합방*
@@ -38,7 +38,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16339@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T140050Z
+DTSTAMP:20261206T143051Z
 DTSTART;TZID=Asia/Seoul:20261206T185000
 DTEND;TZID=Asia/Seoul:20261206T195000
 SUMMARY:🛼 저챗 + 쁘띠플래닛 광고 합방 (w. 타비\, 부키)
@@ -48,6 +48,21 @@ DESCRIPTION:아오쿠모 린 확정 방송\n저챗 + 쁘띠플래닛
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16341@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261206T143051Z
+DTSTART;TZID=Asia/Seoul:20261207T180000
+DTEND;TZID=Asia/Seoul:20261207T190000
+SUMMARY:🛼 -19:00 저챗 + 전략적 팀 전투 방송 예정
+DESCRIPTION:아오쿠모 린 확정 방송\n-19:00 저챗 + 전략적 팀
+  전투 방송 예정\n시작: 2026.12.07 (월) 18:00 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
