@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T13:30:49+09:00",
+  "generated": "2026-12-06T14:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -266,6 +266,15 @@
       "title": "2026 치지직컵 같이보기 방송",
       "remark": "",
       "start": "2026-12-06T13:00:00"
+    },
+    {
+      "id": 16435,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "-17:00 저챗 + 쁘띠플래닛 광고 합방 (w. 부키, 린) 예정",
+      "remark": "",
+      "start": "2026-12-06T16:00:00"
     },
     {
       "id": 16246,
