@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:30:51+09:00",
+  "generated": "2026-12-06T23:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -329,6 +329,24 @@
       "title": "노래 방송",
       "remark": "",
       "start": "2026-12-06T19:10:00"
+    },
+    {
+      "id": 16246,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "ASMR 현실합방 (w. 요리)*",
+      "remark": "*요리 방송에서 진행",
+      "start": "2026-12-06T22:40:00"
+    },
+    {
+      "id": 16177,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "ASMR 현실합방 (w. 토아)",
+      "remark": "",
+      "start": "2026-12-06T22:40:00"
     },
     {
       "id": 16424,
