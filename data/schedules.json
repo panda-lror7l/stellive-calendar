@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:30:54+09:00",
+  "generated": "2026-12-06T17:02:36+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,36 +272,45 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + IQ 테스트 방송",
+      "title": "저챗 + IQ 테스트 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-06T15:25:00"
-    },
-    {
-      "id": 16435,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "-17:00 저챗 + 쁘띠플래닛 광고 합방 (w. 부키, 린) 예정",
-      "remark": "",
-      "start": "2026-12-06T16:00:00"
     },
     {
       "id": 16472,
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 방송",
+      "title": "저챗 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-06T16:00:00"
+    },
+    {
+      "id": 16435,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 부키, 린) 예정",
+      "remark": "",
+      "start": "2026-12-06T16:45:00"
     },
     {
       "id": 16387,
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 세계 게임전집 51 합방 (w. 유니) 예정",
+      "title": "저챗 + 세계 게임전집 51 합방 (w. 유니)",
       "remark": "",
-      "start": "2026-12-06T17:00:00"
+      "start": "2026-12-06T16:55:00"
+    },
+    {
+      "id": 16403,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "저챗 + 쁘띠플래닛 광고 합방 (w. 타비, 린) 예정",
+      "remark": "",
+      "start": "2026-12-06T18:00:00"
     },
     {
       "id": 16339,
@@ -309,6 +318,15 @@
       "member": "아오쿠모 린",
       "emoji": "🛼",
       "title": "쁘띠플래닛 광고 합방 (w. 타비, 부키) 예정",
+      "remark": "",
+      "start": "2026-12-06T19:00:00"
+    },
+    {
+      "id": 16483,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "노래 방송 예정",
       "remark": "",
       "start": "2026-12-06T19:00:00"
     },

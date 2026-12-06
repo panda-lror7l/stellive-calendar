@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16390@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T073054Z
+DTSTAMP:20261206T080236Z
 DTSTART;TZID=Asia/Seoul:20261205T180000
 DTEND;TZID=Asia/Seoul:20261205T190000
 SUMMARY:🐯 저챗 + 리썰 컴퍼니 합방*
@@ -38,15 +38,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16387@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261206T073054Z
-DTSTART;TZID=Asia/Seoul:20261206T170000
-DTEND;TZID=Asia/Seoul:20261206T180000
-SUMMARY:🐯 저챗 + 세계 게임전집 51 합방 (w. 유니) 예정
+DTSTAMP:20261206T080236Z
+DTSTART;TZID=Asia/Seoul:20261206T165500
+DTEND;TZID=Asia/Seoul:20261206T175500
+SUMMARY:🐯 저챗 + 세계 게임전집 51 합방 (w. 유니)
 DESCRIPTION:코가네 랑 확정 방송\n저챗 + 세계 게임전집 51
-  합방 (w. 유니) 예정\n시작: 2026.12.06 (일) 17:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  합방 (w. 유니)\n시작: 2026.12.06 (일) 16:55 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
