@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:30:50+09:00",
+  "generated": "2026-12-06T16:00:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,7 +272,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 방송",
+      "title": "저챗 + IQ 테스트 방송",
       "remark": "",
       "start": "2026-12-06T15:25:00"
     },
@@ -290,7 +290,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-06T16:00:00"
     },
