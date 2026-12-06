@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T14:00:54+09:00",
+  "generated": "2026-12-06T15:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -266,6 +266,15 @@
       "title": "2026 치지직컵 같이보기 방송",
       "remark": "",
       "start": "2026-12-06T13:00:00"
+    },
+    {
+      "id": 16471,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-06T15:30:00"
     },
     {
       "id": 16435,
