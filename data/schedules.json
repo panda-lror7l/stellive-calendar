@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:00:50+09:00",
+  "generated": "2026-12-07T16:30:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -218,7 +218,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 합방 (w. 요리)",
+      "title": "저챗 + 고시원 + 합방 (w. 요리)",
       "remark": "",
       "start": "2026-12-07T15:30:00"
     },
@@ -232,11 +232,20 @@
       "start": "2026-12-07T17:00:00"
     },
     {
+      "id": 16486,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "저챗 + 마법소녀의 마녀재판 방송 예정",
+      "remark": "",
+      "start": "2026-12-07T17:00:00"
+    },
+    {
       "id": 16341,
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "-19:00 저챗 + 전략적 팀 전투 방송 예정",
+      "title": "저챗 + 전략적 팀 전투 방송 예정",
       "remark": "",
       "start": "2026-12-07T18:00:00"
     },
