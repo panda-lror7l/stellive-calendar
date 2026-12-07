@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16246@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T123052Z
+DTSTAMP:20261207T130236Z
 DTSTART;TZID=Asia/Seoul:20261206T224000
 DTEND;TZID=Asia/Seoul:20261206T234000
 SUMMARY:🪦 ASMR/From The Darkness/브레드와 프레드 합방* (w.
@@ -39,12 +39,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16454@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T123052Z
+DTSTAMP:20261207T130236Z
 DTSTART;TZID=Asia/Seoul:20261207T175500
 DTEND;TZID=Asia/Seoul:20261207T185500
-SUMMARY:🪦 저챗 + DUB NIGHT LIVE 방송
-DESCRIPTION:시즈키 토아 확정 방송\n저챗 + DUB NIGHT LIVE
-  방송\n시작: 2026.12.07 (월) 17:55 KST\n종료 시각은
+SUMMARY:🪦 저챗 + DUB NIGHT LIVE + Leaf it Alone 방송
+DESCRIPTION:시즈키 토아 확정 방송\n저챗 + DUB NIGHT LIVE + Leaf
+  it Alone 방송\n시작: 2026.12.07 (월) 17:55 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.

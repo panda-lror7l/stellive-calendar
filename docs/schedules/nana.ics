@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나코 나나
-X-WR-CALDESC:하나코 나나의 확정 방송 일정 3개.
+X-WR-CALDESC:하나코 나나의 확정 방송 일정 4개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16483@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T123052Z
+DTSTAMP:20261207T130236Z
 DTSTART;TZID=Asia/Seoul:20261206T191000
 DTEND;TZID=Asia/Seoul:20261206T201000
 SUMMARY:🔫 노래 방송
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16486@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T123052Z
+DTSTAMP:20261207T130236Z
 DTSTART;TZID=Asia/Seoul:20261207T170000
 DTEND;TZID=Asia/Seoul:20261207T180000
 SUMMARY:🔫 저챗 + 마법소녀의 마녀재판 방송
@@ -51,8 +51,24 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16495@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261207T130236Z
+DTSTART;TZID=Asia/Seoul:20261208T190000
+DTEND;TZID=Asia/Seoul:20261208T200000
+SUMMARY:🔫 DUB NIGHT LIVE 합방* 예정
+DESCRIPTION:하나코 나나 확정 방송\nDUB NIGHT LIVE 합방*
+  예정\n비고: *w. 강지\, 핑맨\, 너불\, 강소연\n시작:
+  2026.12.08 (화) 19:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16490@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T123052Z
+DTSTAMP:20261207T130236Z
 DTSTART;TZID=Asia/Seoul:20261212T190000
 DTEND;TZID=Asia/Seoul:20261212T200000
 SUMMARY:🔫 신의상 공개 예정
