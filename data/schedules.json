@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:30:57+09:00",
+  "generated": "2026-12-07T18:02:37+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,18 +254,27 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-07T18:00:00"
+      "start": "2026-12-07T17:55:00"
     },
     {
       "id": 16341,
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 + 전략적 팀 전투 방송 예정",
+      "title": "저챗 + 전략적 팀 전투 방송",
       "remark": "",
-      "start": "2026-12-07T18:00:00"
+      "start": "2026-12-07T17:55:00"
+    },
+    {
+      "id": 16488,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "-19:05 방송 예정",
+      "remark": "",
+      "start": "2026-12-07T18:30:00"
     },
     {
       "id": 16489,
@@ -275,6 +284,15 @@
       "title": "- 20:00 합방 (w. 랑) 예정",
       "remark": "",
       "start": "2026-12-07T19:30:00"
+    },
+    {
+      "id": 16442,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 기분 탓이 너무 심한 RPG 방송 예정",
+      "remark": "",
+      "start": "2026-12-07T20:00:00"
     },
     {
       "id": 16490,
