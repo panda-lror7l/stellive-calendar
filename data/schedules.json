@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T14:30:50+09:00",
+  "generated": "2026-12-07T15:30:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -218,7 +218,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 합방 (w. 요리) 예정",
+      "title": "저챗 + 합방 (w. 요리)",
       "remark": "",
       "start": "2026-12-07T15:30:00"
     },
