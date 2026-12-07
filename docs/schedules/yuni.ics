@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아야츠노 유니
-X-WR-CALDESC:아야츠노 유니의 확정 방송 일정 2개.
+X-WR-CALDESC:아야츠노 유니의 확정 방송 일정 1개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,25 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16406@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T143051Z
-DTSTART;TZID=Asia/Seoul:20261206T110500
-DTEND;TZID=Asia/Seoul:20261206T120500
-SUMMARY:☪️ 유니모닝 + 레이튼 교수와 악마의 상자 +
-  전략적 팀 전투 + 세계 게임전집 51 합방 (w. 랑)
-DESCRIPTION:아야츠노 유니 확정 방송\n유니모닝 + 레이튼
-  교수와 악마의 상자 + 전략적 팀 전투 + 세계 게임전집
-  51 합방 (w. 랑)\n시작: 2026.12.06 (일) 11:05 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16491@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T143051Z
+DTSTAMP:20261207T150053Z
 DTSTART;TZID=Asia/Seoul:20261207T170500
 DTEND;TZID=Asia/Seoul:20261207T180500
 SUMMARY:☪️ 저챗 + T1 HQ Stack + IQ 테스트 + 뱀파이어
