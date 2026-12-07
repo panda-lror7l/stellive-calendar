@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:30:51+09:00",
+  "generated": "2026-12-07T19:00:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,9 +272,9 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "-19:05 방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-07T18:30:00"
+      "start": "2026-12-07T18:55:00"
     },
     {
       "id": 16489,
