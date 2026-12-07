@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:30:52+09:00",
+  "generated": "2026-12-07T17:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -239,6 +239,15 @@
       "title": "저챗 + 마법소녀의 마녀재판 방송 예정",
       "remark": "",
       "start": "2026-12-07T17:00:00"
+    },
+    {
+      "id": 16461,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 붕괴: 넥서스 아니마 CBT + 테라리아 방송 예정",
+      "remark": "",
+      "start": "2026-12-07T17:30:00"
     },
     {
       "id": 16341,
