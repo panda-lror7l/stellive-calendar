@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T19:30:51+09:00",
+  "generated": "2026-12-07T20:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + DUB NIGHT LIVE 방송",
       "remark": "",
       "start": "2026-12-07T17:55:00"
     },
@@ -277,20 +277,20 @@
       "start": "2026-12-07T18:55:00"
     },
     {
-      "id": 16489,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "- 20:00 합방 (w. 랑) 예정",
-      "remark": "",
-      "start": "2026-12-07T19:30:00"
-    },
-    {
       "id": 16442,
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
       "title": "저챗 + 기분 탓이 너무 심한 RPG 방송 예정",
+      "remark": "",
+      "start": "2026-12-07T20:00:00"
+    },
+    {
+      "id": 16489,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "합방 (w. 랑)",
       "remark": "",
       "start": "2026-12-07T20:00:00"
     },
