@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T04:00:54+09:00",
+  "generated": "2026-12-07T12:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -221,6 +221,15 @@
       "title": "-19:00 저챗 + 전략적 팀 전투 방송 예정",
       "remark": "",
       "start": "2026-12-07T18:00:00"
+    },
+    {
+      "id": 16490,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "신의상 공개 방송 예정",
+      "remark": "",
+      "start": "2026-12-12T19:00:00"
     },
     {
       "id": 16424,
