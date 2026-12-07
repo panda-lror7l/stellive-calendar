@@ -22,11 +22,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16488@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T110050Z
+DTSTAMP:20261207T113051Z
 DTSTART;TZID=Asia/Seoul:20261207T185500
 DTEND;TZID=Asia/Seoul:20261207T195500
-SUMMARY:🎀 저챗 방송
-DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
+SUMMARY:🎀 저챗 + 마르코프 서버 설명회 같이보기 +
+  유튜버 가챠 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 + 마르코프
+  서버 설명회 같이보기 + 유튜버 가챠 방송\n시작:
   2026.12.07 (월) 18:55 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.

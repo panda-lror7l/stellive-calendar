@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:00:50+09:00",
+  "generated": "2026-12-07T20:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -218,7 +218,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 고시원 + 트럼본 챔프 + 합방 (w. 요리)",
+      "title": "저챗 + 고시원 + 트럼본 챔프 + Carry The Glass 합방 (w. 요리)",
       "remark": "",
       "start": "2026-12-07T15:30:00"
     },
@@ -272,34 +272,43 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 방송",
+      "title": "저챗 + 마르코프 서버 설명회 같이보기 + 유튜버 가챠 방송",
       "remark": "",
       "start": "2026-12-07T18:55:00"
-    },
-    {
-      "id": 16442,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 기분 탓이 너무 심한 RPG 방송 예정",
-      "remark": "",
-      "start": "2026-12-07T20:00:00"
     },
     {
       "id": 16489,
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "합방 (w. 랑)",
+      "title": "Carry The Glass 합방 (w. 랑)",
       "remark": "",
       "start": "2026-12-07T20:00:00"
+    },
+    {
+      "id": 16442,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 마르코프 서버 설명회 같이보기 + 기분 탓이 너무 심한 RPG 방송",
+      "remark": "",
+      "start": "2026-12-07T20:05:00"
+    },
+    {
+      "id": 16448,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-07T20:15:00"
     },
     {
       "id": 16490,
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "신의상 공개 방송 예정",
+      "title": "신의상 공개 예정",
       "remark": "",
       "start": "2026-12-12T19:00:00"
     },

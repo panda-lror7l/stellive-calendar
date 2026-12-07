@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16177@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T110050Z
+DTSTAMP:20261207T113051Z
 DTSTART;TZID=Asia/Seoul:20261206T224000
 DTEND;TZID=Asia/Seoul:20261206T234000
 SUMMARY:🌸 ASMR/From The Darkness/브레드와 프레드 합방 (w.
@@ -39,13 +39,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16489@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T110050Z
+DTSTAMP:20261207T113051Z
 DTSTART;TZID=Asia/Seoul:20261207T200000
 DTEND;TZID=Asia/Seoul:20261207T210000
-SUMMARY:🌸 합방 (w. 랑)
-DESCRIPTION:하나요 히요리 확정 방송\n합방 (w. 랑)\n시작:
-  2026.12.07 (월) 20:00 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🌸 Carry The Glass 합방 (w. 랑)
+DESCRIPTION:하나요 히요리 확정 방송\nCarry The Glass 합방 (w.
+  랑)\n시작: 2026.12.07 (월) 20:00 KST\n종료 시각은 StelLight에
+  없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송

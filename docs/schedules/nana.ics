@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16483@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T110050Z
+DTSTAMP:20261207T113051Z
 DTSTART;TZID=Asia/Seoul:20261206T191000
 DTEND;TZID=Asia/Seoul:20261206T201000
 SUMMARY:🔫 노래 방송
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16486@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T110050Z
+DTSTAMP:20261207T113051Z
 DTSTART;TZID=Asia/Seoul:20261207T170000
 DTEND;TZID=Asia/Seoul:20261207T180000
 SUMMARY:🔫 저챗 + 마법소녀의 마녀재판 방송
@@ -52,11 +52,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16490@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261207T110050Z
+DTSTAMP:20261207T113051Z
 DTSTART;TZID=Asia/Seoul:20261212T190000
 DTEND;TZID=Asia/Seoul:20261212T200000
-SUMMARY:🔫 신의상 공개 방송 예정
-DESCRIPTION:하나코 나나 확정 방송\n신의상 공개 방송
+SUMMARY:🔫 신의상 공개 예정
+DESCRIPTION:하나코 나나 확정 방송\n신의상 공개
   예정\n시작: 2026.12.12 (토) 19:00 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
