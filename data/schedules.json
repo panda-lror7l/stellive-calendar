@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:30:52+09:00",
+  "generated": "2026-12-08T17:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -218,7 +218,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 방송",
+      "title": "저챗 + 점프 킹 방송",
       "remark": "",
       "start": "2026-12-08T16:25:00"
     },
