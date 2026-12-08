@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아야츠노 유니
-X-WR-CALDESC:아야츠노 유니의 확정 방송 일정 1개.
+X-WR-CALDESC:아야츠노 유니의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16491@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T083055Z
+DTSTAMP:20261208T090050Z
 DTSTART;TZID=Asia/Seoul:20261207T170500
 DTEND;TZID=Asia/Seoul:20261207T180500
 SUMMARY:☪️ 저챗 + T1 HQ Stack + IQ 테스트 + 뱀파이어
@@ -30,6 +30,21 @@ SUMMARY:☪️ 저챗 + T1 HQ Stack + IQ 테스트 + 뱀파이어
 DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + T1 HQ Stack + IQ
   테스트 + 뱀파이어 서바이버즈 + 전략적 팀 전투 + 리그
   오브 레전드 방송\n시작: 2026.12.07 (월) 17:05 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16503@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261208T090050Z
+DTSTART;TZID=Asia/Seoul:20261208T183000
+DTEND;TZID=Asia/Seoul:20261208T193000
+SUMMARY:☪️ 방송 예정
+DESCRIPTION:아야츠노 유니 확정 방송\n방송 예정\n비고: Ib
+  or 산나비 고민 중\n시작: 2026.12.08 (화) 18:30 KST\n종료
   시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
   StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:30:55+09:00",
+  "generated": "2026-12-08T18:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -236,7 +236,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 무한대 광고 합방 (w. 히나, 리제)",
+      "title": "저챗 + 카페 탐방 + 무한대 광고 합방 (w. 히나, 리제)",
       "remark": "",
       "start": "2026-12-08T17:00:00"
     },
@@ -245,7 +245,16 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 퓨키 가디스 샷 트릭 방송 예정",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
+      "remark": "",
+      "start": "2026-12-08T17:55:00"
+    },
+    {
+      "id": 16494,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "- 18:10 저챗 + 무한대 광고 합방 (w. 리제, 리코) + 마르코프 서버 방송 예정",
       "remark": "",
       "start": "2026-12-08T18:00:00"
     },
@@ -259,6 +268,24 @@
       "start": "2026-12-08T18:00:00"
     },
     {
+      "id": 16503,
+      "stellarId": 2,
+      "member": "아야츠노 유니",
+      "emoji": "☪️",
+      "title": "방송 예정",
+      "remark": "Ib or 산나비 고민 중",
+      "start": "2026-12-08T18:30:00"
+    },
+    {
+      "id": 16441,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 무한대 광고 합방 (w. 히나, 리코) + 마르코프 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-08T18:30:00"
+    },
+    {
       "id": 16495,
       "stellarId": 10,
       "member": "하나코 나나",
@@ -266,24 +293,6 @@
       "title": "저챗 + DUB NIGHT LIVE 합방* 예정",
       "remark": "*w. 강지, 핑맨, 너불, 강소연",
       "start": "2026-12-08T18:30:00"
-    },
-    {
-      "id": 16494,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "무한대 광고 합방 (w. 리제, 리코) + 마르코프 서버 방송 예정",
-      "remark": "",
-      "start": "2026-12-08T19:00:00"
-    },
-    {
-      "id": 16441,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "무한대 광고 합방 (w. 히나, 리코) + 마르코프 서버 방송 예정",
-      "remark": "",
-      "start": "2026-12-08T19:00:00"
     },
     {
       "id": 16490,
