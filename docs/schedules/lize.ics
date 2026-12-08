@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16442@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T092349Z
+DTSTAMP:20261208T093049Z
 DTSTART;TZID=Asia/Seoul:20261207T200500
 DTEND;TZID=Asia/Seoul:20261207T210500
 SUMMARY:🍷 저챗 + 마르코프 서버 설명회 같이보기 + 기분
@@ -39,13 +39,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16441@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T092349Z
+DTSTAMP:20261208T093049Z
 DTSTART;TZID=Asia/Seoul:20261208T183000
 DTEND;TZID=Asia/Seoul:20261208T193000
 SUMMARY:🍷 저챗 + 무한대 광고 합방 (w. 히나\, 리코) +
-  마르코프 서버 방송 예정
+  마르코프 서버 방송
 DESCRIPTION:아카네 리제 확정 방송\n저챗 + 무한대 광고
-  합방 (w. 히나\, 리코) + 마르코프 서버 방송 예정\n시작:
+  합방 (w. 히나\, 리코) + 마르코프 서버 방송\n시작:
   2026.12.08 (화) 18:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
