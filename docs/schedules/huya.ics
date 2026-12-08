@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 사키하네 후야
-X-WR-CALDESC:사키하네 후야의 확정 방송 일정 1개.
+X-WR-CALDESC:사키하네 후야의 확정 방송 일정 0개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -20,20 +20,4 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:stellight-16461@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T143051Z
-DTSTART;TZID=Asia/Seoul:20261207T172500
-DTEND;TZID=Asia/Seoul:20261207T182500
-SUMMARY:💜 저챗 + 붕괴: 넥서스 아니마 CBT + 테라리아 방송
-DESCRIPTION:사키하네 후야 확정 방송\n저챗 + 붕괴: 넥서스
-  아니마 CBT + 테라리아 방송\n시작: 2026.12.07 (월) 17:25
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
 END:VCALENDAR

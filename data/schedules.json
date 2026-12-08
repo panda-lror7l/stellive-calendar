@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-08T23:30:51+09:00",
+  "generated": "2026-12-09T00:02:41+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-07T00:00:00",
-    "before": "2027-01-07T23:59:59"
+    "after": "2026-12-08T00:00:00",
+    "before": "2027-01-08T23:59:59"
   },
   "members": [
     {
@@ -114,96 +114,6 @@
     }
   ],
   "schedules": [
-    {
-      "id": 16487,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "저챗 + 고시원 + 트럼본 챔프 + Carry The Glass/Sloppy Forgeries 합방 (w. 요리)",
-      "remark": "",
-      "start": "2026-12-07T15:30:00"
-    },
-    {
-      "id": 16486,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 마법소녀의 마녀재판 방송",
-      "remark": "",
-      "start": "2026-12-07T17:00:00"
-    },
-    {
-      "id": 16491,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "저챗 + T1 HQ Stack + IQ 테스트 + 뱀파이어 서바이버즈 + 전략적 팀 전투 + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-07T17:05:00"
-    },
-    {
-      "id": 16461,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 붕괴: 넥서스 아니마 CBT + 테라리아 방송",
-      "remark": "",
-      "start": "2026-12-07T17:25:00"
-    },
-    {
-      "id": 16454,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + DUB NIGHT LIVE + Leaf it Alone 방송",
-      "remark": "",
-      "start": "2026-12-07T17:55:00"
-    },
-    {
-      "id": 16341,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "저챗 + 전략적 팀 전투 방송",
-      "remark": "",
-      "start": "2026-12-07T17:55:00"
-    },
-    {
-      "id": 16488,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 마르코프 서버 설명회 같이보기 + 유튜버 가챠 방송",
-      "remark": "",
-      "start": "2026-12-07T18:55:00"
-    },
-    {
-      "id": 16489,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "Carry The Glass/Sloppy Forgeries 합방 (w. 랑) + My Sleeping Girlfriend 방송",
-      "remark": "",
-      "start": "2026-12-07T20:00:00"
-    },
-    {
-      "id": 16442,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 마르코프 서버 설명회 같이보기 + 기분 탓이 너무 심한 RPG 방송",
-      "remark": "",
-      "start": "2026-12-07T20:05:00"
-    },
-    {
-      "id": 16448,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-07T20:15:00"
-    },
     {
       "id": 16418,
       "stellarId": 7,
