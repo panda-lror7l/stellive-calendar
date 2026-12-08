@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:00:50+09:00",
+  "generated": "2026-12-08T17:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -209,7 +209,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 무한대 광고 + DUB NIGHT LIVE 합방*",
+      "title": "저챗 + 무한대 광고 + 전략적 팀 전투 + DUB NIGHT LIVE 합방*",
       "remark": "*w. 나나, 핑맨, 너불, 강소연",
       "start": "2026-12-08T15:00:00"
     },
@@ -227,7 +227,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + Quadrillion Carrots 방송",
+      "title": "저챗 + 바람난 남편에게 전부 털어놓게 하라 + Quadrillion Carrots 방송",
       "remark": "",
       "start": "2026-12-08T16:30:00"
     },
@@ -236,7 +236,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "방송 예정",
+      "title": "저챗 + 무한대 광고 합방 (w. 히나, 리제)",
       "remark": "",
       "start": "2026-12-08T17:00:00"
     },
@@ -250,6 +250,15 @@
       "start": "2026-12-08T18:00:00"
     },
     {
+      "id": 16493,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-08T18:00:00"
+    },
+    {
       "id": 16495,
       "stellarId": 10,
       "member": "하나코 나나",
@@ -257,6 +266,24 @@
       "title": "저챗 + DUB NIGHT LIVE 합방* 예정",
       "remark": "*w. 강지, 핑맨, 너불, 강소연",
       "start": "2026-12-08T18:30:00"
+    },
+    {
+      "id": 16494,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "무한대 광고 합방 (w. 리제, 리코) + 마르코프 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-08T19:00:00"
+    },
+    {
+      "id": 16441,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "무한대 광고 합방 (w. 히나, 리코) + 마르코프 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-08T19:00:00"
     },
     {
       "id": 16490,
