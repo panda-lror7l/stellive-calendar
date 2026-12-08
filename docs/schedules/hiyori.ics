@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나요 히요리
-X-WR-CALDESC:하나요 히요리의 확정 방송 일정 1개.
+X-WR-CALDESC:하나요 히요리의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16489@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T140051Z
+DTSTAMP:20261208T143051Z
 DTSTART;TZID=Asia/Seoul:20261207T200000
 DTEND;TZID=Asia/Seoul:20261207T210000
 SUMMARY:🌸 Carry The Glass/Sloppy Forgeries 합방 (w. 랑) + My
@@ -30,6 +30,21 @@ SUMMARY:🌸 Carry The Glass/Sloppy Forgeries 합방 (w. 랑) + My
 DESCRIPTION:하나요 히요리 확정 방송\nCarry The Glass/Sloppy
   Forgeries 합방 (w. 랑) + My Sleeping Girlfriend 방송\n시작:
   2026.12.07 (월) 20:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16508@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261208T143051Z
+DTSTART;TZID=Asia/Seoul:20261209T210000
+DTEND;TZID=Asia/Seoul:20261209T220000
+SUMMARY:🌸 방송 예정
+DESCRIPTION:하나요 히요리 확정 방송\n방송 예정\n시작:
+  2026.12.09 (수) 21:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
