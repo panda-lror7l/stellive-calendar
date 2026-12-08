@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:00:50+09:00",
+  "generated": "2026-12-08T18:23:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -250,22 +250,22 @@
       "start": "2026-12-08T17:55:00"
     },
     {
-      "id": 16494,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "- 18:10 저챗 + 무한대 광고 합방 (w. 리제, 리코) + 마르코프 서버 방송 예정",
-      "remark": "",
-      "start": "2026-12-08T18:00:00"
-    },
-    {
       "id": 16493,
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-08T18:00:00"
+    },
+    {
+      "id": 16494,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "저챗 + 무한대 광고 합방 (w. 리제, 리코) + 마르코프 서버 방송",
+      "remark": "",
+      "start": "2026-12-08T18:05:00"
     },
     {
       "id": 16503,

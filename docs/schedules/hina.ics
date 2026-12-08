@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16488@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T090050Z
+DTSTAMP:20261208T092349Z
 DTSTART;TZID=Asia/Seoul:20261207T185500
 DTEND;TZID=Asia/Seoul:20261207T195500
 SUMMARY:🎀 저챗 + 마르코프 서버 설명회 같이보기 +
@@ -39,15 +39,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16494@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T090050Z
-DTSTART;TZID=Asia/Seoul:20261208T180000
-DTEND;TZID=Asia/Seoul:20261208T190000
-SUMMARY:🎀 - 18:10 저챗 + 무한대 광고 합방 (w. 리제\, 리코)
-  + 마르코프 서버 방송 예정
-DESCRIPTION:시라유키 히나 확정 방송\n- 18:10 저챗 + 무한대
-  광고 합방 (w. 리제\, 리코) + 마르코프 서버 방송
-  예정\n시작: 2026.12.08 (화) 18:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+DTSTAMP:20261208T092349Z
+DTSTART;TZID=Asia/Seoul:20261208T180500
+DTEND;TZID=Asia/Seoul:20261208T190500
+SUMMARY:🎀 저챗 + 무한대 광고 합방 (w. 리제\, 리코) +
+  마르코프 서버 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 + 무한대 광고
+  합방 (w. 리제\, 리코) + 마르코프 서버 방송\n시작:
+  2026.12.08 (화) 18:05 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
