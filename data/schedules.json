@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T19:02:18+09:00",
+  "generated": "2026-12-08T19:30:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -245,7 +245,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
+      "title": "저챗 + Punch The Walls + 퓨키 가디스 샷 트릭 방송",
       "remark": "",
       "start": "2026-12-08T17:55:00"
     },
@@ -254,7 +254,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 방송",
+      "title": "저챗 + 환원 -디보션- 방송",
       "remark": "",
       "start": "2026-12-08T18:00:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-08T18:30:00"
     },
