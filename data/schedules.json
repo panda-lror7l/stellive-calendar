@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T15:00:50+09:00",
+  "generated": "2026-12-08T15:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -205,6 +205,15 @@
       "start": "2026-12-07T20:15:00"
     },
     {
+      "id": 16418,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 + 광고 + DUB NIGHT LIVE 합방*",
+      "remark": "*w. 나나, 핑맨, 너불, 강소연",
+      "start": "2026-12-08T15:00:00"
+    },
+    {
       "id": 16372,
       "stellarId": 4,
       "member": "네네코 마시로",
@@ -214,6 +223,15 @@
       "start": "2026-12-08T16:00:00"
     },
     {
+      "id": 16492,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-08T16:30:00"
+    },
+    {
       "id": 16476,
       "stellarId": 11,
       "member": "유즈하 리코",
@@ -221,6 +239,15 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2026-12-08T17:00:00"
+    },
+    {
+      "id": 16479,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송 예정",
+      "remark": "",
+      "start": "2026-12-08T18:00:00"
     },
     {
       "id": 16495,
