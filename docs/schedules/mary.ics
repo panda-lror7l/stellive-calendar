@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16492@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261208T070050Z
-DTSTART;TZID=Asia/Seoul:20261208T163000
-DTEND;TZID=Asia/Seoul:20261208T173000
-SUMMARY:🪡 방송 예정
-DESCRIPTION:토키노 메리 확정 방송\n방송 예정\n시작:
-  2026.12.08 (화) 16:30 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20261208T073052Z
+DTSTART;TZID=Asia/Seoul:20261208T162500
+DTEND;TZID=Asia/Seoul:20261208T172500
+SUMMARY:🪡 저챗 방송
+DESCRIPTION:토키노 메리 확정 방송\n저챗 방송\n시작:
+  2026.12.08 (화) 16:25 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
