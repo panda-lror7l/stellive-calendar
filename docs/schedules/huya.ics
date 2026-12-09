@@ -22,16 +22,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16500@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T090017Z
-DTSTART;TZID=Asia/Seoul:20261209T200000
-DTEND;TZID=Asia/Seoul:20261209T210000
-SUMMARY:💜 저챗 + 실버팰리스 공방 같이보기 방송 예정
+DTSTAMP:20261209T110058Z
+DTSTART;TZID=Asia/Seoul:20261209T195500
+DTEND;TZID=Asia/Seoul:20261209T205500
+SUMMARY:💜 저챗 + 실버팰리스 공방 같이보기 방송
 DESCRIPTION:사키하네 후야 확정 방송\n저챗 + 실버팰리스
-  공방 같이보기 방송 예정\n시작: 2026.12.09 (수) 20:00
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+  공방 같이보기 방송\n시작: 2026.12.09 (수) 19:55 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

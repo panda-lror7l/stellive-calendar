@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:00:17+09:00",
+  "generated": "2026-12-09T20:00:58+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -263,7 +263,16 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 실버팰리스 공방 같이보기 방송 예정",
+      "title": "저챗 + 실버팰리스 공방 같이보기 방송",
+      "remark": "",
+      "start": "2026-12-09T19:55:00"
+    },
+    {
+      "id": 16522,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-09T20:00:00"
     },
