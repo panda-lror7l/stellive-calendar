@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T00:00:51+09:00",
+  "generated": "2026-12-10T00:30:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -239,6 +239,60 @@
       "title": "신의상 공개 예정",
       "remark": "",
       "start": "2026-12-12T19:00:00"
+    },
+    {
+      "id": 16538,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "MECCHA HORROR 합방* 예정",
+      "remark": "*w. 리제, 타비, 린, 리코, 히요리",
+      "start": "2026-12-17T19:00:00"
+    },
+    {
+      "id": 16534,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "MECCHA HORROR 합방* 예정",
+      "remark": "*w. 리제, 린, 리코, 토아, 히요리",
+      "start": "2026-12-17T19:00:00"
+    },
+    {
+      "id": 16536,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "MECCHA HORROR 합방* 예정",
+      "remark": "*w. 리제, 타비, 리코, 토아, 히요리",
+      "start": "2026-12-17T19:00:00"
+    },
+    {
+      "id": 16535,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "MECCHA HORROR 합방* 예정",
+      "remark": "*w. 타비, 린, 리코, 토아, 히요리",
+      "start": "2026-12-17T19:00:00"
+    },
+    {
+      "id": 16537,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "MECCHA HORROR 합방* 예정",
+      "remark": "*w. 타비, 리제, 린, 토아, 히요리",
+      "start": "2026-12-17T19:00:00"
+    },
+    {
+      "id": 16539,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "MECCHA HORROR 합방* 예정",
+      "remark": "*w. 리제, 타비, 린, 리코, 토아",
+      "start": "2026-12-17T19:00:00"
     },
     {
       "id": 16424,
