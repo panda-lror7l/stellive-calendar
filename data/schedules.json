@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T15:00:49+09:00",
+  "generated": "2026-12-09T15:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -238,6 +238,15 @@
       "emoji": "🥔",
       "title": "발로란트 연말 파티 : 선물 쟁탈전* 방송 예정",
       "remark": "*w. 행돌, 크포, 짜누, 남봉, 감제이, 핑맨, 김뿡, 마뫄, 임나은 / 중계 - 최광원, 선데이",
+      "start": "2026-12-09T18:00:00"
+    },
+    {
+      "id": 16514,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송 예정",
+      "remark": "",
       "start": "2026-12-09T18:00:00"
     },
     {
