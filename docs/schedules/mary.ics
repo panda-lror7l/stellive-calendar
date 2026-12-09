@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 토키노 메리
-X-WR-CALDESC:토키노 메리의 확정 방송 일정 3개.
+X-WR-CALDESC:토키노 메리의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,23 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16492@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T143051Z
-DTSTART;TZID=Asia/Seoul:20261208T162500
-DTEND;TZID=Asia/Seoul:20261208T172500
-SUMMARY:🪡 저챗 + 점프 킹 + 언패킹 방송
-DESCRIPTION:토키노 메리 확정 방송\n저챗 + 점프 킹 +
-  언패킹 방송\n시작: 2026.12.08 (화) 16:25 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16511@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T143051Z
+DTSTAMP:20261209T150051Z
 DTSTART;TZID=Asia/Seoul:20261209T163000
 DTEND;TZID=Asia/Seoul:20261209T173000
 SUMMARY:🪡 저챗 + 친구모아 아일랜드 두근두근 라이프
@@ -54,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16510@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T143051Z
+DTSTAMP:20261209T150051Z
 DTSTART;TZID=Asia/Seoul:20261211T130000
 DTEND;TZID=Asia/Seoul:20261211T140000
 SUMMARY:🪡 -14:00 방송 예정

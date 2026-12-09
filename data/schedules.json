@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-09T23:30:51+09:00",
+  "generated": "2026-12-10T00:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-08T00:00:00",
-    "before": "2027-01-08T23:59:59"
+    "after": "2026-12-09T00:00:00",
+    "before": "2027-01-09T23:59:59"
   },
   "members": [
     {
@@ -115,96 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16418,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 무한대 광고 + 전략적 팀 전투 + DUB NIGHT LIVE 합방*",
-      "remark": "*w. 나나, 핑맨, 너불, 강소연",
-      "start": "2026-12-08T15:00:00"
-    },
-    {
-      "id": 16492,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 점프 킹 + 언패킹 방송",
-      "remark": "",
-      "start": "2026-12-08T16:25:00"
-    },
-    {
-      "id": 16372,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 바람난 남편에게 전부 털어놓게 하라 + Quadrillion Carrots 방송",
-      "remark": "",
-      "start": "2026-12-08T16:30:00"
-    },
-    {
-      "id": 16476,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + 카페 탐방 + 무한대 광고 합방 (w. 히나, 리제) + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-08T17:00:00"
-    },
-    {
-      "id": 16479,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + Punch The Walls + 퓨키 가디스 샷 트릭 방송",
-      "remark": "",
-      "start": "2026-12-08T17:55:00"
-    },
-    {
-      "id": 16493,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 환원 -디보션- + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-08T18:00:00"
-    },
-    {
-      "id": 16494,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 무한대 광고 합방 (w. 리제, 리코) + 마르코프 서버 방송",
-      "remark": "",
-      "start": "2026-12-08T18:05:00"
-    },
-    {
-      "id": 16503,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "저챗 + 카페 탐방 + Ib 방송",
-      "remark": "",
-      "start": "2026-12-08T18:30:00"
-    },
-    {
-      "id": 16441,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 무한대 광고 합방 (w. 히나, 리코) + 마르코프 서버 방송",
-      "remark": "",
-      "start": "2026-12-08T18:30:00"
-    },
-    {
-      "id": 16495,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + DUB NIGHT LIVE 합방*",
-      "remark": "*w. 강지, 핑맨, 너불, 강소연",
-      "start": "2026-12-08T18:30:00"
-    },
-    {
       "id": 16455,
       "stellarId": 14,
       "member": "시즈키 토아",
@@ -281,7 +191,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 + Bow-wow Battle 방송",
+      "title": "저챗 + Bow-wow Battle + Buried 방송",
       "remark": "",
       "start": "2026-12-09T21:00:00"
     },
