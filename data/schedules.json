@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:30:51+09:00",
+  "generated": "2026-12-09T18:00:17+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,16 +254,16 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 퓨키 가디스 샷 트릭 방송 예정",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
       "remark": "",
-      "start": "2026-12-09T18:00:00"
+      "start": "2026-12-09T17:50:00"
     },
     {
       "id": 16500,
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 실버팰리스/무한대 공방 같이보기 방송 예정",
+      "title": "저챗 + 실버팰리스 공방 같이보기 방송 예정",
       "remark": "",
       "start": "2026-12-09T20:00:00"
     },
