@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T00:30:52+09:00",
+  "generated": "2026-12-10T01:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -205,21 +205,21 @@
       "start": "2026-12-10T17:00:00"
     },
     {
+      "id": 16428,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "-18:00 저챗 + 스텔 좀보이드 서버 방송 에정",
+      "remark": "",
+      "start": "2026-12-10T17:00:00"
+    },
+    {
       "id": 16421,
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
       "title": "발로란트 연말 파티 : 선물 쟁탈전* 방송 예정",
       "remark": "*w. 행돌, 크포, 짜누, 남봉, 감제이, 핑맨, 김뿡, 마뫄, 임나은 / 중계 - 최광원, 선데이",
-      "start": "2026-12-10T18:00:00"
-    },
-    {
-      "id": 16428,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "스텔 좀보이드 서버 방송 에정",
-      "remark": "",
       "start": "2026-12-10T18:00:00"
     },
     {
