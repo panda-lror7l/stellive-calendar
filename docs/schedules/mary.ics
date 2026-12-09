@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16492@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T070235Z
+DTSTAMP:20261209T073050Z
 DTSTART;TZID=Asia/Seoul:20261208T162500
 DTEND;TZID=Asia/Seoul:20261208T172500
 SUMMARY:🪡 저챗 + 점프 킹 + 언패킹 방송
@@ -37,11 +37,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16511@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T070235Z
+DTSTAMP:20261209T073050Z
 DTSTART;TZID=Asia/Seoul:20261209T163000
 DTEND;TZID=Asia/Seoul:20261209T173000
-SUMMARY:🪡 방송 예정
-DESCRIPTION:토키노 메리 확정 방송\n방송 예정\n시작:
+SUMMARY:🪡 저챗 방송
+DESCRIPTION:토키노 메리 확정 방송\n저챗 방송\n시작:
   2026.12.09 (수) 16:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16510@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T070235Z
+DTSTAMP:20261209T073050Z
 DTSTART;TZID=Asia/Seoul:20261211T130000
 DTEND;TZID=Asia/Seoul:20261211T140000
 SUMMARY:🪡 -14:00 방송 예정
