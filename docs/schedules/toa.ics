@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16455@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261209T063050Z
-DTSTART;TZID=Asia/Seoul:20261209T160000
-DTEND;TZID=Asia/Seoul:20261209T170000
-SUMMARY:🪦 방송 예정
-DESCRIPTION:시즈키 토아 확정 방송\n방송 예정\n시작:
-  2026.12.09 (수) 16:00 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20261209T070235Z
+DTSTART;TZID=Asia/Seoul:20261209T155500
+DTEND;TZID=Asia/Seoul:20261209T165500
+SUMMARY:🪦 저챗 방송
+DESCRIPTION:시즈키 토아 확정 방송\n저챗 방송\n시작:
+  2026.12.09 (수) 15:55 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
