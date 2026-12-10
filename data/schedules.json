@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:00:51+09:00",
+  "generated": "2026-12-11T04:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -248,6 +248,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-10T23:55:00"
+    },
+    {
+      "id": 16553,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-11T03:35:00"
     },
     {
       "id": 16510,
