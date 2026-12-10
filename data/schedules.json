@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T17:30:51+09:00",
+  "generated": "2026-12-10T18:02:37+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -284,6 +284,24 @@
       "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-10T17:20:00"
+    },
+    {
+      "id": 16443,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 마르코프 서버 + 스텔 좀보이드 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-10T20:00:00"
+    },
+    {
+      "id": 16540,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "스텔 좀보이드 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-10T21:00:00"
     },
     {
       "id": 16510,
