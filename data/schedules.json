@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:30:51+09:00",
+  "generated": "2026-12-10T21:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -236,7 +236,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 고시원 + 로블록스 + Round and Round Inc. 방송",
+      "title": "저챗 + 고시원 + 로블록스 + Round and Round Inc. + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-10T16:40:00"
     },
@@ -317,7 +317,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "스텔 좀보이드 서버 방송 예정",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-10T21:00:00"
     },
