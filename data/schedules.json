@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T02:30:51+09:00",
+  "generated": "2026-12-10T15:02:37+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -203,6 +203,24 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-10T02:00:00"
+    },
+    {
+      "id": 16512,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "저챗 + 마법소녀의 마녀재판 방송 예정",
+      "remark": "",
+      "start": "2026-12-10T15:10:00"
+    },
+    {
+      "id": 16480,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 스텔 좀보이드 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-10T16:00:00"
     },
     {
       "id": 16367,
