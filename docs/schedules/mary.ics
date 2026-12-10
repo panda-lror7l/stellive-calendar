@@ -21,25 +21,23 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16511@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261210T130056Z
-DTSTART;TZID=Asia/Seoul:20261209T163000
-DTEND;TZID=Asia/Seoul:20261209T173000
-SUMMARY:🪡 저챗 + 친구모아 아일랜드 두근두근 라이프
-  방송
-DESCRIPTION:토키노 메리 확정 방송\n저챗 + 친구모아
-  아일랜드 두근두근 라이프 방송\n시작: 2026.12.09 (수)
-  16:30 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+UID:stellight-16549@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261210T150051Z
+DTSTART;TZID=Asia/Seoul:20261210T235500
+DTEND;TZID=Asia/Seoul:20261211T005500
+SUMMARY:🪡 스페이스
+DESCRIPTION:토키노 메리 확정 방송\n스페이스\n시작:
+  2026.12.10 (목) 23:55 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16510@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261210T130056Z
+DTSTAMP:20261210T150051Z
 DTSTART;TZID=Asia/Seoul:20261211T130000
 DTEND;TZID=Asia/Seoul:20261211T140000
 SUMMARY:🪡 -14:00 방송 예정
