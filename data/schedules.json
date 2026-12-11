@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:00:50+09:00",
+  "generated": "2026-12-11T21:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -356,6 +356,15 @@
       "title": "신의상 공개 예정",
       "remark": "",
       "start": "2026-12-12T19:00:00"
+    },
+    {
+      "id": 16564,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "'잠드는 거리' 커버곡 공개 예정",
+      "remark": "",
+      "start": "2026-12-12T19:50:00"
     },
     {
       "id": 16538,
