@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:00:57+09:00",
+  "generated": "2026-12-12T08:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -191,7 +191,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
+      "title": "저챗 + 스텔 좀보이드 서버 방송 + 인형뽑기 + 롤(증바람)",
       "remark": "",
       "start": "2026-12-11T21:00:00"
     },
@@ -230,6 +230,15 @@
       "title": "'잠드는 거리' 커버곡 공개 예정",
       "remark": "",
       "start": "2026-12-12T19:50:00"
+    },
+    {
+      "id": 16565,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "- 21:00 스텔 좀보이드 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-12T20:00:00"
     },
     {
       "id": 16538,
