@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T16:30:49+09:00",
+  "generated": "2026-12-11T17:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -259,6 +259,15 @@
       "start": "2026-12-11T03:35:00"
     },
     {
+      "id": 16554,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-11T16:55:00"
+    },
+    {
       "id": 16429,
       "stellarId": 13,
       "member": "사키하네 후야",
@@ -277,20 +286,11 @@
       "start": "2026-12-11T17:00:00"
     },
     {
-      "id": 16554,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "방송 예정",
-      "remark": "",
-      "start": "2026-12-11T17:00:00"
-    },
-    {
       "id": 16556,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "방송 예정",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-11T17:00:00"
     },
