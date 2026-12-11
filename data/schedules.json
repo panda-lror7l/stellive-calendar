@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T04:00:54+09:00",
+  "generated": "2026-12-11T14:02:37+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -257,15 +257,6 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-11T03:35:00"
-    },
-    {
-      "id": 16510,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "-14:00 방송 예정",
-      "remark": "",
-      "start": "2026-12-11T13:00:00"
     },
     {
       "id": 16490,
