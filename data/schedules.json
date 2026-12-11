@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:00:50+09:00",
+  "generated": "2026-12-11T17:30:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -268,20 +268,11 @@
       "start": "2026-12-11T16:55:00"
     },
     {
-      "id": 16429,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "스텔 좀보이드 서버 방송 예정",
-      "remark": "",
-      "start": "2026-12-11T17:00:00"
-    },
-    {
       "id": 16555,
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "방송 예정",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-11T17:00:00"
     },
@@ -295,6 +286,15 @@
       "start": "2026-12-11T17:00:00"
     },
     {
+      "id": 16429,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
+      "remark": "",
+      "start": "2026-12-11T17:15:00"
+    },
+    {
       "id": 16545,
       "stellarId": 6,
       "member": "아라하시 타비",
@@ -302,6 +302,24 @@
       "title": "저챗 + 명조: 워더링 웨이브 공방 같이보기 방송 예정",
       "remark": "",
       "start": "2026-12-11T18:00:00"
+    },
+    {
+      "id": 16519,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "스텔 좀보이드 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-11T18:00:00"
+    },
+    {
+      "id": 16498,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "스텔 좀보이드 서버 방송 예정",
+      "remark": "",
+      "start": "2026-12-11T20:00:00"
     },
     {
       "id": 16490,
