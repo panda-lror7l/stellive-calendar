@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-11T22:00:50+09:00",
+  "generated": "2026-12-12T00:00:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-10T00:00:00",
-    "before": "2027-01-10T23:59:59"
+    "after": "2026-12-11T00:00:00",
+    "before": "2027-01-11T23:59:59"
   },
   "members": [
     {
@@ -115,141 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16530,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-10T02:00:00"
-    },
-    {
-      "id": 16512,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 마법소녀의 마녀재판 방송",
-      "remark": "",
-      "start": "2026-12-10T15:10:00"
-    },
-    {
-      "id": 16502,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T16:00:00"
-    },
-    {
-      "id": 16480,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + 스텔 마크 서버 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T16:35:00"
-    },
-    {
-      "id": 16367,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 고시원 + 로블록스 + Round and Round Inc. + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T16:40:00"
-    },
-    {
-      "id": 16456,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T16:55:00"
-    },
-    {
-      "id": 16478,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T16:55:00"
-    },
-    {
-      "id": 16421,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 발로란트 연말 파티 : 선물 쟁탈전* 방송",
-      "remark": "*w. 행돌, 크포, 짜누, 남봉, 감제이, 핑맨, 김뿡, 마뫄, 임나은 / 중계 - 최광원, 선데이",
-      "start": "2026-12-10T17:00:00"
-    },
-    {
-      "id": 16507,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T17:00:00"
-    },
-    {
-      "id": 16428,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T17:20:00"
-    },
-    {
-      "id": 16544,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T20:00:00"
-    },
-    {
-      "id": 16527,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T20:00:00"
-    },
-    {
-      "id": 16443,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "마르코프 서버 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T20:05:00"
-    },
-    {
-      "id": 16540,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 스텔 좀보이드 서버 방송",
-      "remark": "",
-      "start": "2026-12-10T21:00:00"
-    },
-    {
-      "id": 16549,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-10T23:55:00"
-    },
-    {
       "id": 16553,
       "stellarId": 3,
       "member": "시라유키 히나",
@@ -263,7 +128,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
+      "title": "저챗 + 끝나지않는NowLoading + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-11T16:55:00"
     },
