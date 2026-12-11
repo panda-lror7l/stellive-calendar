@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16480@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261211T090051Z
+DTSTAMP:20261211T093051Z
 DTSTART;TZID=Asia/Seoul:20261210T163500
 DTEND;TZID=Asia/Seoul:20261210T173500
 SUMMARY:🧭 저챗 + 스텔 마크 서버 + 스텔 좀보이드 서버
@@ -39,24 +39,22 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16545@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261211T090051Z
+DTSTAMP:20261211T093051Z
 DTSTART;TZID=Asia/Seoul:20261211T175000
 DTEND;TZID=Asia/Seoul:20261211T185000
-SUMMARY:🧭 저챗 + 명조: 워더링 웨이브 공방 같이보기
-  방송
-DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 명조: 워더링
-  웨이브 공방 같이보기 방송\n시작: 2026.12.11 (금) 17:50
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+SUMMARY:🧭 저챗 방송
+DESCRIPTION:아라하시 타비 확정 방송\n저챗 방송\n시작:
+  2026.12.11 (금) 17:50 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16534@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261211T090051Z
+DTSTAMP:20261211T093051Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🧭 MECCHA HORROR 합방* 예정
