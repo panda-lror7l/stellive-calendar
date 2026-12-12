@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나요 히요리
-X-WR-CALDESC:하나요 히요리의 확정 방송 일정 2개.
+X-WR-CALDESC:하나요 히요리의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16541@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261212T073051Z
+DTSTAMP:20261212T083050Z
 DTSTART;TZID=Asia/Seoul:20261211T210000
 DTEND;TZID=Asia/Seoul:20261211T220000
 SUMMARY:🌸 저챗 + 스텔 좀보이드 서버 + 인형뽑기 + 리그
@@ -38,8 +38,24 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16542@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261212T083050Z
+DTSTART;TZID=Asia/Seoul:20261212T220000
+DTEND;TZID=Asia/Seoul:20261212T230000
+SUMMARY:🌸 저챗 + 끝나지않는NowLoading 방송 예정
+DESCRIPTION:하나요 히요리 확정 방송\n저챗 +
+  끝나지않는NowLoading 방송 예정\n시작: 2026.12.12 (토) 22:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16539@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261212T073051Z
+DTSTAMP:20261212T083050Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🌸 MECCHA HORROR 합방* 예정
