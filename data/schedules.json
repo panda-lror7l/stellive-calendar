@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T14:00:50+09:00",
+  "generated": "2026-12-12T14:30:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -203,6 +203,15 @@
       "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-11T21:40:00"
+    },
+    {
+      "id": 16457,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-12T15:30:00"
     },
     {
       "id": 16559,
