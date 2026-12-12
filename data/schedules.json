@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:00:49+09:00",
+  "generated": "2026-12-12T20:00:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "신의상 공개 예정",
+      "title": "신의상 공개 + 커버곡 같이보기 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-12T19:00:00"
     },
@@ -263,7 +263,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "'잠드는 거리' 커버곡 공개 예정",
+      "title": "'잠드는 거리' 커버곡 공개",
       "remark": "",
       "start": "2026-12-12T19:50:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "방송 예정",
+      "title": "-21:00 합방 예정",
       "remark": "",
       "start": "2026-12-12T20:00:00"
     },
@@ -282,15 +282,6 @@
       "member": "사키하네 후야",
       "emoji": "💜",
       "title": "-20:30 스텔 좀보이드 서버 방송 예정",
-      "remark": "",
-      "start": "2026-12-12T20:00:00"
-    },
-    {
-      "id": 16573,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "-21:00 방송 예정",
       "remark": "",
       "start": "2026-12-12T20:00:00"
     },
@@ -317,9 +308,18 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "스텔 좀보이드 서버 방송 예정",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-12T20:00:00"
+    },
+    {
+      "id": 16573,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "합방 예정",
+      "remark": "",
+      "start": "2026-12-12T20:30:00"
     },
     {
       "id": 16565,
