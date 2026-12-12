@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아야츠노 유니
-X-WR-CALDESC:아야츠노 유니의 확정 방송 일정 2개.
+X-WR-CALDESC:아야츠노 유니의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16563@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261212T150050Z
+DTSTAMP:20261212T180056Z
 DTSTART;TZID=Asia/Seoul:20261212T160000
 DTEND;TZID=Asia/Seoul:20261212T170000
 SUMMARY:☪️ 저챗 + 끝나지않는NowLoading 방송
@@ -38,12 +38,29 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16578@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261212T150050Z
+DTSTAMP:20261212T180056Z
 DTSTART;TZID=Asia/Seoul:20261212T200000
 DTEND;TZID=Asia/Seoul:20261212T210000
 SUMMARY:☪️ 저챗 + 끝나지않는NowLoading 방송
 DESCRIPTION:아야츠노 유니 확정 방송\n저챗 +
   끝나지않는NowLoading 방송\n시작: 2026.12.12 (토) 20:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16469@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261212T180056Z
+DTSTART;TZID=Asia/Seoul:20261213T110000
+DTEND;TZID=Asia/Seoul:20261213T120000
+SUMMARY:☪️ - 11:30 유니모닝 + 끝나지않는NowLoading 방송
+  예정
+DESCRIPTION:아야츠노 유니 확정 방송\n- 11:30 유니모닝 +
+  끝나지않는NowLoading 방송 예정\n시작: 2026.12.13 (일) 11:00
   KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
