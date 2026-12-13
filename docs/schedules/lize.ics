@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16548@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261213T093051Z
-DTSTART;TZID=Asia/Seoul:20261213T190000
-DTEND;TZID=Asia/Seoul:20261213T200000
+DTSTAMP:20261213T100051Z
+DTSTART;TZID=Asia/Seoul:20261213T193000
+DTEND;TZID=Asia/Seoul:20261213T203000
 SUMMARY:🍷 저챗 + 커버곡 같이보기 방송 예정
 DESCRIPTION:아카네 리제 확정 방송\n저챗 + 커버곡
-  같이보기 방송 예정\n시작: 2026.12.13 (일) 19:00 KST\n종료
+  같이보기 방송 예정\n시작: 2026.12.13 (일) 19:30 KST\n종료
   시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
   StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16589@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261213T093051Z
+DTSTAMP:20261213T100051Z
 DTSTART;TZID=Asia/Seoul:20261213T200000
 DTEND;TZID=Asia/Seoul:20261213T210000
 SUMMARY:🍷 '야라라라' 커버곡 공개 예정
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16535@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261213T093051Z
+DTSTAMP:20261213T100051Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🍷 MECCHA HORROR 합방* 예정
