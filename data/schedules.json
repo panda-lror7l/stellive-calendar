@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:00:51+09:00",
+  "generated": "2026-12-13T19:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -353,27 +353,27 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 방송",
+      "title": "저챗 + Grape Stomper (데모) 방송",
       "remark": "",
       "start": "2026-12-13T18:50:00"
-    },
-    {
-      "id": 16431,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 스텔 좀보이드 서버 방송 예정",
-      "remark": "",
-      "start": "2026-12-13T19:00:00"
     },
     {
       "id": 16520,
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 스텔 좀보이드 서버 방송 예정",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
       "remark": "",
       "start": "2026-12-13T19:00:00"
+    },
+    {
+      "id": 16431,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 스텔 좀보이드 서버 방송",
+      "remark": "",
+      "start": "2026-12-13T19:05:00"
     },
     {
       "id": 16548,
