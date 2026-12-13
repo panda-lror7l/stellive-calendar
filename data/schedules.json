@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T16:00:49+09:00",
+  "generated": "2026-12-13T16:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -317,7 +317,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
+      "title": "저챗 + MBTI 검사 + 끝나지않는NowLoading 방송",
       "remark": "",
       "start": "2026-12-13T15:55:00"
     },
