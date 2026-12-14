@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T17:30:52+09:00",
+  "generated": "2026-12-14T18:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -290,7 +290,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 방송",
+      "title": "저챗 + 마지막 엘리베이터 + 해피 프로파간다 방송",
       "remark": "",
       "start": "2026-12-14T16:35:00"
     },
