@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16548@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T110050Z
+DTSTAMP:20261214T115704Z
 DTSTART;TZID=Asia/Seoul:20261213T193000
 DTEND;TZID=Asia/Seoul:20261213T203000
 SUMMARY:🍷 저챗 + 커버곡 같이보기 + 스텔 좀보이드 서버
@@ -39,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16589@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T110050Z
+DTSTAMP:20261214T115704Z
 DTSTART;TZID=Asia/Seoul:20261213T200000
 DTEND;TZID=Asia/Seoul:20261213T210000
 SUMMARY:🍷 '야라라라' 커버곡 공개
@@ -54,22 +54,22 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16605@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T110050Z
+DTSTAMP:20261214T115704Z
 DTSTART;TZID=Asia/Seoul:20261214T203000
 DTEND;TZID=Asia/Seoul:20261214T213000
-SUMMARY:🍷 저챗 + 퓨키 가디스 샷 트릭 방송 예정
+SUMMARY:🍷 저챗 + 퓨키 가디스 샷 트릭 방송
 DESCRIPTION:아카네 리제 확정 방송\n저챗 + 퓨키 가디스 샷
-  트릭 방송 예정\n시작: 2026.12.14 (월) 20:30 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  트릭 방송\n시작: 2026.12.14 (월) 20:30 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16535@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T110050Z
+DTSTAMP:20261214T115704Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🍷 MECCHA HORROR 합방* 예정
@@ -85,7 +85,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16602@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T110050Z
+DTSTAMP:20261214T115704Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🍷 'OUR LITTLE CHRISTMAS' 콘서트 예정
