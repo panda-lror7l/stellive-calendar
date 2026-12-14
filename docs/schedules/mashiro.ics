@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16501@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T103050Z
+DTSTAMP:20261214T110050Z
 DTSTART;TZID=Asia/Seoul:20261213T185000
 DTEND;TZID=Asia/Seoul:20261213T195000
 SUMMARY:🧇 저챗 + Grape Stomper (데모) + 스텔 마크 서버 방송
@@ -38,24 +38,26 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16616@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T103050Z
+DTSTAMP:20261214T110050Z
 DTSTART;TZID=Asia/Seoul:20261214T163500
 DTEND;TZID=Asia/Seoul:20261214T173500
 SUMMARY:🧇 저챗 + 마지막 엘리베이터 + 해피 프로파간다 +
-  우리는 우리가 보는 것이 된다 방송
+  우리는 우리가 보는 것이 된다 + 여섯잎 클로버 찾기
+  방송
 DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 마지막
   엘리베이터 + 해피 프로파간다 + 우리는 우리가 보는
-  것이 된다 방송\n시작: 2026.12.14 (월) 16:35 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  것이 된다 + 여섯잎 클로버 찾기 방송\n시작: 2026.12.14
+  (월) 16:35 KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16608@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T103050Z
+DTSTAMP:20261214T110050Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🧇 'OUR LITTLE CHRISTMAS' 콘서트 예정

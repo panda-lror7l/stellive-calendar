@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T19:30:50+09:00",
+  "generated": "2026-12-14T20:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -290,7 +290,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 마지막 엘리베이터 + 해피 프로파간다 + 우리는 우리가 보는 것이 된다 방송",
+      "title": "저챗 + 마지막 엘리베이터 + 해피 프로파간다 + 우리는 우리가 보는 것이 된다 + 여섯잎 클로버 찾기 방송",
       "remark": "",
       "start": "2026-12-14T16:35:00"
     },
@@ -320,6 +320,15 @@
       "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-14T19:25:00"
+    },
+    {
+      "id": 16605,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송 예정",
+      "remark": "",
+      "start": "2026-12-14T20:30:00"
     },
     {
       "id": 16604,
