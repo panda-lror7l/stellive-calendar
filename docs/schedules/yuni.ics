@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16469@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T120050Z
+DTSTAMP:20261214T123056Z
 DTSTART;TZID=Asia/Seoul:20261213T112000
 DTEND;TZID=Asia/Seoul:20261213T122000
 SUMMARY:☪️ 유니모닝* + 끝나지않는NowLoading 방송
@@ -38,11 +38,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16604@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T120050Z
+DTSTAMP:20261214T123056Z
 DTSTART;TZID=Asia/Seoul:20261214T210000
 DTEND;TZID=Asia/Seoul:20261214T220000
-SUMMARY:☪️ 방송 예정
-DESCRIPTION:아야츠노 유니 확정 방송\n방송 예정\n시작:
+SUMMARY:☪️ 저챗 방송
+DESCRIPTION:아야츠노 유니 확정 방송\n저챗 방송\n시작:
   2026.12.14 (월) 21:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -53,7 +53,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16590@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T120050Z
+DTSTAMP:20261214T123056Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:☪️ 'OUR LITTLE CHRISTMAS' 콘서트 예정
