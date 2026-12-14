@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:57:04+09:00",
+  "generated": "2026-12-14T21:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -344,7 +344,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 + 끝나지않는NowLoading 방송 예정",
+      "title": "저챗 + 끝나지않는NowLoading 방송",
       "remark": "",
       "start": "2026-12-14T21:00:00"
     },
