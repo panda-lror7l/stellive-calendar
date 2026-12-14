@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T01:00:50+09:00",
+  "generated": "2026-12-15T01:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -119,7 +119,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 실버팰리스 방송",
+      "title": "저챗 + 실버 팰리스 방송",
       "remark": "",
       "start": "2026-12-14T11:55:00"
     },
@@ -155,7 +155,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 마인크래프트 합방* + 실버팰리스 방송",
+      "title": "저챗 + 마인크래프트 합방* + 실버 팰리스 방송",
       "remark": "*w. 핑맨, 탬탬버린, 강소연, 아구이뽀",
       "start": "2026-12-14T16:45:00"
     },

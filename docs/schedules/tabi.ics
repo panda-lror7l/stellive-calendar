@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16426@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T160050Z
+DTSTAMP:20261214T163050Z
 DTSTART;TZID=Asia/Seoul:20261214T164500
 DTEND;TZID=Asia/Seoul:20261214T174500
-SUMMARY:🧭 저챗 + 마인크래프트 합방* + 실버팰리스 방송
+SUMMARY:🧭 저챗 + 마인크래프트 합방* + 실버 팰리스 방송
 DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 마인크래프트
-  합방* + 실버팰리스 방송\n비고: *w. 핑맨\, 탬탬버린\,
+  합방* + 실버 팰리스 방송\n비고: *w. 핑맨\, 탬탬버린\,
   강소연\, 아구이뽀\n시작: 2026.12.14 (월) 16:45 KST\n종료
   시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
   StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
@@ -38,7 +38,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16534@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T160050Z
+DTSTAMP:20261214T163050Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🧭 MECCHA HORROR 합방* 예정
@@ -54,7 +54,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16609@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T160050Z
+DTSTAMP:20261214T163050Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🧭 'OUR LITTLE CHRISTMAS' 콘서트 예정
