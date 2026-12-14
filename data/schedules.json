@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T16:00:57+09:00",
+  "generated": "2026-12-14T17:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -281,7 +281,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
       "remark": "",
       "start": "2026-12-14T15:45:00"
     },
@@ -290,18 +290,18 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-14T17:00:00"
+      "start": "2026-12-14T16:35:00"
     },
     {
       "id": 16426,
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 마인크래프트 합방* 예정",
+      "title": "저챗 + 마인크래프트 합방*",
       "remark": "*w. 핑맨, 탬탬버린, 강소연, 아구이뽀",
-      "start": "2026-12-14T17:00:00"
+      "start": "2026-12-14T16:45:00"
     },
     {
       "id": 16631,
