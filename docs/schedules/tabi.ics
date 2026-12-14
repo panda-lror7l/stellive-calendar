@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16591@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T053049Z
+DTSTAMP:20261214T060051Z
 DTSTART;TZID=Asia/Seoul:20261213T144000
 DTEND;TZID=Asia/Seoul:20261213T154000
 SUMMARY:🧭 스페이스
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16558@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T053049Z
+DTSTAMP:20261214T060051Z
 DTSTART;TZID=Asia/Seoul:20261213T204000
 DTEND;TZID=Asia/Seoul:20261213T214000
 SUMMARY:🧭 저챗 + 명조: 워더링 웨이브 공방 같이보기
@@ -54,13 +54,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16426@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T053049Z
-DTSTART;TZID=Asia/Seoul:20261214T190000
-DTEND;TZID=Asia/Seoul:20261214T200000
-SUMMARY:🧭 마인크래프트 합방* 예정
-DESCRIPTION:아라하시 타비 확정 방송\n마인크래프트 합방*
-  예정\n비고: *w. 핑맨\, 탬탬버린\, 강소연\,
-  아구이뽀\n시작: 2026.12.14 (월) 19:00 KST\n종료 시각은
+DTSTAMP:20261214T060051Z
+DTSTART;TZID=Asia/Seoul:20261214T170000
+DTEND;TZID=Asia/Seoul:20261214T180000
+SUMMARY:🧭 저챗 + 마인크래프트 합방* 예정
+DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 마인크래프트
+  합방* 예정\n비고: *w. 핑맨\, 탬탬버린\, 강소연\,
+  아구이뽀\n시작: 2026.12.14 (월) 17:00 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
@@ -70,7 +70,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16534@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T053049Z
+DTSTAMP:20261214T060051Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🧭 MECCHA HORROR 합방* 예정
@@ -86,7 +86,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16609@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261214T053049Z
+DTSTAMP:20261214T060051Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🧭 'OUR LITTLE CHRISTMAS' 콘서트 예정
