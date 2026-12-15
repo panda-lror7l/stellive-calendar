@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:01:00+09:00",
+  "generated": "2026-12-16T05:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -205,6 +205,15 @@
       "start": "2026-12-16T17:00:00"
     },
     {
+      "id": 16663,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "저챗 + DUB NIGHT LIVE 합방* 예정",
+      "remark": "w. 강지, 이춘향, 남봉",
+      "start": "2026-12-16T18:00:00"
+    },
+    {
       "id": 16661,
       "stellarId": 17,
       "member": "토키노 메리",
@@ -214,6 +223,15 @@
       "start": "2026-12-16T18:00:00"
     },
     {
+      "id": 16662,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "DUB NIGHT LIVE 합방* 예정",
+      "remark": "*w. 리코, .이춘향, 남봉",
+      "start": "2026-12-16T19:00:00"
+    },
+    {
       "id": 16660,
       "stellarId": 9,
       "member": "아오쿠모 린",
@@ -221,6 +239,15 @@
       "title": "- 21:00 방송 예정",
       "remark": "",
       "start": "2026-12-16T20:00:00"
+    },
+    {
+      "id": 16664,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-16T20:30:00"
     },
     {
       "id": 16538,
