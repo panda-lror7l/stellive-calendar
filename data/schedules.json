@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:30:51+09:00",
+  "generated": "2026-12-15T16:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -239,6 +239,15 @@
       "title": "저챗 + 영국식 영어 배우기 콘텐츠 합방 (w. 린, 티뭉, 장마군) 예정",
       "remark": "선생: 장마군, 학생: 나나, 린, 티뭉",
       "start": "2026-12-15T16:00:00"
+    },
+    {
+      "id": 16638,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-15T17:00:00"
     },
     {
       "id": 16207,
