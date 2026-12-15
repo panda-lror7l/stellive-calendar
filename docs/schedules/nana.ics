@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나코 나나
-X-WR-CALDESC:하나코 나나의 확정 방송 일정 1개.
+X-WR-CALDESC:하나코 나나의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,8 +21,26 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:stellight-16282@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261215T063051Z
+DTSTART;TZID=Asia/Seoul:20261215T160000
+DTEND;TZID=Asia/Seoul:20261215T170000
+SUMMARY:🔫 저챗 + 영국식 영어 배우기 콘텐츠 합방 (w.
+  린\, 티뭉\, 장마군) 예정
+DESCRIPTION:하나코 나나 확정 방송\n저챗 + 영국식 영어
+  배우기 콘텐츠 합방 (w. 린\, 티뭉\, 장마군) 예정\n비고:
+  선생: 장마군\, 학생: 나나\, 린\, 티뭉\n시작: 2026.12.15
+  (화) 16:00 KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16611@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T060050Z
+DTSTAMP:20261215T063051Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🔫 'OUR LITTLE CHRISTMAS' 콘서트 예정
