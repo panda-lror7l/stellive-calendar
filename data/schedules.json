@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T19:30:51+09:00",
+  "generated": "2026-12-15T20:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 방송",
+      "title": "저챗 + 전략적 팀 전투 방송",
       "remark": "",
       "start": "2026-12-15T17:15:00"
     },
