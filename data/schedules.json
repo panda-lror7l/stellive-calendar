@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T21:30:57+09:00",
+  "generated": "2026-12-15T22:30:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -281,7 +281,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
+      "title": "저챗 + 포지텍스 + 끝나지않는NowLoading 방송",
       "remark": "",
       "start": "2026-12-15T21:00:00"
     },
