@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T17:00:50+09:00",
+  "generated": "2026-12-15T17:30:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -250,6 +250,15 @@
       "start": "2026-12-15T16:55:00"
     },
     {
+      "id": 16655,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-15T17:15:00"
+    },
+    {
       "id": 16207,
       "stellarId": 9,
       "member": "아오쿠모 린",
@@ -266,6 +275,15 @@
       "title": "끝나지않는NowLoading 방송 예정",
       "remark": "",
       "start": "2026-12-15T21:00:00"
+    },
+    {
+      "id": 16641,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "끝나지않는NowLoading 방송 예정",
+      "remark": "",
+      "start": "2026-12-16T17:00:00"
     },
     {
       "id": 16538,
