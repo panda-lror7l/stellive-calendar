@@ -22,13 +22,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16282@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T070050Z
+DTSTAMP:20261215T073055Z
 DTSTART;TZID=Asia/Seoul:20261215T160000
 DTEND;TZID=Asia/Seoul:20261215T170000
 SUMMARY:🔫 저챗 + 영국식 영어 배우기 콘텐츠 합방 (w.
-  린\, 티뭉\, 장마군) 예정
+  린\, 티뭉\, 장마군)
 DESCRIPTION:하나코 나나 확정 방송\n저챗 + 영국식 영어
-  배우기 콘텐츠 합방 (w. 린\, 티뭉\, 장마군) 예정\n비고:
+  배우기 콘텐츠 합방 (w. 린\, 티뭉\, 장마군)\n비고:
   선생: 장마군\, 학생: 나나\, 린\, 티뭉\n시작: 2026.12.15
   (화) 16:00 KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
@@ -40,7 +40,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16611@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T070050Z
+DTSTAMP:20261215T073055Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🔫 'OUR LITTLE CHRISTMAS' 콘서트 예정
