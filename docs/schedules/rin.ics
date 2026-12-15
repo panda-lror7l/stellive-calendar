@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16621@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T090058Z
+DTSTAMP:20261215T100051Z
 DTSTART;TZID=Asia/Seoul:20261214T210000
 DTEND;TZID=Asia/Seoul:20261214T220000
 SUMMARY:🛼 저챗 + 끝나지않는NowLoading + 카페 탐방 + 스텔
@@ -39,15 +39,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16207@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T090058Z
-DTSTART;TZID=Asia/Seoul:20261215T190000
-DTEND;TZID=Asia/Seoul:20261215T200000
+DTSTAMP:20261215T100051Z
+DTSTART;TZID=Asia/Seoul:20261215T185500
+DTEND;TZID=Asia/Seoul:20261215T195500
 SUMMARY:🛼 영국식 영어 배우기 콘텐츠 합방 (w. 나나\,
-  티뭉\, 장마군) 예정
+  티뭉\, 장마군)
 DESCRIPTION:아오쿠모 린 확정 방송\n영국식 영어 배우기
-  콘텐츠 합방 (w. 나나\, 티뭉\, 장마군) 예정\n비고:
-  선생: 장마군\, 학생: 린\, 나나\, 티뭉\n시작: 2026.12.15
-  (화) 19:00 KST\n종료 시각은 StelLight에 없어 60분으로
+  콘텐츠 합방 (w. 나나\, 티뭉\, 장마군)\n비고: 선생:
+  장마군\, 학생: 린\, 나나\, 티뭉\n시작: 2026.12.15 (화)
+  18:55 KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
@@ -57,7 +57,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16536@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T090058Z
+DTSTAMP:20261215T100051Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🛼 MECCHA HORROR 합방* 예정
@@ -73,7 +73,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16567@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261215T090058Z
+DTSTAMP:20261215T100051Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🛼 'OUR LITTLE CHRISTMAS' 콘서트 예정

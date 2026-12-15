@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T18:00:58+09:00",
+  "generated": "2026-12-15T19:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -259,21 +259,21 @@
       "start": "2026-12-15T17:15:00"
     },
     {
+      "id": 16207,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "영국식 영어 배우기 콘텐츠 합방 (w. 나나, 티뭉, 장마군)",
+      "remark": "선생: 장마군, 학생: 린, 나나, 티뭉",
+      "start": "2026-12-15T18:55:00"
+    },
+    {
       "id": 16586,
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
       "title": "- 19:30 방송 예정",
       "remark": "",
-      "start": "2026-12-15T19:00:00"
-    },
-    {
-      "id": 16207,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "영국식 영어 배우기 콘텐츠 합방 (w. 나나, 티뭉, 장마군) 예정",
-      "remark": "선생: 장마군, 학생: 린, 나나, 티뭉",
       "start": "2026-12-15T19:00:00"
     },
     {
