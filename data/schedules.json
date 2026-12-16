@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:30:51+09:00",
+  "generated": "2026-12-16T22:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + DUB NIGHT LIVE 합방*",
+      "title": "저챗 + DUB NIGHT LIVE/프랫폴 합방*",
       "remark": "w. 강지, 이춘향, 남봉",
       "start": "2026-12-16T18:05:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + AFTERLIGHT: The Apartment + 레이튼 교수와 증기의 신세계 방송",
+      "title": "저챗 + AFTERLIGHT: The Apartment + 레이튼 교수와 증기의 신세계 + 리그 오브 레전드 방송",
       "remark": "",
       "start": "2026-12-16T18:25:00"
     },
@@ -281,7 +281,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 방송",
+      "title": "저챗 + 토레바 방송",
       "remark": "",
       "start": "2026-12-16T20:30:00"
     },
@@ -292,7 +292,7 @@
       "emoji": "🛼",
       "title": "방송 예정",
       "remark": "",
-      "start": "2026-12-16T22:00:00"
+      "start": "2026-12-16T22:30:00"
     },
     {
       "id": 16643,
