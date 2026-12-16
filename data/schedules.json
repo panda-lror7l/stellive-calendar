@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16T23:00:50+09:00",
+  "generated": "2026-12-17T00:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-15T00:00:00",
-    "before": "2027-01-15T23:59:59"
+    "after": "2026-12-16T00:00:00",
+    "before": "2027-01-16T23:59:59"
   },
   "members": [
     {
@@ -115,78 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16640,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
-      "remark": "",
-      "start": "2026-12-15T14:15:00"
-    },
-    {
-      "id": 16634,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + 메이플스토리 + 마르코프 서버 방송",
-      "remark": "직업 알아보기, 샤레니안의 기사 스토리 같이보기",
-      "start": "2026-12-15T15:00:00"
-    },
-    {
-      "id": 16282,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 오버워치 + 영국식 영어 배우기 콘텐츠 합방 (w. 린, 티뭉, 장마군)",
-      "remark": "선생: 장마군, 학생: 나나, 린, 티뭉",
-      "start": "2026-12-15T16:00:00"
-    },
-    {
-      "id": 16638,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
-      "remark": "",
-      "start": "2026-12-15T16:55:00"
-    },
-    {
-      "id": 16655,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 전략적 팀 전투 방송",
-      "remark": "",
-      "start": "2026-12-15T17:15:00"
-    },
-    {
-      "id": 16207,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "영국식 영어 배우기 콘텐츠 합방 (w. 나나, 티뭉, 장마군) + 전략적 팀 전투 방송",
-      "remark": "선생: 장마군, 학생: 린, 나나, 티뭉",
-      "start": "2026-12-15T18:55:00"
-    },
-    {
-      "id": 16586,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
-      "remark": "",
-      "start": "2026-12-15T19:30:00"
-    },
-    {
-      "id": 16645,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 포지텍스 + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-15T21:00:00"
-    },
-    {
       "id": 16654,
       "stellarId": 14,
       "member": "시즈키 토아",
@@ -254,7 +182,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + DUB NIGHT LIVE/프랫폴 합방*",
+      "title": "저챗 + DUB NIGHT LIVE/프랫폴 합방* + 마르코프 서버 방송",
       "remark": "w. 강지, 이춘향, 남봉",
       "start": "2026-12-16T18:05:00"
     },
@@ -290,7 +218,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 방송",
+      "title": "저챗 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-16T22:25:00"
     },
@@ -308,7 +236,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "-17:00 방송 예정",
+      "title": "- 17:00 방송 예정",
       "remark": "",
       "start": "2026-12-17T16:00:00"
     },
