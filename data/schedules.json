@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:30:49+09:00",
+  "generated": "2026-12-16T15:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -191,16 +191,16 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-16T15:30:00"
+      "start": "2026-12-16T15:20:00"
     },
     {
       "id": 16639,
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-16T15:30:00"
     },
@@ -218,9 +218,9 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "- 17:30 저챗 + 커버곡 같이보기 + 퓨키 가디스 샷 트릭 + 스텔 마크 서버 방송 예정",
+      "title": "저챗 + 커버곡 같이보기 + 퓨키 가디스 샷 트릭 + 스텔 마크 서버 방송 예정",
       "remark": "",
-      "start": "2026-12-16T17:00:00"
+      "start": "2026-12-16T17:30:00"
     },
     {
       "id": 16663,
