@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16207@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T073050Z
+DTSTAMP:20261216T080100Z
 DTSTART;TZID=Asia/Seoul:20261215T185500
 DTEND;TZID=Asia/Seoul:20261215T195500
 SUMMARY:🛼 영국식 영어 배우기 콘텐츠 합방 (w. 나나\,
@@ -40,12 +40,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16660@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T073050Z
-DTSTART;TZID=Asia/Seoul:20261216T200000
-DTEND;TZID=Asia/Seoul:20261216T210000
-SUMMARY:🛼 - 21:00 방송 예정
-DESCRIPTION:아오쿠모 린 확정 방송\n- 21:00 방송 예정\n시작:
-  2026.12.16 (수) 20:00 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20261216T080100Z
+DTSTART;TZID=Asia/Seoul:20261216T210000
+DTEND;TZID=Asia/Seoul:20261216T220000
+SUMMARY:🛼 - 22:00 방송 예정
+DESCRIPTION:아오쿠모 린 확정 방송\n- 22:00 방송 예정\n시작:
+  2026.12.16 (수) 21:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
@@ -55,7 +55,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16536@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T073050Z
+DTSTAMP:20261216T080100Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🛼 MECCHA HORROR 합방* 예정
@@ -71,7 +71,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16567@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T073050Z
+DTSTAMP:20261216T080100Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🛼 'OUR LITTLE CHRISTMAS' 콘서트 예정
