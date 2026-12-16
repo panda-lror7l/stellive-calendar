@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T18:00:52+09:00",
+  "generated": "2026-12-16T18:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,18 +227,18 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 커버곡 같이보기 + 퓨키 가디스 샷 트릭 + 스텔 마크 서버 방송",
+      "title": "저챗 + 커버곡 같이보기 + 노래 + 퓨키 가디스 샷 트릭 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-16T17:30:00"
     },
     {
-      "id": 16663,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + DUB NIGHT LIVE 합방* 예정",
-      "remark": "w. 강지, 이춘향, 남봉",
-      "start": "2026-12-16T18:00:00"
+      "id": 16661,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "'홍련화' 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-16T17:45:00"
     },
     {
       "id": 16646,
@@ -250,20 +250,20 @@
       "start": "2026-12-16T18:00:00"
     },
     {
-      "id": 16661,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "'홍련화' 커버곡 공개",
-      "remark": "",
-      "start": "2026-12-16T18:00:00"
+      "id": 16663,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "저챗 + DUB NIGHT LIVE 합방*",
+      "remark": "w. 강지, 이춘향, 남봉",
+      "start": "2026-12-16T18:05:00"
     },
     {
       "id": 16606,
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 크랙 광고 방송 예정",
+      "title": "저챗 + 크랙 광고 방송",
       "remark": "",
       "start": "2026-12-16T18:20:00"
     },
@@ -272,9 +272,9 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 공겜 방송 예정",
+      "title": "저챗 + 공겜 방송",
       "remark": "",
-      "start": "2026-12-16T18:30:00"
+      "start": "2026-12-16T18:25:00"
     },
     {
       "id": 16664,
