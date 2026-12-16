@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:00:54+09:00",
+  "generated": "2026-12-16T22:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -263,7 +263,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 크랙 광고 방송",
+      "title": "저챗 + 크랙 광고 + 붕괴: 스타레일 방송",
       "remark": "",
       "start": "2026-12-16T18:20:00"
     },
@@ -290,9 +290,9 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-16T22:30:00"
+      "start": "2026-12-16T22:25:00"
     },
     {
       "id": 16643,
