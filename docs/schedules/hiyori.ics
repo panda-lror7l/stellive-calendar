@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16645@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T113052Z
+DTSTAMP:20261216T120051Z
 DTSTART;TZID=Asia/Seoul:20261215T210000
 DTEND;TZID=Asia/Seoul:20261215T220000
 SUMMARY:🌸 저챗 + 포지텍스 + 리그 오브 레전드 방송
@@ -38,11 +38,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16664@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T113052Z
+DTSTAMP:20261216T120051Z
 DTSTART;TZID=Asia/Seoul:20261216T203000
 DTEND;TZID=Asia/Seoul:20261216T213000
-SUMMARY:🌸 방송 예정
-DESCRIPTION:하나요 히요리 확정 방송\n방송 예정\n시작:
+SUMMARY:🌸 저챗 방송
+DESCRIPTION:하나요 히요리 확정 방송\n저챗 방송\n시작:
   2026.12.16 (수) 20:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -53,7 +53,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16539@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261216T113052Z
+DTSTAMP:20261216T120051Z
 DTSTART;TZID=Asia/Seoul:20261217T190000
 DTEND;TZID=Asia/Seoul:20261217T200000
 SUMMARY:🌸 MECCHA HORROR 합방* 예정
