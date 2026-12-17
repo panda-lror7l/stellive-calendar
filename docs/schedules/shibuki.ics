@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16646@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T070052Z
+DTSTAMP:20261217T073054Z
 DTSTART;TZID=Asia/Seoul:20261216T180000
 DTEND;TZID=Asia/Seoul:20261216T190000
 SUMMARY:⛩️ 저챗 + 퓨키 가디스 샷 트릭 방송
@@ -37,12 +37,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16668@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T070052Z
+DTSTAMP:20261217T073054Z
 DTSTART;TZID=Asia/Seoul:20261217T170000
 DTEND;TZID=Asia/Seoul:20261217T180000
-SUMMARY:⛩️ 저챗 + 크랙 광고 + 전략적 팀 전투 방송 예정
+SUMMARY:⛩️ 저챗 + 크랙 광고 + 메이플스토리 방송 예정
 DESCRIPTION:텐코 시부키 확정 방송\n저챗 + 크랙 광고 +
-  전략적 팀 전투 방송 예정\n시작: 2026.12.17 (목) 17:00
+  메이플스토리 방송 예정\n시작: 2026.12.17 (목) 17:00
   KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
@@ -53,7 +53,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16612@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T070052Z
+DTSTAMP:20261217T073054Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:⛩️ 'OUR LITTLE CHRISTMAS' 콘서트 예정

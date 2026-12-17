@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16663@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T070052Z
+DTSTAMP:20261217T073054Z
 DTSTART;TZID=Asia/Seoul:20261216T180500
 DTEND;TZID=Asia/Seoul:20261216T190500
 SUMMARY:⚔️ 저챗 + DUB NIGHT LIVE/프랫폴 합방* + 마르코프
@@ -39,13 +39,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16537@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T070052Z
-DTSTART;TZID=Asia/Seoul:20261217T163000
-DTEND;TZID=Asia/Seoul:20261217T173000
-SUMMARY:⚔️ 저챗 + MECCHA HORROR 합방* 예정
-DESCRIPTION:유즈하 리코 확정 방송\n저챗 + MECCHA HORROR 합방*
-  예정\n비고: *w. 타비\, 리제\, 린\, 토아\, 히요리\n시작:
-  2026.12.17 (목) 16:30 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20261217T073054Z
+DTSTART;TZID=Asia/Seoul:20261217T162500
+DTEND;TZID=Asia/Seoul:20261217T172500
+SUMMARY:⚔️ 저챗 + MECCHA HORROR 합방*
+DESCRIPTION:유즈하 리코 확정 방송\n저챗 + MECCHA HORROR
+  합방*\n비고: *w. 타비\, 리제\, 린\, 토아\, 히요리\n시작:
+  2026.12.17 (목) 16:25 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
@@ -55,7 +55,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16613@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T070052Z
+DTSTAMP:20261217T073054Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:⚔️ 'OUR LITTLE CHRISTMAS' 콘서트 예정
