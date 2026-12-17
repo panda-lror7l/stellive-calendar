@@ -22,13 +22,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16653@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T150051Z
+DTSTAMP:20261217T153050Z
 DTSTART;TZID=Asia/Seoul:20261217T173500
 DTEND;TZID=Asia/Seoul:20261217T183500
 SUMMARY:☪️ 저챗 + 카페 탐방 + 좆털 + 볼보이 시뮬레이터
-  + 리그 오브 레전드 방송
+  + 리그 오브 레전드 + 노래 방송
 DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + 카페 탐방 +
-  좆털 + 볼보이 시뮬레이터 + 리그 오브 레전드
+  좆털 + 볼보이 시뮬레이터 + 리그 오브 레전드 + 노래
   방송\n시작: 2026.12.17 (목) 17:35 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -39,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16590@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T150051Z
+DTSTAMP:20261217T153050Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:☪️ 'OUR LITTLE CHRISTMAS' 콘서트 예정
