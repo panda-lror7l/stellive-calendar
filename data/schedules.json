@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T22:30:55+09:00",
+  "generated": "2026-12-17T23:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -245,7 +245,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 메이플스토리 + MECCHA HORROR/갈틱폰 합방*",
+      "title": "저챗 + 메이플스토리 + MECCHA HORROR/갈틱폰 합방* + 메이플스토리 방송",
       "remark": "*w. 타비, 리제, 린, 토아, 히요리",
       "start": "2026-12-17T16:25:00"
     },
@@ -254,7 +254,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + MECCHA HORROR/갈틱폰 합방*",
+      "title": "저챗 + MECCHA HORROR/갈틱폰 합방* + 메이플스토리 방송",
       "remark": "*w. 리제, 린, 리코, 토아, 히요리",
       "start": "2026-12-17T17:00:00"
     },
@@ -290,7 +290,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 + MECCHA HORROR/갈틱폰 합방*",
+      "title": "저챗 + MECCHA HORROR/갈틱폰 합방* + 좆털 방송",
       "remark": "*w. 리제, 타비, 린, 리코, 히요리",
       "start": "2026-12-17T17:50:00"
     },
@@ -299,7 +299,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + MECCHA HORROR/갈틱폰 합방*",
+      "title": "저챗 + MECCHA HORROR/갈틱폰 합방* + 리그 오브 레전드 합방 (w. 린)",
       "remark": "*w. 타비, 린, 리코, 토아, 히요리",
       "start": "2026-12-17T18:30:00"
     },
@@ -317,7 +317,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "MECCHA HORROR/갈틱폰 합방*",
+      "title": "MECCHA HORROR/갈틱폰 합방* + 리그 오브 레전드 합방 (w. 리제)",
       "remark": "*w. 리제, 타비, 리코, 토아, 히요리",
       "start": "2026-12-17T18:55:00"
     },
