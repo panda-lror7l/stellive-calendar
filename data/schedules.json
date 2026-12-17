@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T00:30:50+09:00",
+  "generated": "2026-12-18T01:01:02+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -155,7 +155,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 크랙 광고 + 메이플스토리 방송",
+      "title": "저챗 + 크랙 광고 + 메이플스토리 + 전략적 팀 전투 방송",
       "remark": "",
       "start": "2026-12-17T17:00:00"
     },
@@ -191,7 +191,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + MECCHA HORROR/갈틱폰 합방* + 리그 오브 레전드 합방 (w. 린)",
+      "title": "저챗 + MECCHA HORROR/갈틱폰 합방* + 리그 오브 레전드 합방 (w. 린) + 노래 방송",
       "remark": "*w. 타비, 린, 리코, 토아, 히요리",
       "start": "2026-12-17T18:30:00"
     },
@@ -230,6 +230,15 @@
       "title": "저챗 + 나 아직 에이징 커브 아니야 + slither.io + 테트리스 + 리그 오브 레전드 방송",
       "remark": "",
       "start": "2026-12-17T21:00:00"
+    },
+    {
+      "id": 16684,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-18T00:50:00"
     },
     {
       "id": 16644,
