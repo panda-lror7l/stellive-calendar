@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:00:51+09:00",
+  "generated": "2026-12-17T15:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -250,6 +250,15 @@
       "start": "2026-12-17T16:00:00"
     },
     {
+      "id": 16534,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + MECCHA HORROR 합방* 예정",
+      "remark": "*w. 리제, 린, 리코, 토아, 히요리",
+      "start": "2026-12-17T17:00:00"
+    },
+    {
       "id": 16668,
       "stellarId": 8,
       "member": "텐코 시부키",
@@ -284,15 +293,6 @@
       "title": "저챗 + MECCHA HORROR 합방* 예정",
       "remark": "*w. 리제, 타비, 린, 리코, 토아",
       "start": "2026-12-17T18:30:00"
-    },
-    {
-      "id": 16534,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "MECCHA HORROR 합방* 예정",
-      "remark": "*w. 리제, 린, 리코, 토아, 히요리",
-      "start": "2026-12-17T19:00:00"
     },
     {
       "id": 16536,
