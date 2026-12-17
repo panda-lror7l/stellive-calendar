@@ -22,11 +22,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16674@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T110050Z
+DTSTAMP:20261217T113056Z
 DTSTART;TZID=Asia/Seoul:20261217T202000
 DTEND;TZID=Asia/Seoul:20261217T212000
-SUMMARY:🎀 방송 예정
-DESCRIPTION:시라유키 히나 확정 방송\n방송 예정\n시작:
+SUMMARY:🎀 저챗 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
   2026.12.17 (목) 20:20 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16552@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261217T110050Z
+DTSTAMP:20261217T113056Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:🎀 'OUR LITTLE CHRISTMAS' 콘서트 예정
