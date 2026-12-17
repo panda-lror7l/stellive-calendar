@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T23:30:52+09:00",
+  "generated": "2026-12-18T00:00:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-16T00:00:00",
-    "before": "2027-01-16T23:59:59"
+    "after": "2026-12-17T00:00:00",
+    "before": "2027-01-17T23:59:59"
   },
   "members": [
     {
@@ -114,114 +114,6 @@
     }
   ],
   "schedules": [
-    {
-      "id": 16654,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + 레이튼 교수와 증기의 신세계 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-16T15:20:00"
-    },
-    {
-      "id": 16639,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "저챗 + DON'T SCREAM + 리그 오브 레전드 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-16T15:30:00"
-    },
-    {
-      "id": 16641,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 끝나지않는NowLoading 방송",
-      "remark": "",
-      "start": "2026-12-16T16:20:00"
-    },
-    {
-      "id": 16662,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 전략적 팀 전투 + DUB NIGHT LIVE 합방*",
-      "remark": "*w. 리코, .이춘향, 남봉",
-      "start": "2026-12-16T17:05:00"
-    },
-    {
-      "id": 16658,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 커버곡 같이보기 + 노래 + 스텔 마크 서버 방송",
-      "remark": "",
-      "start": "2026-12-16T17:30:00"
-    },
-    {
-      "id": 16661,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "'홍련화' 커버곡 공개",
-      "remark": "",
-      "start": "2026-12-16T17:45:00"
-    },
-    {
-      "id": 16646,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
-      "remark": "",
-      "start": "2026-12-16T18:00:00"
-    },
-    {
-      "id": 16663,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "저챗 + DUB NIGHT LIVE/프랫폴 합방* + 마르코프 서버 방송",
-      "remark": "w. 강지, 이춘향, 남봉",
-      "start": "2026-12-16T18:05:00"
-    },
-    {
-      "id": 16606,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 크랙 광고 + 붕괴: 스타레일 방송",
-      "remark": "",
-      "start": "2026-12-16T18:20:00"
-    },
-    {
-      "id": 16652,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "저챗 + AFTERLIGHT: The Apartment + 레이튼 교수와 증기의 신세계 + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-16T18:25:00"
-    },
-    {
-      "id": 16664,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 토레바 + 스텔 마크 서버 + 리그 오브 레전드 합방 (w. 린)",
-      "remark": "",
-      "start": "2026-12-16T20:30:00"
-    },
-    {
-      "id": 16660,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "저챗 + 스텔 마크 서버 + 리그 오브 레전드 합방 (w. 요리)",
-      "remark": "",
-      "start": "2026-12-16T22:25:00"
-    },
     {
       "id": 16671,
       "stellarId": 17,
@@ -335,7 +227,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 나 아직 에이징 커브 아니야 + slither.io + 테트리스 방송",
+      "title": "저챗 + 나 아직 에이징 커브 아니야 + slither.io + 테트리스 + 리그 오브 레전드 방송",
       "remark": "",
       "start": "2026-12-17T21:00:00"
     },
