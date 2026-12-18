@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16622@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261218T083107Z
-DTSTART;TZID=Asia/Seoul:20261218T180000
-DTEND;TZID=Asia/Seoul:20261218T190000
-SUMMARY:💜 저챗 + 메이플스토리 방송 예정
+DTSTAMP:20261218T090049Z
+DTSTART;TZID=Asia/Seoul:20261218T175500
+DTEND;TZID=Asia/Seoul:20261218T185500
+SUMMARY:💜 저챗 + 메이플스토리 방송
 DESCRIPTION:사키하네 후야 확정 방송\n저챗 + 메이플스토리
-  방송 예정\n시작: 2026.12.18 (금) 18:00 KST\n종료 시각은
+  방송\n시작: 2026.12.18 (금) 17:55 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16607@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261218T083107Z
+DTSTAMP:20261218T090049Z
 DTSTART;TZID=Asia/Seoul:20261220T190000
 DTEND;TZID=Asia/Seoul:20261220T200000
 SUMMARY:💜 'OUR LITTLE CHRISTMAS' 콘서트 예정
