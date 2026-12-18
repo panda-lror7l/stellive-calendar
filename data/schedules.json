@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:30:53+09:00",
+  "generated": "2026-12-19T02:30:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -203,6 +203,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-19T00:20:00"
+    },
+    {
+      "id": 16576,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "마인크래프트 합방* 예정",
+      "remark": "*w. 핑맨, ??",
+      "start": "2026-12-19T19:00:00"
     },
     {
       "id": 16694,
