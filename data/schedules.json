@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:30:51+09:00",
+  "generated": "2026-12-18T14:01:03+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -241,6 +241,15 @@
       "start": "2026-12-18T00:50:00"
     },
     {
+      "id": 16689,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-18T14:30:00"
+    },
+    {
       "id": 16644,
       "stellarId": 4,
       "member": "네네코 마시로",
@@ -248,6 +257,15 @@
       "title": "- 17:00 방송 예정",
       "remark": "",
       "start": "2026-12-18T16:00:00"
+    },
+    {
+      "id": 16681,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-18T16:30:00"
     },
     {
       "id": 16685,
