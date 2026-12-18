@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:31:10+09:00",
+  "generated": "2026-12-18T17:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -250,15 +250,6 @@
       "start": "2026-12-18T14:30:00"
     },
     {
-      "id": 16644,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "- 17:00 방송 예정",
-      "remark": "",
-      "start": "2026-12-18T16:00:00"
-    },
-    {
       "id": 16686,
       "stellarId": 11,
       "member": "유즈하 리코",
@@ -277,11 +268,20 @@
       "start": "2026-12-18T16:30:00"
     },
     {
+      "id": 16644,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-18T16:45:00"
+    },
+    {
       "id": 16667,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 퓨키 가디스 샷 트릭 방송 예정",
+      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
       "remark": "",
       "start": "2026-12-18T17:00:00"
     },
