@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:30:52+09:00",
+  "generated": "2026-12-19T17:00:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -209,7 +209,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 마인크래프트 합방*",
+      "title": "저챗 + 발로란트 + 마인크래프트 합방*",
       "remark": "*w. 핑맨, ??",
       "start": "2026-12-19T16:25:00"
     },
@@ -218,7 +218,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + 산나비 방송",
       "remark": "",
       "start": "2026-12-19T16:25:00"
     },
@@ -227,9 +227,9 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "방송 예정",
+      "title": "저챗 + 마이 리틀 퍼피 방송",
       "remark": "",
-      "start": "2026-12-19T16:45:00"
+      "start": "2026-12-19T16:35:00"
     },
     {
       "id": 16694,
