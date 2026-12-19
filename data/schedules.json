@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T19:30:53+09:00",
+  "generated": "2026-12-19T20:01:00+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -146,8 +146,8 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + JPOP 월드컵 방송",
-      "remark": "",
+      "title": "저챗 + JPOP 월드컵 방송*",
+      "remark": "*27시간 15분 방송",
       "start": "2026-12-18T16:30:00"
     },
     {
