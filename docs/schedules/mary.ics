@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16667@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261219T120053Z
+DTSTAMP:20261219T130055Z
 DTSTART;TZID=Asia/Seoul:20261218T170000
 DTEND;TZID=Asia/Seoul:20261218T180000
 SUMMARY:🪡 저챗 + 퓨키 가디스 샷 트릭 + 스텔 마크 서버
@@ -39,11 +39,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16696@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261219T120053Z
+DTSTAMP:20261219T130055Z
 DTSTART;TZID=Asia/Seoul:20261219T163500
 DTEND;TZID=Asia/Seoul:20261219T173500
-SUMMARY:🪡 저챗 + 마이 리틀 퍼피 방송
+SUMMARY:🪡 저챗 + 마이 리틀 퍼피 + 개쓸데없이 신기한
+  이왜진 잡지식 월드컵 방송
 DESCRIPTION:토키노 메리 확정 방송\n저챗 + 마이 리틀 퍼피
+  + 개쓸데없이 신기한 이왜진 잡지식 월드컵
   방송\n시작: 2026.12.19 (토) 16:35 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
