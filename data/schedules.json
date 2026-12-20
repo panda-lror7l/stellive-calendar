@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-20T19:30:55+09:00",
+  "generated": "2026-12-21T00:00:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-19T00:00:00",
-    "before": "2027-01-19T23:59:59"
+    "after": "2026-12-20T00:00:00",
+    "before": "2027-01-20T23:59:59"
   },
   "members": [
     {
@@ -115,51 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16693,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-19T00:20:00"
-    },
-    {
-      "id": 16576,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 발로란트 + 마인크래프트/파티 애니멀즈 합방*",
-      "remark": "*w. 핑맨, 눈꽃, 설백, 금사향, 행돌, 모라라, 뇨롱이",
-      "start": "2026-12-19T16:25:00"
-    },
-    {
-      "id": 16676,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + 산나비 방송",
-      "remark": "",
-      "start": "2026-12-19T16:25:00"
-    },
-    {
-      "id": 16696,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 마이 리틀 퍼피 + 개쓸데없이 신기한 이왜진 잡지식 월드컵 방송",
-      "remark": "",
-      "start": "2026-12-19T16:35:00"
-    },
-    {
-      "id": 16694,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 카페 탐방 + MELISA (데모) + 끝나지않는NowLoading + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-19T20:00:00"
-    },
-    {
       "id": 16608,
       "stellarId": 4,
       "member": "네네코 마시로",
@@ -248,6 +203,15 @@
       "title": "'OUR LITTLE CHRISTMAS' 콘서트",
       "remark": "",
       "start": "2026-12-20T19:00:00"
+    },
+    {
+      "id": 16720,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "단체곡 'FANFARE!' M/V 공개",
+      "remark": "",
+      "start": "2026-12-21T00:00:00"
     }
   ]
 }
