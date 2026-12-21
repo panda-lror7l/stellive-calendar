@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:30:57+09:00",
+  "generated": "2026-12-21T19:30:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -263,8 +263,8 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + Toilet 8 방송",
-      "remark": "",
+      "title": "저챗 + Toilet 8 + 플래시게임 방송",
+      "remark": "똥피하기",
       "start": "2026-12-21T16:30:00"
     },
     {
@@ -281,7 +281,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + 카페 탐방 + 메이플스토리 직업 알아보기 방송",
       "remark": "",
       "start": "2026-12-21T16:50:00"
     },
@@ -299,7 +299,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 방송",
+      "title": "저챗 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-21T17:50:00"
     },
@@ -308,7 +308,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "'Burning Line' 이터널 리턴 슈퍼 마스터즈 시즌13, 14 주제가 공개 (w. 리코)",
+      "title": "이터널 리턴 'Burning Line' 슈퍼 마스터즈 듀엣 OST 공개 (w. 리코)",
       "remark": "",
       "start": "2026-12-21T18:00:00"
     },
@@ -317,7 +317,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "Burning Line - 이터널 리턴 슈퍼 마스터즈 시즌13, 14 주제가 공개 (w. 후야)",
+      "title": "이터널 리턴 'Burning Line' 슈퍼 마스터즈 듀엣 OST 공개 (w. 후야)",
       "remark": "",
       "start": "2026-12-21T18:00:00"
     },
@@ -331,22 +331,22 @@
       "start": "2026-12-21T18:00:00"
     },
     {
-      "id": 16744,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "방송 예정",
-      "remark": "",
-      "start": "2026-12-21T19:15:00"
-    },
-    {
       "id": 16722,
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-21T19:30:00"
+      "start": "2026-12-21T19:20:00"
+    },
+    {
+      "id": 16744,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-21T19:20:00"
     },
     {
       "id": 16697,
