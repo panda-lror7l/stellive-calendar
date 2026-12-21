@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:31:13+09:00",
+  "generated": "2026-12-21T22:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -344,7 +344,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 마지막 엘리베이터 방송",
+      "title": "저챗 + 마지막 엘리베이터 + 카페 탐방 + 전략적 팀 전투 방송",
       "remark": "",
       "start": "2026-12-21T19:20:00"
     },
@@ -353,7 +353,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + 카페 탐방 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-21T20:00:00"
     },
@@ -371,9 +371,18 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-21T21:00:00"
+    },
+    {
+      "id": 16732,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "스테리 서바이벌 방송 예정",
+      "remark": "",
+      "start": "2026-12-22T13:00:00"
     }
   ]
 }
