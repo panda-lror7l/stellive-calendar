@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:01:19+09:00",
+  "generated": "2026-12-21T21:31:13+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,7 +272,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + Dreadmoor + 카페 탐방 방송",
+      "title": "저챗 + Dreadmoor + 카페 탐방 + 노래 방송",
       "remark": "",
       "start": "2026-12-21T16:40:00"
     },
@@ -281,7 +281,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 + 카페 탐방 + 메이플스토리 직업 알아보기 방송",
+      "title": "저챗 + 카페 탐방 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-21T16:50:00"
     },
@@ -344,7 +344,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 방송",
+      "title": "저챗 + 마지막 엘리베이터 방송",
       "remark": "",
       "start": "2026-12-21T19:20:00"
     },
