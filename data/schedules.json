@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T00:00:55+09:00",
+  "generated": "2026-12-22T00:31:03+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,7 +272,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 + SILENT BREATH 방송",
+      "title": "저챗 + SILENT BREATH + Bills Must Be Paid 방송",
       "remark": "",
       "start": "2026-12-21T20:30:00"
     },
@@ -281,7 +281,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 + 카페 탐방 + 스텔 마크 서버 방송",
+      "title": "저챗 + 카페 탐방 + 스텔 마크 서버 + 전략적 팀 전투 방송",
       "remark": "",
       "start": "2026-12-21T21:00:00"
     },
