@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T17:01:04+09:00",
+  "generated": "2026-12-21T17:30:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,7 +227,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 방송",
+      "title": "저챗 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-21T15:55:00"
     },
@@ -236,7 +236,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 好きに裁ける裁判官 방송",
+      "title": "저챗 + 好きに裁ける裁判官 + 퍼즐 투게더 방송",
       "remark": "",
       "start": "2026-12-21T16:00:00"
     },
@@ -254,7 +254,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + 콜 오브 듀티 4: 모던 워페어 방송",
       "remark": "",
       "start": "2026-12-21T16:30:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-21T16:40:00"
     },
@@ -299,9 +299,18 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 커버곡 같이보기 방송 예정",
+      "title": "저챗 + 커버곡 같이보기 방송",
       "remark": "",
       "start": "2026-12-21T17:30:00"
+    },
+    {
+      "id": 16727,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "명조: 워더링 웨이브 'APPETITE' 광고 커버곡 공개 예정",
+      "remark": "",
+      "start": "2026-12-21T18:00:00"
     },
     {
       "id": 16722,
