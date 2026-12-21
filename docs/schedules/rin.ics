@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16743@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261221T173057Z
+DTSTAMP:20261221T183056Z
 DTSTART;TZID=Asia/Seoul:20261221T210000
 DTEND;TZID=Asia/Seoul:20261221T220000
 SUMMARY:🛼 저챗 + 카페 탐방 + 스텔 마크 서버 + 전략적 팀
@@ -39,11 +39,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16783@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261221T173057Z
+DTSTAMP:20261221T183056Z
 DTSTART;TZID=Asia/Seoul:20261222T200000
 DTEND;TZID=Asia/Seoul:20261222T210000
-SUMMARY:🛼 -21:00 방송 예정
-DESCRIPTION:아오쿠모 린 확정 방송\n-21:00 방송 예정\n시작:
+SUMMARY:🛼 - 21:00 방송 예정
+DESCRIPTION:아오쿠모 린 확정 방송\n- 21:00 방송 예정\n시작:
   2026.12.22 (화) 20:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
