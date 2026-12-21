@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T03:30:56+09:00",
+  "generated": "2026-12-22T04:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -320,6 +320,15 @@
       "title": "- 21:00 방송 예정",
       "remark": "",
       "start": "2026-12-22T20:00:00"
+    },
+    {
+      "id": 16811,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-22T21:00:00"
     }
   ]
 }
