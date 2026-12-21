@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:00:58+09:00",
+  "generated": "2026-12-21T20:31:06+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,7 +227,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 메이플스토리 방송",
+      "title": "저챗 + 메이플스토리 + 듀엣곡 같이보기 (w. 후야) + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-21T15:55:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + Dreadmoor 방송",
+      "title": "저챗 + Dreadmoor + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-21T16:40:00"
     },
@@ -335,7 +335,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 듀엣곡 같이보기 방송",
+      "title": "저챗 + 듀엣곡 같이보기 (w. 리코)",
       "remark": "",
       "start": "2026-12-21T19:20:00"
     },
@@ -353,7 +353,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "방송 예정",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-21T20:00:00"
     },
