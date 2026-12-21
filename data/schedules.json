@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T10:30:53+09:00",
+  "generated": "2026-12-21T11:30:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -221,6 +221,15 @@
       "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-21T01:45:00"
+    },
+    {
+      "id": 16725,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T20:30:00"
     }
   ]
 }
