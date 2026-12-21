@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:01:03+09:00",
+  "generated": "2026-12-21T18:30:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -290,7 +290,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 커버곡 같이보기 방송",
+      "title": "저챗 + 커버곡 같이보기 + 명조: 워더링 웨이브 PV 월드컵 방송",
       "remark": "",
       "start": "2026-12-21T17:30:00"
     },
@@ -304,6 +304,24 @@
       "start": "2026-12-21T17:50:00"
     },
     {
+      "id": 16760,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "'Burning Line' 이터널 리턴 슈퍼 마스터즈 시즌13, 14 주제가 공개 (w. 리코)",
+      "remark": "",
+      "start": "2026-12-21T18:00:00"
+    },
+    {
+      "id": 16761,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "Burning Line - 이터널 리턴 슈퍼 마스터즈 시즌13, 14 주제가 공개 (w. 후야)",
+      "remark": "",
+      "start": "2026-12-21T18:00:00"
+    },
+    {
       "id": 16727,
       "stellarId": 17,
       "member": "토키노 메리",
@@ -311,6 +329,15 @@
       "title": "명조: 워더링 웨이브 'APPETITE' 광고 커버곡 공개",
       "remark": "",
       "start": "2026-12-21T18:00:00"
+    },
+    {
+      "id": 16744,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T19:15:00"
     },
     {
       "id": 16722,
