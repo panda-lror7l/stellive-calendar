@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-21T23:30:55+09:00",
+  "generated": "2026-12-22T00:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-20T00:00:00",
-    "before": "2027-01-20T23:59:59"
+    "after": "2026-12-21T00:00:00",
+    "before": "2027-01-21T23:59:59"
   },
   "members": [
     {
@@ -114,96 +114,6 @@
     }
   ],
   "schedules": [
-    {
-      "id": 16608,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16607,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16552,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16609,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16590,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16567,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16602,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16613,
-      "stellarId": 11,
-      "member": "유즈하 리코",
-      "emoji": "⚔️",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16612,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
-    {
-      "id": 16611,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "'OUR LITTLE CHRISTMAS' 콘서트",
-      "remark": "",
-      "start": "2026-12-20T19:00:00"
-    },
     {
       "id": 16720,
       "stellarId": 7,
@@ -380,7 +290,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "스페이스 예정",
+      "title": "스페이스",
       "remark": "",
       "start": "2026-12-21T23:30:00"
     },
