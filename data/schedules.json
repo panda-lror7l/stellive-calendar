@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T17:30:56+09:00",
+  "generated": "2026-12-21T18:01:03+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -254,7 +254,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 + 콜 오브 듀티 4: 모던 워페어 방송",
+      "title": "저챗 + 음식 월드컵 + 콜 오브 듀티 4: 모던 워페어 방송",
       "remark": "",
       "start": "2026-12-21T16:30:00"
     },
@@ -263,7 +263,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 방송",
+      "title": "저챗 + Toilet 8 방송",
       "remark": "",
       "start": "2026-12-21T16:30:00"
     },
@@ -272,7 +272,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + Dreadmoor 방송",
       "remark": "",
       "start": "2026-12-21T16:40:00"
     },
@@ -281,18 +281,9 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-21T16:50:00"
-    },
-    {
-      "id": 16726,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "- 18:00 방송 예정",
-      "remark": "",
-      "start": "2026-12-21T17:00:00"
     },
     {
       "id": 16701,
@@ -304,11 +295,20 @@
       "start": "2026-12-21T17:30:00"
     },
     {
+      "id": 16726,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-21T17:50:00"
+    },
+    {
       "id": 16727,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "명조: 워더링 웨이브 'APPETITE' 광고 커버곡 공개 예정",
+      "title": "명조: 워더링 웨이브 'APPETITE' 광고 커버곡 공개",
       "remark": "",
       "start": "2026-12-21T18:00:00"
     },
@@ -322,6 +322,15 @@
       "start": "2026-12-21T19:30:00"
     },
     {
+      "id": 16697,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T20:00:00"
+    },
+    {
       "id": 16725,
       "stellarId": 16,
       "member": "하나요 히요리",
@@ -329,6 +338,15 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2026-12-21T20:30:00"
+    },
+    {
+      "id": 16743,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T21:00:00"
     }
   ]
 }
