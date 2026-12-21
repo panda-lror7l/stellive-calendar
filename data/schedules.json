@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:01:05+09:00",
+  "generated": "2026-12-21T15:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -239,6 +239,51 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2026-12-21T16:00:00"
+    },
+    {
+      "id": 16715,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T16:30:00"
+    },
+    {
+      "id": 16699,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T16:30:00"
+    },
+    {
+      "id": 16726,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "-18:00 방송 예정",
+      "remark": "",
+      "start": "2026-12-21T17:00:00"
+    },
+    {
+      "id": 16701,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "저챗 + 커버곡 같이보기 방송 예정",
+      "remark": "",
+      "start": "2026-12-21T17:30:00"
+    },
+    {
+      "id": 16722,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-21T19:30:00"
     },
     {
       "id": 16725,
