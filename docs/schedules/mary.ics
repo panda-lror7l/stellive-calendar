@@ -22,15 +22,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16701@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261221T130055Z
+DTSTAMP:20261221T133053Z
 DTSTART;TZID=Asia/Seoul:20261221T173000
 DTEND;TZID=Asia/Seoul:20261221T183000
 SUMMARY:🪡 저챗 + 커버곡 같이보기 + 명조: 워더링 웨이브
-  PV 월드컵 방송
+  PV 월드컵 + 스텔 마크 서버 방송
 DESCRIPTION:토키노 메리 확정 방송\n저챗 + 커버곡
-  같이보기 + 명조: 워더링 웨이브 PV 월드컵 방송\n시작:
-  2026.12.21 (월) 17:30 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+  같이보기 + 명조: 워더링 웨이브 PV 월드컵 + 스텔 마크
+  서버 방송\n시작: 2026.12.21 (월) 17:30 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
@@ -39,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16727@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261221T130055Z
+DTSTAMP:20261221T133053Z
 DTSTART;TZID=Asia/Seoul:20261221T180000
 DTEND;TZID=Asia/Seoul:20261221T190000
 SUMMARY:🪡 명조: 워더링 웨이브 'APPETITE' 광고 커버곡 공개
