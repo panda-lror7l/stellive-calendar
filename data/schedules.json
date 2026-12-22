@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:00:56+09:00",
+  "generated": "2026-12-22T21:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -389,7 +389,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 방송",
+      "title": "저챗 + 더 캐빈 팩토리 방송",
       "remark": "",
       "start": "2026-12-22T20:00:00"
     },
@@ -407,7 +407,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 방송",
+      "title": "저챗 + 스테리 서바이벌 방송",
       "remark": "",
       "start": "2026-12-22T21:00:00"
     },
