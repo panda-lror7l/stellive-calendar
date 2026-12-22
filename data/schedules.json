@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T19:00:54+09:00",
+  "generated": "2026-12-22T19:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -371,7 +371,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 커버곡 같이보기 방송",
+      "title": "저챗 + 커버곡 같이보기 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-22T18:30:00"
     },
@@ -383,6 +383,15 @@
       "title": "아주르 프로밀리아 '생명의 꽃' 광고 커버곡 공개",
       "remark": "",
       "start": "2026-12-22T19:00:00"
+    },
+    {
+      "id": 16799,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "~ 20:30 저챗 + 메이플스토리 방송 예정",
+      "remark": "",
+      "start": "2026-12-22T20:00:00"
     },
     {
       "id": 16769,
