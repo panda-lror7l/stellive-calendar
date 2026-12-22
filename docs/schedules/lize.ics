@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아카네 리제
-X-WR-CALDESC:아카네 리제의 확정 방송 일정 1개.
+X-WR-CALDESC:아카네 리제의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16744@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261222T080055Z
+DTSTAMP:20261222T083054Z
 DTSTART;TZID=Asia/Seoul:20261221T192000
 DTEND;TZID=Asia/Seoul:20261221T202000
 SUMMARY:🍷 저챗 + 마지막 엘리베이터 + 카페 탐방 +
@@ -33,6 +33,38 @@ DESCRIPTION:아카네 리제 확정 방송\n저챗 + 마지막
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16804@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261222T083054Z
+DTSTART;TZID=Asia/Seoul:20261222T183000
+DTEND;TZID=Asia/Seoul:20261222T193000
+SUMMARY:🍷 저챗 + 커버곡 같이보기 방송 예정
+DESCRIPTION:아카네 리제 확정 방송\n저챗 + 커버곡
+  같이보기 방송 예정\n시작: 2026.12.22 (화) 18:30 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16819@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261222T083054Z
+DTSTART;TZID=Asia/Seoul:20261222T190000
+DTEND;TZID=Asia/Seoul:20261222T200000
+SUMMARY:🍷 아주르 프로밀리아 '생명의 꽃' 광고 커버곡
+  공개 예정
+DESCRIPTION:아카네 리제 확정 방송\n아주르 프로밀리아
+  '생명의 꽃' 광고 커버곡 공개 예정\n시작: 2026.12.22 (화)
+  19:00 KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
