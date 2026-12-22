@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:30:54+09:00",
+  "generated": "2026-12-22T17:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -326,7 +326,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + Ah. Ah. Ah. 방송",
       "remark": "",
       "start": "2026-12-22T15:55:00"
     },
@@ -344,7 +344,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "저챗 + 아주르 프로밀리아 광고 + 메이플스토리 방송 예정",
+      "title": "저챗 + 아주르 프로밀리아 광고 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-22T17:00:00"
     },
@@ -371,9 +371,9 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "- 21:00 방송 예정",
+      "title": "방송 예정",
       "remark": "",
-      "start": "2026-12-22T20:00:00"
+      "start": "2026-12-22T21:00:00"
     },
     {
       "id": 16811,
