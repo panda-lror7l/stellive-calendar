@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T00:30:55+09:00",
+  "generated": "2026-12-23T01:00:57+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -182,7 +182,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 카페 탐방 + 스테리 서바이벌 + 이나리 방송",
+      "title": "저챗 + 카페 탐방 + 스테리 서바이벌 + 이나리 + 노래 방송",
       "remark": "",
       "start": "2026-12-22T17:00:00"
     },
@@ -209,7 +209,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 더 캐빈 팩토리 + 카페 탐방 + Cheese Rolling + 카페 탐방 방송",
+      "title": "저챗 + 더 캐빈 팩토리 + 카페 탐방 + Cheese Rolling + 카페 탐방 + Scritchy Scratchy 방송",
       "remark": "",
       "start": "2026-12-22T20:00:00"
     },
