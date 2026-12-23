@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T04:30:57+09:00",
+  "generated": "2026-12-23T23:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -266,6 +266,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-23T04:15:00"
+    },
+    {
+      "id": 16825,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "스페이스 (w. 스텔라이브)",
+      "remark": "",
+      "start": "2026-12-23T23:25:00"
     }
   ]
 }
