@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16823@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T093055Z
+DTSTAMP:20261224T100054Z
 DTSTART;TZID=Asia/Seoul:20261223T041500
 DTEND;TZID=Asia/Seoul:20261223T051500
 SUMMARY:🎀 스페이스
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16776@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T093055Z
+DTSTAMP:20261224T100054Z
 DTSTART;TZID=Asia/Seoul:20261224T031000
 DTEND;TZID=Asia/Seoul:20261224T041000
 SUMMARY:🎀 벨튀 방송
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16827@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T093055Z
+DTSTAMP:20261224T100054Z
 DTSTART;TZID=Asia/Seoul:20261224T033000
 DTEND;TZID=Asia/Seoul:20261224T043000
 SUMMARY:🎀 스페이스
@@ -67,13 +67,13 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16777@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T093055Z
+DTSTAMP:20261224T100054Z
 DTSTART;TZID=Asia/Seoul:20261224T190000
 DTEND;TZID=Asia/Seoul:20261224T200000
-SUMMARY:🎀 -19:30 방송 예정
-DESCRIPTION:시라유키 히나 확정 방송\n-19:30 방송
-  예정\n시작: 2026.12.24 (목) 19:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🎀 저챗 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
+  2026.12.24 (목) 19:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
