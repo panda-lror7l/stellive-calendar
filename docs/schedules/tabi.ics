@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아라하시 타비
-X-WR-CALDESC:아라하시 타비의 확정 방송 일정 1개.
+X-WR-CALDESC:아라하시 타비의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16764@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T143058Z
+DTSTAMP:20261224T150053Z
 DTSTART;TZID=Asia/Seoul:20261224T180000
 DTEND;TZID=Asia/Seoul:20261224T190000
 SUMMARY:🧭 저챗 + 콘서트 같이보기 + 스테리 서바이벌
@@ -33,6 +33,21 @@ DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 콘서트
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16838@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261224T150053Z
+DTSTART;TZID=Asia/Seoul:20261225T000009
+DTEND;TZID=Asia/Seoul:20261225T010009
+SUMMARY:🧭 스페이스
+DESCRIPTION:아라하시 타비 확정 방송\n스페이스\n시작:
+  2026.12.25 (금) 00:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

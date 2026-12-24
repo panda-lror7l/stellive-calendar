@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T23:30:58+09:00",
+  "generated": "2026-12-25T00:00:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-23T00:00:00",
-    "before": "2027-01-23T23:59:59"
+    "after": "2026-12-24T00:00:00",
+    "before": "2027-01-24T23:59:59"
   },
   "members": [
     {
@@ -114,33 +114,6 @@
     }
   ],
   "schedules": [
-    {
-      "id": 16820,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-23T00:20:00"
-    },
-    {
-      "id": 16823,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-23T04:15:00"
-    },
-    {
-      "id": 16825,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "스페이스 (w. 스텔라이브)",
-      "remark": "",
-      "start": "2026-12-23T23:25:00"
-    },
     {
       "id": 16776,
       "stellarId": 3,
@@ -263,7 +236,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 + 카페 탐방 + 콘서트 같이보기 방송",
+      "title": "저챗 + 카페 탐방 + 콘서트 같이보기 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-24T19:00:00"
     },
@@ -311,6 +284,15 @@
       "title": "'Santa Tell Me' 커버곡 공개",
       "remark": "",
       "start": "2026-12-24T21:00:00"
+    },
+    {
+      "id": 16838,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-25T00:00:09"
     },
     {
       "id": 16739,
