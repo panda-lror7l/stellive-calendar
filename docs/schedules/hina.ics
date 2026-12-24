@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 시라유키 히나
-X-WR-CALDESC:시라유키 히나의 확정 방송 일정 4개.
+X-WR-CALDESC:시라유키 히나의 확정 방송 일정 5개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16823@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T123054Z
+DTSTAMP:20261224T130055Z
 DTSTART;TZID=Asia/Seoul:20261223T041500
 DTEND;TZID=Asia/Seoul:20261223T051500
 SUMMARY:🎀 스페이스
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16776@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T123054Z
+DTSTAMP:20261224T130055Z
 DTSTART;TZID=Asia/Seoul:20261224T031000
 DTEND;TZID=Asia/Seoul:20261224T041000
 SUMMARY:🎀 벨튀 방송
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16827@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T123054Z
+DTSTAMP:20261224T130055Z
 DTSTART;TZID=Asia/Seoul:20261224T033000
 DTEND;TZID=Asia/Seoul:20261224T043000
 SUMMARY:🎀 스페이스
@@ -67,12 +67,30 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16777@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T123054Z
+DTSTAMP:20261224T130055Z
 DTSTART;TZID=Asia/Seoul:20261224T190000
 DTEND;TZID=Asia/Seoul:20261224T200000
-SUMMARY:🎀 저챗 방송
-DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
-  2026.12.24 (목) 19:00 KST\n종료 시각은 StelLight에 없어
+SUMMARY:🎀 저챗 + 카페 탐방 + 콘서트 같이보기 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 + 카페 탐방 +
+  콘서트 같이보기 방송\n시작: 2026.12.24 (목) 19:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16778@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261224T130055Z
+DTSTART;TZID=Asia/Seoul:20261225T190000
+DTEND;TZID=Asia/Seoul:20261225T200000
+SUMMARY:🎀 뿡빵오락실 콘텐츠 합방* 예정
+DESCRIPTION:시라유키 히나 확정 방송\n뿡빵오락실 콘텐츠
+  합방* 예정\n비고: *w. 유니\, 후야\, 시로\, 리제\, 타비\,
+  부키\, 린\, 나나\, 리코\, 토아\, 랑\, 요리\, 메리\n시작:
+  2026.12.25 (금) 19:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
