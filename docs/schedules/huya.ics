@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16828@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T073055Z
-DTSTART;TZID=Asia/Seoul:20261224T164000
-DTEND;TZID=Asia/Seoul:20261224T174000
-SUMMARY:💜 저챗 + 메이플스토리 방송 예정
+DTSTAMP:20261224T080108Z
+DTSTART;TZID=Asia/Seoul:20261224T165000
+DTEND;TZID=Asia/Seoul:20261224T175000
+SUMMARY:💜 저챗 + 메이플스토리 방송
 DESCRIPTION:사키하네 후야 확정 방송\n저챗 + 메이플스토리
-  방송 예정\n시작: 2026.12.24 (목) 16:40 KST\n종료 시각은
+  방송\n시작: 2026.12.24 (목) 16:50 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
