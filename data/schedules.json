@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T04:00:56+09:00",
+  "generated": "2026-12-24T14:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -158,6 +158,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-24T03:30:00"
+    },
+    {
+      "id": 16764,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-24T18:00:00"
     }
   ]
 }
