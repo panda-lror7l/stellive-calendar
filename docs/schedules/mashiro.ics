@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16820@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T113106Z
+DTSTAMP:20261224T120058Z
 DTSTART;TZID=Asia/Seoul:20261223T002000
 DTEND;TZID=Asia/Seoul:20261223T012000
 SUMMARY:🧇 스페이스
@@ -37,14 +37,14 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16733@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T113106Z
+DTSTAMP:20261224T120058Z
 DTSTART;TZID=Asia/Seoul:20261224T170000
 DTEND;TZID=Asia/Seoul:20261224T180000
 SUMMARY:🧇 저챗 + 3D 치석 제거 게임 + 카페 탐방 + 콘서트
-  같이보기 + 리레키쇼 방송
+  같이보기 + 리레키쇼 + Let It Snow 방송
 DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 3D 치석 제거
-  게임 + 카페 탐방 + 콘서트 같이보기 + 리레키쇼
-  방송\n시작: 2026.12.24 (목) 17:00 KST\n종료 시각은
+  게임 + 카페 탐방 + 콘서트 같이보기 + 리레키쇼 + Let It
+  Snow 방송\n시작: 2026.12.24 (목) 17:00 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
