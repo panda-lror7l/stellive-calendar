@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:30:55+09:00",
+  "generated": "2026-12-24T15:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -146,7 +146,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 방송",
+      "title": "벨튀 방송",
       "remark": "",
       "start": "2026-12-24T03:10:00"
     },

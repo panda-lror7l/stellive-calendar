@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16823@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T053055Z
+DTSTAMP:20261224T060055Z
 DTSTART;TZID=Asia/Seoul:20261223T041500
 DTEND;TZID=Asia/Seoul:20261223T051500
 SUMMARY:🎀 스페이스
@@ -37,11 +37,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16776@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T053055Z
+DTSTAMP:20261224T060055Z
 DTSTART;TZID=Asia/Seoul:20261224T031000
 DTEND;TZID=Asia/Seoul:20261224T041000
-SUMMARY:🎀 저챗 방송
-DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
+SUMMARY:🎀 벨튀 방송
+DESCRIPTION:시라유키 히나 확정 방송\n벨튀 방송\n시작:
   2026.12.24 (목) 03:10 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16827@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T053055Z
+DTSTAMP:20261224T060055Z
 DTSTART;TZID=Asia/Seoul:20261224T033000
 DTEND;TZID=Asia/Seoul:20261224T043000
 SUMMARY:🎀 스페이스
