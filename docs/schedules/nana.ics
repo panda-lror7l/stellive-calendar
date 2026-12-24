@@ -22,24 +22,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16829@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T150053Z
+DTSTAMP:20261224T153054Z
 DTSTART;TZID=Asia/Seoul:20261224T201500
 DTEND;TZID=Asia/Seoul:20261224T211500
-SUMMARY:🔫 저챗 + 커버곡 같이보기 + 콘서트 같이보기
-  방송
+SUMMARY:🔫 저챗 + 커버곡 같이보기 + 콘서트 같이보기 +
+  노래 방송
 DESCRIPTION:하나코 나나 확정 방송\n저챗 + 커버곡
-  같이보기 + 콘서트 같이보기 방송\n시작: 2026.12.24 (목)
-  20:15 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+  같이보기 + 콘서트 같이보기 + 노래 방송\n시작:
+  2026.12.24 (목) 20:15 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16830@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T150053Z
+DTSTAMP:20261224T153054Z
 DTSTART;TZID=Asia/Seoul:20261224T210000
 DTEND;TZID=Asia/Seoul:20261224T220000
 SUMMARY:🔫 'Santa Tell Me' 커버곡 공개
@@ -54,7 +54,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16835@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261224T150053Z
+DTSTAMP:20261224T153054Z
 DTSTART;TZID=Asia/Seoul:20261225T190000
 DTEND;TZID=Asia/Seoul:20261225T200000
 SUMMARY:🔫 뿡빵오락실 콘텐츠 합방* 예정
