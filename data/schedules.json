@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T15:00:55+09:00",
+  "generated": "2026-12-24T15:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -160,6 +160,24 @@
       "start": "2026-12-24T03:30:00"
     },
     {
+      "id": 16828,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 메이플스토리 방송 예정",
+      "remark": "",
+      "start": "2026-12-24T16:30:00"
+    },
+    {
+      "id": 16466,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-24T17:30:00"
+    },
+    {
       "id": 16764,
       "stellarId": 6,
       "member": "아라하시 타비",
@@ -167,6 +185,24 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2026-12-24T18:00:00"
+    },
+    {
+      "id": 16829,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "저챗 + 커버곡 같이보기 방송 예정",
+      "remark": "",
+      "start": "2026-12-24T20:00:00"
+    },
+    {
+      "id": 16830,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "커버곡 공개 예정",
+      "remark": "",
+      "start": "2026-12-24T21:00:00"
     }
   ]
 }
