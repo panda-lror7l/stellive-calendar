@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:00:54+09:00",
+  "generated": "2026-12-24T19:32:41+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -173,7 +173,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 카페 탐방 + 매도 대사 월드컵 방송",
+      "title": "저챗 + 카페 탐방 + 매도 대사 월드컵 + 콘서트 같이보기 방송",
       "remark": "",
       "start": "2026-12-24T16:45:00"
     },
@@ -200,7 +200,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 3D 치석 제거 게임 + 카페 탐방 방송",
+      "title": "저챗 + 3D 치석 제거 게임 + 카페 탐방 + 콘서트 같이보기 방송",
       "remark": "",
       "start": "2026-12-24T17:00:00"
     },
@@ -209,7 +209,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + 카페 탐방 + 리틀 나이트메어 방송",
       "remark": "",
       "start": "2026-12-24T17:20:00"
     },
@@ -218,7 +218,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 커버곡 같이보기 방송",
+      "title": "저챗 + 커버곡 같이보기 + 콘서트 같이보기 방송",
       "remark": "",
       "start": "2026-12-24T17:25:00"
     },
@@ -227,7 +227,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 방송",
+      "title": "저챗 + 마녀의 집 방송",
       "remark": "",
       "start": "2026-12-24T17:30:00"
     },
