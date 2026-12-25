@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16466@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T070100Z
+DTSTAMP:20261225T073055Z
 DTSTART;TZID=Asia/Seoul:20261224T173000
 DTEND;TZID=Asia/Seoul:20261224T183000
 SUMMARY:🐯 저챗 + 마녀의 집 + 카페 탐방 + 스텔 마크 서버
@@ -39,14 +39,14 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16731@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T070100Z
+DTSTAMP:20261225T073055Z
 DTSTART;TZID=Asia/Seoul:20261225T173000
 DTEND;TZID=Asia/Seoul:20261225T183000
-SUMMARY:🐯 뿡빵오락실 콘텐츠 합방* 예정
-DESCRIPTION:코가네 랑 확정 방송\n뿡빵오락실 콘텐츠 합방*
-  예정\n비고: *w. 유니\, 후야\, 히나\, 시로\, 리제\,
-  타비\, 부키\, 린\, 나나\, 리코\, 토아\, 요리\,
-  메리\n시작: 2026.12.25 (금) 17:30 KST\n종료 시각은
+SUMMARY:🐯 저챗 + 뿡빵오락실 콘텐츠 합방* 예정
+DESCRIPTION:코가네 랑 확정 방송\n저챗 + 뿡빵오락실
+  콘텐츠 합방* 예정\n비고: *w. 유니\, 후야\, 히나\,
+  시로\, 리제\, 타비\, 부키\, 린\, 나나\, 리코\, 토아\,
+  요리\, 메리\n시작: 2026.12.25 (금) 17:30 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
