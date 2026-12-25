@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16833@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T033055Z
+DTSTAMP:20261225T040053Z
 DTSTART;TZID=Asia/Seoul:20261224T172500
 DTEND;TZID=Asia/Seoul:20261224T182500
 SUMMARY:⚔️ 저챗 + 커버곡 같이보기 + 콘서트 같이보기 +
@@ -39,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16834@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T033055Z
+DTSTAMP:20261225T040053Z
 DTSTART;TZID=Asia/Seoul:20261224T180000
 DTEND;TZID=Asia/Seoul:20261224T190000
 SUMMARY:⚔️ '깜빡임' 커버곡 공개
@@ -54,15 +54,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16836@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T033055Z
-DTSTART;TZID=Asia/Seoul:20261225T190000
-DTEND;TZID=Asia/Seoul:20261225T200000
-SUMMARY:⚔️ 뿡빵오락실 콘텐츠 합방* 예정
-DESCRIPTION:유즈하 리코 확정 방송\n뿡빵오락실 콘텐츠
-  합방* 예정\n비고: *w. 유니\, 후야\, 히나\, 시로\, 타비\,
-  리제\, 부키\, 린\, 나나\, 토아\, 랑\, 요리\, 메리\n시작:
-  2026.12.25 (금) 19:00 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+DTSTAMP:20261225T040053Z
+DTSTART;TZID=Asia/Seoul:20261225T170000
+DTEND;TZID=Asia/Seoul:20261225T180000
+SUMMARY:⚔️ 저챗 + 뿡빵오락실 콘텐츠 합방* 예정
+DESCRIPTION:유즈하 리코 확정 방송\n저챗 + 뿡빵오락실
+  콘텐츠 합방* 예정\n비고: *w. 유니\, 후야\, 히나\,
+  시로\, 타비\, 리제\, 부키\, 린\, 나나\, 토아\, 랑\,
+  요리\, 메리\n시작: 2026.12.25 (금) 17:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
