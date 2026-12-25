@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16832@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T080054Z
+DTSTAMP:20261225T083054Z
 DTSTART;TZID=Asia/Seoul:20261224T172000
 DTEND;TZID=Asia/Seoul:20261224T182000
 SUMMARY:🪡 저챗 + 카페 탐방 + 리틀 나이트메어 + 스텔
@@ -39,17 +39,17 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16797@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T080054Z
+DTSTAMP:20261225T083054Z
 DTSTART;TZID=Asia/Seoul:20261225T170000
 DTEND;TZID=Asia/Seoul:20261225T180000
-SUMMARY:🪡 저챗 + 뿡빵오락실 콘텐츠 합방*
-DESCRIPTION:토키노 메리 확정 방송\n저챗 + 뿡빵오락실
-  콘텐츠 합방*\n비고: *w. 유니\, 후야\, 히나\, 시로\,
-  리제\, 타비\, 부키\, 린\, 나나\, 리코\, 토아\, 랑\,
-  요리\n시작: 2026.12.25 (금) 17:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+SUMMARY:🪡 노래 + 저챗 + 뿡빵오락실 콘텐츠 합방*
+DESCRIPTION:토키노 메리 확정 방송\n노래 + 저챗 +
+  뿡빵오락실 콘텐츠 합방*\n비고: *w. 유니\, 후야\,
+  히나\, 시로\, 리제\, 타비\, 부키\, 린\, 나나\, 리코\,
+  토아\, 랑\, 요리\n시작: 2026.12.25 (금) 17:00 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
