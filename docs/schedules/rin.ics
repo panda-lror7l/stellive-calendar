@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16784@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T100053Z
+DTSTAMP:20261225T140053Z
 DTSTART;TZID=Asia/Seoul:20261224T210000
 DTEND;TZID=Asia/Seoul:20261224T220000
 SUMMARY:🛼 저챗 + 콘서트 같이보기 + 카페 탐방 방송
@@ -38,12 +38,14 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16782@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261225T100053Z
+DTSTAMP:20261225T140053Z
 DTSTART;TZID=Asia/Seoul:20261225T184000
 DTEND;TZID=Asia/Seoul:20261225T194000
-SUMMARY:🛼 저챗 + 뿡빵오락실 콘텐츠 합방*
+SUMMARY:🛼 저챗 + 뿡빵오락실 콘텐츠 합방* + 리그 오브
+  레전드 합방 (w. 유니\, 시로\, 리제\, 나나)
 DESCRIPTION:아오쿠모 린 확정 방송\n저챗 + 뿡빵오락실
-  콘텐츠 합방*\n비고: *w. 유니\, 후야\, 히나\, 시로\,
+  콘텐츠 합방* + 리그 오브 레전드 합방 (w. 유니\, 시로\,
+  리제\, 나나)\n비고: *w. 유니\, 후야\, 히나\, 시로\,
   리제\, 타비\, 부키\, 나나\, 리코\, 토아\, 랑\, 요리\,
   메리\n시작: 2026.12.25 (금) 18:40 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
