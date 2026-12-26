@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:00:55+09:00",
+  "generated": "2026-12-26T13:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -302,6 +302,15 @@
       "title": "저챗 + 뿡빵오락실 콘텐츠 합방* + 리그 오브 레전드 합방 (w. 유니, 시로, 리제, 나나)",
       "remark": "*w. 유니, 후야, 히나, 시로, 리제, 타비, 부키, 나나, 리코, 토아, 랑, 요리, 메리",
       "start": "2026-12-25T18:40:00"
+    },
+    {
+      "id": 16854,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 + 카페 탐방 방송",
+      "remark": "",
+      "start": "2026-12-26T12:25:00"
     },
     {
       "id": 16741,
