@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T15:30:52+09:00",
+  "generated": "2026-12-26T16:01:00+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -338,6 +338,15 @@
       "title": "저챗 + 메이플스토리 (w. 명훈) 방송 예정",
       "remark": "",
       "start": "2026-12-26T18:00:00"
+    },
+    {
+      "id": 16848,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "SNOWBALLZ 합방* 예정",
+      "remark": "*w. 장마군, 왈도쿤, 뇨롱이, 이춘향, 이오몽",
+      "start": "2026-12-26T19:00:00"
     },
     {
       "id": 16842,
