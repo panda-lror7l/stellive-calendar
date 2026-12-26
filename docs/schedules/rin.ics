@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16782@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T103056Z
+DTSTAMP:20261226T110107Z
 DTSTART;TZID=Asia/Seoul:20261225T184000
 DTEND;TZID=Asia/Seoul:20261225T194000
 SUMMARY:🛼 저챗 + 뿡빵오락실 콘텐츠 합방* + 리그 오브
@@ -41,11 +41,11 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16785@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T103056Z
+DTSTAMP:20261226T110107Z
 DTSTART;TZID=Asia/Seoul:20261226T200000
 DTEND;TZID=Asia/Seoul:20261226T210000
-SUMMARY:🛼 방송 예정
-DESCRIPTION:아오쿠모 린 확정 방송\n방송 예정\n시작:
+SUMMARY:🛼 저챗 방송
+DESCRIPTION:아오쿠모 린 확정 방송\n저챗 방송\n시작:
   2026.12.26 (토) 20:00 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
