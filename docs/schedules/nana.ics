@@ -22,16 +22,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16848@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T150052Z
+DTSTAMP:20261226T153055Z
 DTSTART;TZID=Asia/Seoul:20261226T180000
 DTEND;TZID=Asia/Seoul:20261226T190000
-SUMMARY:🔫 저챗 + SNOWBALLZ/DUB NIGHT LIVE 합방*
+SUMMARY:🔫 저챗 + SNOWBALLZ/DUB NIGHT LIVE 합방* + 갓필드 합방
+  (w. 이춘향\, 왈도쿤)
 DESCRIPTION:하나코 나나 확정 방송\n저챗 + SNOWBALLZ/DUB NIGHT
-  LIVE 합방*\n비고: *w. 장마군\, 왈도쿤\, 뇨롱이\,
-  이춘향\, 이오몽\n시작: 2026.12.26 (토) 18:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  LIVE 합방* + 갓필드 합방 (w. 이춘향\, 왈도쿤)\n비고: *w.
+  장마군\, 왈도쿤\, 뇨롱이\, 이춘향\, 이오몽\n시작:
+  2026.12.26 (토) 18:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
