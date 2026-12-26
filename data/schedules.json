@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T17:00:55+09:00",
+  "generated": "2026-12-26T17:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -313,15 +313,6 @@
       "start": "2026-12-26T12:25:00"
     },
     {
-      "id": 16741,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "- 17:00 방송 예정",
-      "remark": "",
-      "start": "2026-12-26T16:30:00"
-    },
-    {
       "id": 16852,
       "stellarId": 13,
       "member": "사키하네 후야",
@@ -331,22 +322,40 @@
       "start": "2026-12-26T16:35:00"
     },
     {
-      "id": 16771,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "방송 예정",
+      "id": 16741,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-26T17:00:00"
+    },
+    {
+      "id": 16862,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-26T17:15:00"
     },
     {
       "id": 16850,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 리듬 닥터 방송 예정",
+      "title": "저챗 + 리듬 닥터 방송",
       "remark": "",
       "start": "2026-12-26T17:30:00"
+    },
+    {
+      "id": 16711,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-26T18:00:00"
     },
     {
       "id": 16766,
@@ -358,6 +367,15 @@
       "start": "2026-12-26T18:00:00"
     },
     {
+      "id": 16809,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "- 18:30 방송 예정",
+      "remark": "",
+      "start": "2026-12-26T18:00:00"
+    },
+    {
       "id": 16848,
       "stellarId": 10,
       "member": "하나코 나나",
@@ -365,6 +383,33 @@
       "title": "저챗 + SNOWBALLZ 합방* 예정",
       "remark": "*w. 장마군, 왈도쿤, 뇨롱이, 이춘향, 이오몽",
       "start": "2026-12-26T18:00:00"
+    },
+    {
+      "id": 16855,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 콘서트 같이보기 방송 예정",
+      "remark": "",
+      "start": "2026-12-26T19:00:00"
+    },
+    {
+      "id": 16785,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-26T20:00:00"
+    },
+    {
+      "id": 16853,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "저챗 + 링 피트 어드벤처 방송 예정",
+      "remark": "",
+      "start": "2026-12-26T21:00:00"
     },
     {
       "id": 16842,
