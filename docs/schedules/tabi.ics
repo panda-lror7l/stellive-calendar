@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아라하시 타비
-X-WR-CALDESC:아라하시 타비의 확정 방송 일정 5개.
+X-WR-CALDESC:아라하시 타비의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,57 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16838@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
-DTSTART;TZID=Asia/Seoul:20261225T000009
-DTEND;TZID=Asia/Seoul:20261225T010009
-SUMMARY:🧭 스페이스
-DESCRIPTION:아라하시 타비 확정 방송\n스페이스\n시작:
-  2026.12.25 (금) 00:00 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16763@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
-DTSTART;TZID=Asia/Seoul:20261225T143500
-DTEND;TZID=Asia/Seoul:20261225T153500
-SUMMARY:🧭 저챗 + 방해 점프맵 + 커버곡 같이보기 +
-  뿡빵오락실 콘텐츠 합방* + 방해 점프맵 + Reshine 방송
-DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 방해 점프맵 +
-  커버곡 같이보기 + 뿡빵오락실 콘텐츠 합방* + 방해
-  점프맵 + Reshine 방송\n비고: *w. 유니\, 후야\, 히나\,
-  시로\, 리제\, 부키\, 린\, 나나\, 리코\, 토아\, 랑\,
-  요리\, 메리\n시작: 2026.12.25 (금) 14:35 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16817@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
-DTSTART;TZID=Asia/Seoul:20261225T170000
-DTEND;TZID=Asia/Seoul:20261225T180000
-SUMMARY:🧭 '10\,000Hours' 커버곡 공개
-DESCRIPTION:아라하시 타비 확정 방송\n'10\,000Hours' 커버곡
-  공개\n시작: 2026.12.25 (금) 17:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16766@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
+DTSTAMP:20261226T150052Z
 DTSTART;TZID=Asia/Seoul:20261226T174500
 DTEND;TZID=Asia/Seoul:20261226T184500
 SUMMARY:🧭 저챗 + 메이플스토리 (w. 명훈) 방송
@@ -86,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16767@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
+DTSTAMP:20261226T150052Z
 DTSTART;TZID=Asia/Seoul:20261227T200000
 DTEND;TZID=Asia/Seoul:20261227T210000
 SUMMARY:🧭 명조: 워더링 웨이브 광고 합방* 예정

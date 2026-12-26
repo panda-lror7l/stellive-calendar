@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아카네 리제
-X-WR-CALDESC:아카네 리제의 확정 방송 일정 2개.
+X-WR-CALDESC:아카네 리제의 확정 방송 일정 1개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,38 +21,20 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16803@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
-DTSTART;TZID=Asia/Seoul:20261225T183000
-DTEND;TZID=Asia/Seoul:20261225T193000
-SUMMARY:🍷 저챗 + 뿡빵오락실 콘텐츠 합방* + 리그 오브
-  레전드 합방 (w. 유니\, 시로\, 린\, 나나)
-DESCRIPTION:아카네 리제 확정 방송\n저챗 + 뿡빵오락실
-  콘텐츠 합방* + 리그 오브 레전드 합방 (w. 유니\, 시로\,
-  린\, 나나)\n비고: *w. 유니\, 후야\, 히나\, 시로\, 타비\,
-  부키\, 린\, 나나\, 리코\, 토아\, 랑\, 요리\, 메리\n시작:
-  2026.12.25 (금) 18:30 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16855@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
+DTSTAMP:20261226T150052Z
 DTSTART;TZID=Asia/Seoul:20261226T190500
 DTEND;TZID=Asia/Seoul:20261226T200500
 SUMMARY:🍷 저챗 + 콘서트 같이보기 + 카페 탐방 +
-  오케스트라에서 마음껏 심벌즈를 쳐 보세요 방송
+  오케스트라에서 마음껏 심벌즈를 쳐 보세요 + 리그
+  오브 레전드 방송
 DESCRIPTION:아카네 리제 확정 방송\n저챗 + 콘서트
   같이보기 + 카페 탐방 + 오케스트라에서 마음껏
-  심벌즈를 쳐 보세요 방송\n시작: 2026.12.26 (토) 19:05
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+  심벌즈를 쳐 보세요 + 리그 오브 레전드 방송\n시작:
+  2026.12.26 (토) 19:05 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

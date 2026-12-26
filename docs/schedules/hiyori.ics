@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나요 히요리
-X-WR-CALDESC:하나요 히요리의 확정 방송 일정 3개.
+X-WR-CALDESC:하나요 히요리의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,25 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16813@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
-DTSTART;TZID=Asia/Seoul:20261225T183000
-DTEND;TZID=Asia/Seoul:20261225T193000
-SUMMARY:🌸 저챗 + 뿡빵오락실 콘텐츠 합방* + 그림 방송
-DESCRIPTION:하나요 히요리 확정 방송\n저챗 + 뿡빵오락실
-  콘텐츠 합방* + 그림 방송\n비고: *w. 유니\, 후야\,
-  히나\, 시로\, 리제\, 타비\, 부키\, 린\, 나나\, 리코\,
-  토아\, 랑\, 메리\n시작: 2026.12.25 (금) 18:30 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16853@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
+DTSTAMP:20261226T150052Z
 DTSTART;TZID=Asia/Seoul:20261226T214500
 DTEND;TZID=Asia/Seoul:20261226T224500
 SUMMARY:🌸 저챗 + 메이플스토리 방송
@@ -54,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16858@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T133054Z
+DTSTAMP:20261226T150052Z
 DTSTART;TZID=Asia/Seoul:20261227T200000
 DTEND;TZID=Asia/Seoul:20261227T210000
 SUMMARY:🌸 명조: 워더링 웨이브 광고 합방* 예정
