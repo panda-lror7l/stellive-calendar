@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T18:30:53+09:00",
+  "generated": "2026-12-26T19:01:07+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -308,7 +308,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 카페 탐방 + 발로란트 + 파티 애니멀즈 방송",
+      "title": "저챗 + 카페 탐방 + 발로란트 + 파티 애니멀즈 + 겟앰프드 방송",
       "remark": "",
       "start": "2026-12-26T12:25:00"
     },
@@ -326,7 +326,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + Suzy Says! 방송",
+      "title": "저챗 + Suzy Says! + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-26T17:00:00"
     },
@@ -353,7 +353,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 방송",
+      "title": "저챗 + 곰아저씨 레스토랑 방송",
       "remark": "",
       "start": "2026-12-26T17:35:00"
     },
@@ -376,15 +376,6 @@
       "start": "2026-12-26T17:55:00"
     },
     {
-      "id": 16809,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "- 18:30 방송 예정",
-      "remark": "",
-      "start": "2026-12-26T18:00:00"
-    },
-    {
       "id": 16848,
       "stellarId": 10,
       "member": "하나코 나나",
@@ -392,6 +383,15 @@
       "title": "저챗 + SNOWBALLZ 합방*",
       "remark": "*w. 장마군, 왈도쿤, 뇨롱이, 이춘향, 이오몽",
       "start": "2026-12-26T18:00:00"
+    },
+    {
+      "id": 16809,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-26T18:30:00"
     },
     {
       "id": 16855,
