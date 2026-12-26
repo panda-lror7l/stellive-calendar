@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T19:01:07+09:00",
+  "generated": "2026-12-26T19:30:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -389,7 +389,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 + 레이튼 교수와 증기의 신세계 방송",
       "remark": "",
       "start": "2026-12-26T18:30:00"
     },
@@ -398,9 +398,9 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 콘서트 같이보기 방송 예정",
+      "title": "저챗 + 콘서트 같이보기 방송",
       "remark": "",
-      "start": "2026-12-26T19:00:00"
+      "start": "2026-12-26T19:05:00"
     },
     {
       "id": 16785,
