@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T13:00:55+09:00",
+  "generated": "2026-12-26T14:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -308,7 +308,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + 카페 탐방 + 발로란트 방송",
       "remark": "",
       "start": "2026-12-26T12:25:00"
     },
@@ -320,6 +320,15 @@
       "title": "- 17:00 방송 예정",
       "remark": "",
       "start": "2026-12-26T16:30:00"
+    },
+    {
+      "id": 16766,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 메이플스토리 (w. 명훈) 방송 예정",
+      "remark": "",
+      "start": "2026-12-26T18:00:00"
     },
     {
       "id": 16842,
