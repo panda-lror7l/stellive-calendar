@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T16:30:55+09:00",
+  "generated": "2026-12-26T17:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -322,6 +322,15 @@
       "start": "2026-12-26T16:30:00"
     },
     {
+      "id": 16852,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "메이플스토리 방송",
+      "remark": "",
+      "start": "2026-12-26T16:35:00"
+    },
+    {
       "id": 16771,
       "stellarId": 15,
       "member": "코가네 랑",
@@ -329,6 +338,15 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2026-12-26T17:00:00"
+    },
+    {
+      "id": 16850,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "저챗 + 리듬 닥터 방송 예정",
+      "remark": "",
+      "start": "2026-12-26T17:30:00"
     },
     {
       "id": 16766,
