@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T17:30:54+09:00",
+  "generated": "2026-12-26T18:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -326,7 +326,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 방송",
+      "title": "저챗 + Suzy Says! 방송",
       "remark": "",
       "start": "2026-12-26T17:00:00"
     },
@@ -349,22 +349,31 @@
       "start": "2026-12-26T17:30:00"
     },
     {
-      "id": 16711,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "방송 예정",
+      "id": 16771,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "저챗 방송",
       "remark": "",
-      "start": "2026-12-26T18:00:00"
+      "start": "2026-12-26T17:35:00"
     },
     {
       "id": 16766,
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 메이플스토리 (w. 명훈) 방송 예정",
+      "title": "저챗 + 메이플스토리 (w. 명훈) 방송",
       "remark": "",
-      "start": "2026-12-26T18:00:00"
+      "start": "2026-12-26T17:45:00"
+    },
+    {
+      "id": 16711,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-26T17:55:00"
     },
     {
       "id": 16809,

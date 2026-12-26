@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16839@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T083054Z
+DTSTAMP:20261226T090054Z
 DTSTART;TZID=Asia/Seoul:20261225T000000
 DTEND;TZID=Asia/Seoul:20261225T010000
 SUMMARY:🪦 저챗 방송
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16675@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T083054Z
+DTSTAMP:20261226T090054Z
 DTSTART;TZID=Asia/Seoul:20261225T162500
 DTEND;TZID=Asia/Seoul:20261225T172500
 SUMMARY:🪦 저챗 + 카페 탐방 + 뿡빵오락실 콘텐츠 합방* +
@@ -56,12 +56,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16711@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T083054Z
-DTSTART;TZID=Asia/Seoul:20261226T180000
-DTEND;TZID=Asia/Seoul:20261226T190000
-SUMMARY:🪦 방송 예정
-DESCRIPTION:시즈키 토아 확정 방송\n방송 예정\n시작:
-  2026.12.26 (토) 18:00 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20261226T090054Z
+DTSTART;TZID=Asia/Seoul:20261226T175500
+DTEND;TZID=Asia/Seoul:20261226T185500
+SUMMARY:🪦 저챗 방송
+DESCRIPTION:시즈키 토아 확정 방송\n저챗 방송\n시작:
+  2026.12.26 (토) 17:55 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
