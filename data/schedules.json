@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T22:00:54+09:00",
+  "generated": "2026-12-26T22:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -398,7 +398,7 @@
       "stellarId": 5,
       "member": "아카네 리제",
       "emoji": "🍷",
-      "title": "저챗 + 콘서트 같이보기 방송",
+      "title": "저챗 + 콘서트 같이보기 + 카페 탐방 + 오케스트라에서 마음껏 심벌즈를 쳐 보세요 방송",
       "remark": "",
       "start": "2026-12-26T19:05:00"
     },
@@ -425,7 +425,7 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 + 카페 탐방 방송",
+      "title": "저챗 + 카페 탐방 + 명조: 워더링 웨이브 방송",
       "remark": "",
       "start": "2026-12-26T20:55:00"
     },
@@ -434,7 +434,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 + 링 피트 어드벤처 방송",
+      "title": "저챗 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-26T21:45:00"
     },
@@ -443,7 +443,7 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + 엘든 링* 방송",
+      "title": "저챗 + 카페 탐방 + 엘든 링* 방송",
       "remark": "*알몸런",
       "start": "2026-12-26T21:55:00"
     },

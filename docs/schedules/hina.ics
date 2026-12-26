@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16778@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T130054Z
+DTSTAMP:20261226T133054Z
 DTSTART;TZID=Asia/Seoul:20261225T173500
 DTEND;TZID=Asia/Seoul:20261225T183500
 SUMMARY:🎀 저챗 + 카페 탐방 + 뿡빵오락실 콘텐츠 합방* +
@@ -41,7 +41,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16862@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T130054Z
+DTSTAMP:20261226T133054Z
 DTSTART;TZID=Asia/Seoul:20261226T171500
 DTEND;TZID=Asia/Seoul:20261226T181500
 SUMMARY:🎀 스페이스
@@ -56,7 +56,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16865@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T130054Z
+DTSTAMP:20261226T133054Z
 DTSTART;TZID=Asia/Seoul:20261226T200000
 DTEND;TZID=Asia/Seoul:20261226T210000
 SUMMARY:🎀 스페이스
@@ -71,22 +71,23 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16779@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T130054Z
+DTSTAMP:20261226T133054Z
 DTSTART;TZID=Asia/Seoul:20261226T205500
 DTEND;TZID=Asia/Seoul:20261226T215500
-SUMMARY:🎀 저챗 + 카페 탐방 방송
-DESCRIPTION:시라유키 히나 확정 방송\n저챗 + 카페 탐방
-  방송\n시작: 2026.12.26 (토) 20:55 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+SUMMARY:🎀 저챗 + 카페 탐방 + 명조: 워더링 웨이브 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 + 카페 탐방 +
+  명조: 워더링 웨이브 방송\n시작: 2026.12.26 (토) 20:55
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16857@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261226T130054Z
+DTSTAMP:20261226T133054Z
 DTSTART;TZID=Asia/Seoul:20261227T200000
 DTEND;TZID=Asia/Seoul:20261227T210000
 SUMMARY:🎀 명조: 워더링 웨이브 광고 합방* 예정
