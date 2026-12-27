@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T19:00:54+09:00",
+  "generated": "2026-12-27T19:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -263,7 +263,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 발로란트 방송",
+      "title": "저챗 + 발로란트 + 노래 방송",
       "remark": "",
       "start": "2026-12-27T12:55:00"
     },
@@ -299,7 +299,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 명조: 워더링 웨이브 광고 합방*",
+      "title": "저챗 + 참격두부 + 명조: 워더링 웨이브 광고 합방*",
       "remark": "*w. 히나, 타비, 토아, 요리, 메리",
       "start": "2026-12-27T18:20:00"
     },
@@ -308,7 +308,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 + 명조: 워더링 웨이브 광고 합방*",
+      "title": "저챗 + 명조: 워더링 웨이브 이상형 월드컵 + 명조: 워더링 웨이브 광고 합방*",
       "remark": "*w. 히나, 타비, 랑, 요리, 메리",
       "start": "2026-12-27T18:30:00"
     },
