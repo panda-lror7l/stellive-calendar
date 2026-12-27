@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16711@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261227T140055Z
+DTSTAMP:20261227T143055Z
 DTSTART;TZID=Asia/Seoul:20261226T175500
 DTEND;TZID=Asia/Seoul:20261226T185500
 SUMMARY:🪦 저챗 + 포탈 방송
@@ -37,14 +37,16 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16712@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261227T140055Z
+DTSTAMP:20261227T143055Z
 DTSTART;TZID=Asia/Seoul:20261227T183000
 DTEND;TZID=Asia/Seoul:20261227T193000
 SUMMARY:🪦 저챗 + 명조: 워더링 웨이브 이상형 월드컵 +
-  명조: 워더링 웨이브 광고 합방*
+  명조: 워더링 웨이브 광고 합방* + 리그 오브 레전드
+  합방 (w. 랑\, 요리\, 메리)
 DESCRIPTION:시즈키 토아 확정 방송\n저챗 + 명조: 워더링
   웨이브 이상형 월드컵 + 명조: 워더링 웨이브 광고
-  합방*\n비고: *w. 히나\, 타비\, 랑\, 요리\, 메리\n시작:
+  합방* + 리그 오브 레전드 합방 (w. 랑\, 요리\,
+  메리)\n비고: *w. 히나\, 타비\, 랑\, 요리\, 메리\n시작:
   2026.12.27 (일) 18:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
