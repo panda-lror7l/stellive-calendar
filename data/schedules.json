@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T17:30:54+09:00",
+  "generated": "2026-12-27T18:00:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -313,21 +313,21 @@
       "start": "2026-12-27T18:30:00"
     },
     {
+      "id": 16851,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "저챗 + 명조: 워더링 웨이브 광고 합방* 예정",
+      "remark": "*w. 히나, 타비, 토아, 랑, 요리",
+      "start": "2026-12-27T18:30:00"
+    },
+    {
       "id": 16772,
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
       "title": "명조: 워더링 웨이브 광고 합방* 예정",
       "remark": "*w. 히나, 타비, 토아, 요리, 메리",
-      "start": "2026-12-27T20:00:00"
-    },
-    {
-      "id": 16851,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "명조: 워더링 웨이브 광고 합방* 예정",
-      "remark": "*w. 히나, 타비, 토아, 랑, 요리",
       "start": "2026-12-27T20:00:00"
     },
     {
