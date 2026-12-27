@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16852@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261227T110055Z
+DTSTAMP:20261227T130100Z
 DTSTART;TZID=Asia/Seoul:20261226T163500
 DTEND;TZID=Asia/Seoul:20261226T173500
 SUMMARY:💜 메이플스토리 방송
@@ -37,22 +37,22 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16863@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261227T110055Z
+DTSTAMP:20261227T130100Z
 DTSTART;TZID=Asia/Seoul:20261227T163500
 DTEND;TZID=Asia/Seoul:20261227T173500
-SUMMARY:💜 저챗 + 메이플스토리 방송
+SUMMARY:💜 저챗 + 메이플스토리 + 테라리아 방송
 DESCRIPTION:사키하네 후야 확정 방송\n저챗 + 메이플스토리
-  방송\n시작: 2026.12.27 (일) 16:35 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+  + 테라리아 방송\n시작: 2026.12.27 (일) 16:35 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16842@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261227T110055Z
+DTSTAMP:20261227T130100Z
 DTSTART;TZID=Asia/Seoul:20261230T180000
 DTEND;TZID=Asia/Seoul:20261230T190000
 SUMMARY:💜 신의상 공개 방송 예정
