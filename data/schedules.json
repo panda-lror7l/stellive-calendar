@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T15:30:54+09:00",
+  "generated": "2026-12-27T16:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -272,9 +272,18 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 메이플스토리 방송 예정",
+      "title": "저챗 + 메이플스토리 방송",
       "remark": "",
       "start": "2026-12-27T16:00:00"
+    },
+    {
+      "id": 16863,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 메이플스토리 방송 예정",
+      "remark": "",
+      "start": "2026-12-27T17:00:00"
     },
     {
       "id": 16767,
@@ -283,6 +292,15 @@
       "emoji": "🧭",
       "title": "저챗 + 명조: 워더링 웨이브 광고 합방* 예정",
       "remark": "*w. 히나, 메리, 요리, 토아, 랑",
+      "start": "2026-12-27T17:00:00"
+    },
+    {
+      "id": 16810,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "방송 예정",
+      "remark": "",
       "start": "2026-12-27T17:00:00"
     },
     {
