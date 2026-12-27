@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T13:00:56+09:00",
+  "generated": "2026-12-27T15:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -263,9 +263,27 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 방송",
+      "title": "저챗 + 발로란트 방송",
       "remark": "",
       "start": "2026-12-27T12:55:00"
+    },
+    {
+      "id": 16878,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "저챗 + 메이플스토리 방송 예정",
+      "remark": "",
+      "start": "2026-12-27T16:00:00"
+    },
+    {
+      "id": 16767,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 명조: 워더링 웨이브 광고 합방* 예정",
+      "remark": "*w. 히나, 메리, 요리, 토아, 랑",
+      "start": "2026-12-27T17:00:00"
     },
     {
       "id": 16857,
@@ -283,15 +301,6 @@
       "emoji": "🪦",
       "title": "명조: 워더링 웨이브 광고 합방* 예정",
       "remark": "*w. 히나, 타비, 랑, 요리, 메리",
-      "start": "2026-12-27T20:00:00"
-    },
-    {
-      "id": 16767,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "명조: 워더링 웨이브 광고 합방* 예정",
-      "remark": "*w. 히나, 메리, 요리, 토아, 랑",
       "start": "2026-12-27T20:00:00"
     },
     {
