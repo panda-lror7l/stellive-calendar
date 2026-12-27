@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T23:30:55+09:00",
+  "generated": "2026-12-28T00:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-26T00:00:00",
-    "before": "2027-01-26T23:59:59"
+    "after": "2026-12-27T00:00:00",
+    "before": "2027-01-27T23:59:59"
   },
   "members": [
     {
@@ -115,150 +115,6 @@
   ],
   "schedules": [
     {
-      "id": 16854,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "저챗 + 카페 탐방 + 발로란트 + 파티 애니멀즈 + 겟앰프드 방송",
-      "remark": "",
-      "start": "2026-12-26T12:25:00"
-    },
-    {
-      "id": 16852,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "메이플스토리 방송",
-      "remark": "",
-      "start": "2026-12-26T16:35:00"
-    },
-    {
-      "id": 16741,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + Suzy Says! + 카페 탐방 + 노래 방송",
-      "remark": "",
-      "start": "2026-12-26T17:00:00"
-    },
-    {
-      "id": 16862,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-26T17:15:00"
-    },
-    {
-      "id": 16850,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 리듬 닥터 방송",
-      "remark": "",
-      "start": "2026-12-26T17:30:00"
-    },
-    {
-      "id": 16771,
-      "stellarId": 15,
-      "member": "코가네 랑",
-      "emoji": "🐯",
-      "title": "저챗 + 곰아저씨 레스토랑 방송",
-      "remark": "",
-      "start": "2026-12-26T17:35:00"
-    },
-    {
-      "id": 16766,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + 메이플스토리 (w. 명훈) 방송",
-      "remark": "",
-      "start": "2026-12-26T17:45:00"
-    },
-    {
-      "id": 16711,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + 포탈 방송",
-      "remark": "",
-      "start": "2026-12-26T17:55:00"
-    },
-    {
-      "id": 16848,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + SNOWBALLZ/DUB NIGHT LIVE 합방* + 갓필드 합방 (w. 이춘향, 왈도쿤)",
-      "remark": "*w. 장마군, 왈도쿤, 뇨롱이, 이춘향, 이오몽",
-      "start": "2026-12-26T18:00:00"
-    },
-    {
-      "id": 16809,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 카페 탐방 + 레이튼 교수와 증기의 신세계 방송",
-      "remark": "",
-      "start": "2026-12-26T18:30:00"
-    },
-    {
-      "id": 16855,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 콘서트 같이보기 + 카페 탐방 + 오케스트라에서 마음껏 심벌즈를 쳐 보세요 + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-26T19:05:00"
-    },
-    {
-      "id": 16865,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-26T20:00:00"
-    },
-    {
-      "id": 16785,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "저챗 + 퓨키 가디스 샷 트릭 방송",
-      "remark": "",
-      "start": "2026-12-26T20:00:00"
-    },
-    {
-      "id": 16779,
-      "stellarId": 3,
-      "member": "시라유키 히나",
-      "emoji": "🎀",
-      "title": "저챗 + 카페 탐방 + 명조: 워더링 웨이브 방송",
-      "remark": "",
-      "start": "2026-12-26T20:55:00"
-    },
-    {
-      "id": 16853,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 메이플스토리 + 로블록스 방송",
-      "remark": "",
-      "start": "2026-12-26T21:45:00"
-    },
-    {
-      "id": 16859,
-      "stellarId": 2,
-      "member": "아야츠노 유니",
-      "emoji": "☪️",
-      "title": "저챗 + 카페 탐방 + 엘든 링* + 레이튼 교수와 악마의 상자 방송",
-      "remark": "*알몸런",
-      "start": "2026-12-26T21:55:00"
-    },
-    {
       "id": 16869,
       "stellarId": 7,
       "member": "강지",
@@ -356,6 +212,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-27T22:55:00"
+    },
+    {
+      "id": 16888,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "20:00 광고 방송 예정",
+      "remark": "",
+      "start": "2026-12-28T19:00:00"
     },
     {
       "id": 16842,
