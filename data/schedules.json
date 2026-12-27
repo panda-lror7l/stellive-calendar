@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T06:30:53+09:00",
+  "generated": "2026-12-27T13:00:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -257,6 +257,15 @@
       "title": "저챗 + 카페 탐방 + 엘든 링* + 레이튼 교수와 악마의 상자 방송",
       "remark": "*알몸런",
       "start": "2026-12-26T21:55:00"
+    },
+    {
+      "id": 16869,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 방송",
+      "remark": "",
+      "start": "2026-12-27T12:55:00"
     },
     {
       "id": 16857,
