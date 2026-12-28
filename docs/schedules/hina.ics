@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 시라유키 히나
-X-WR-CALDESC:시라유키 히나의 확정 방송 일정 3개.
+X-WR-CALDESC:시라유키 히나의 확정 방송 일정 4개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16857@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261228T120053Z
+DTSTAMP:20261228T123055Z
 DTSTART;TZID=Asia/Seoul:20261227T190000
 DTEND;TZID=Asia/Seoul:20261227T200000
 SUMMARY:🎀 저챗 + 명조: 워더링 웨이브 광고 합방* + 명조:
@@ -40,7 +40,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16898@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261228T120053Z
+DTSTAMP:20261228T123055Z
 DTSTART;TZID=Asia/Seoul:20261228T120000
 DTEND;TZID=Asia/Seoul:20261228T130000
 SUMMARY:🎀 'Must Have Love' 단체 커버곡 공개
@@ -55,7 +55,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16922@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261228T120053Z
+DTSTAMP:20261228T123055Z
 DTSTART;TZID=Asia/Seoul:20261228T203500
 DTEND;TZID=Asia/Seoul:20261228T213500
 SUMMARY:🎀 스페이스
@@ -64,6 +64,22 @@ DESCRIPTION:시라유키 히나 확정 방송\n스페이스\n시작:
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16916@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261228T123055Z
+DTSTART;TZID=Asia/Seoul:20261229T190000
+DTEND;TZID=Asia/Seoul:20261229T200000
+SUMMARY:🎀 -19:30 저챗 + 합방* 예정
+DESCRIPTION:시라유키 히나 확정 방송\n-19:30 저챗 + 합방*
+  예정\n비고: *w. ?? / 춘스터콜 확률 높음\n시작: 2026.12.29
+  (화) 19:00 KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T21:00:53+09:00",
+  "generated": "2026-12-28T21:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -434,7 +434,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 실버 팰리스 방송",
+      "title": "저챗 + 갓필드 + 실버 팰리스 방송",
       "remark": "",
       "start": "2026-12-28T20:45:00"
     },
@@ -443,9 +443,18 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "방송 예정",
+      "title": "저챗 + 커버곡 같이보기 방송",
       "remark": "",
       "start": "2026-12-28T21:00:00"
+    },
+    {
+      "id": 16916,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "-19:30 저챗 + 합방* 예정",
+      "remark": "*w. ?? / 춘스터콜 확률 높음",
+      "start": "2026-12-29T19:00:00"
     },
     {
       "id": 16842,
