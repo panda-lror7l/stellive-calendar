@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T03:00:55+09:00",
+  "generated": "2026-12-28T12:30:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -212,6 +212,141 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-27T22:55:00"
+    },
+    {
+      "id": 16910,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16899,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16897,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16898,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16906,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16901,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16896,
+      "stellarId": 2,
+      "member": "아야츠노 유니",
+      "emoji": "☪️",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16903,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16900,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16905,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16907,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16902,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16909,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16908,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16904,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "'Must Have Love' 단체 커버곡 공개",
+      "remark": "",
+      "start": "2026-12-28T12:00:00"
     },
     {
       "id": 16871,
