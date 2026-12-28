@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16712@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261228T080055Z
+DTSTAMP:20261228T083111Z
 DTSTART;TZID=Asia/Seoul:20261227T183000
 DTEND;TZID=Asia/Seoul:20261227T193000
 SUMMARY:🪦 저챗 + 명조: 워더링 웨이브 이상형 월드컵 +
@@ -42,7 +42,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16906@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261228T080055Z
+DTSTAMP:20261228T083111Z
 DTSTART;TZID=Asia/Seoul:20261228T120000
 DTEND;TZID=Asia/Seoul:20261228T130000
 SUMMARY:🪦 'Must Have Love' 단체 커버곡 공개
@@ -57,15 +57,16 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16893@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261228T080055Z
+DTSTAMP:20261228T083111Z
 DTSTART;TZID=Asia/Seoul:20261228T162500
 DTEND;TZID=Asia/Seoul:20261228T172500
-SUMMARY:🪦 저챗 + 커버곡 같이보기 방송
+SUMMARY:🪦 저챗 + 커버곡 같이보기 + 고독방송 방송
 DESCRIPTION:시즈키 토아 확정 방송\n저챗 + 커버곡
-  같이보기 방송\n시작: 2026.12.28 (월) 16:25 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  같이보기 + 고독방송 방송\n시작: 2026.12.28 (월) 16:25
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
