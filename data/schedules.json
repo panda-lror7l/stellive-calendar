@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T00:30:54+09:00",
+  "generated": "2026-12-29T04:01:09+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -347,6 +347,15 @@
       "title": "저챗 + 커버곡 같이보기 + 트롤리 딜레마 + 스테리 서바이벌 방송",
       "remark": "",
       "start": "2026-12-28T21:00:00"
+    },
+    {
+      "id": 16925,
+      "stellarId": 3,
+      "member": "시라유키 히나",
+      "emoji": "🎀",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-29T03:30:00"
     },
     {
       "id": 16916,
