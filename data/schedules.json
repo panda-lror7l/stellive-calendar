@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T12:30:53+09:00",
+  "generated": "2026-12-28T15:30:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -347,6 +347,24 @@
       "title": "'Must Have Love' 단체 커버곡 공개",
       "remark": "",
       "start": "2026-12-28T12:00:00"
+    },
+    {
+      "id": 16911,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-28T16:00:00"
+    },
+    {
+      "id": 16893,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-28T16:30:00"
     },
     {
       "id": 16871,
