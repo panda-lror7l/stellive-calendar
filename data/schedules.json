@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T19:30:53+09:00",
+  "generated": "2026-12-28T20:01:05+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -371,7 +371,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 카페 탐방 + 태고의 달인 + 브롤스타즈 광고 합방 (w. 유니, 리코)",
+      "title": "저챗 + 카페 탐방 + 태고의 달인 + 불과 얼음의 춤 + 브롤스타즈 광고 합방 (w. 유니, 리코)",
       "remark": "",
       "start": "2026-12-28T16:45:00"
     },
@@ -380,7 +380,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 커버곡 같이보기 방송",
+      "title": "저챗 + 커버곡 같이보기 + PUBG:배틀그라운드 합방 (w. 채현찌, 김블루, 주키니)",
       "remark": "",
       "start": "2026-12-28T19:00:00"
     },
@@ -394,15 +394,6 @@
       "start": "2026-12-28T19:05:00"
     },
     {
-      "id": 16860,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + The Long Dark 방송 예정",
-      "remark": "",
-      "start": "2026-12-28T19:30:00"
-    },
-    {
       "id": 16888,
       "stellarId": 11,
       "member": "유즈하 리코",
@@ -412,13 +403,22 @@
       "start": "2026-12-28T19:30:00"
     },
     {
+      "id": 16860,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 더 롱 다크 방송",
+      "remark": "",
+      "start": "2026-12-28T19:35:00"
+    },
+    {
       "id": 16887,
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "방송 예정",
+      "title": "저챗 + 커버곡 같이보기 방송",
       "remark": "",
-      "start": "2026-12-28T20:00:00"
+      "start": "2026-12-28T19:50:00"
     },
     {
       "id": 16883,
