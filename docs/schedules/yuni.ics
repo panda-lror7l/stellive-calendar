@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16896@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T110054Z
+DTSTAMP:20261229T113114Z
 DTSTART;TZID=Asia/Seoul:20261228T120000
 DTEND;TZID=Asia/Seoul:20261228T130000
 SUMMARY:☪️ 'Must Have Love' 단체 커버곡 공개
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16871@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T110054Z
+DTSTAMP:20261229T113114Z
 DTSTART;TZID=Asia/Seoul:20261228T190500
 DTEND;TZID=Asia/Seoul:20261228T200500
 SUMMARY:☪️ 저챗 + 커버곡 같이보기 + 브롤스타즈
@@ -54,7 +54,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16872@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T110054Z
+DTSTAMP:20261229T113114Z
 DTSTART;TZID=Asia/Seoul:20261229T155500
 DTEND;TZID=Asia/Seoul:20261229T165500
 SUMMARY:☪️ 저챗 + 살까 말까 콘텐츠 + Getting Over It with

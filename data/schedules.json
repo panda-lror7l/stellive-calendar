@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:00:54+09:00",
+  "generated": "2026-12-29T20:31:14+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -389,7 +389,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 마인크래프트* 방송",
+      "title": "저챗 + 마인크래프트* + Getting Over It with Bennett Foddy 방송",
       "remark": "*디즈니 모드",
       "start": "2026-12-29T16:25:00"
     },
@@ -398,7 +398,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 커버곡 같이보기 + 나는 아르바이트생이다!! + 플래시게임 방송",
+      "title": "저챗 + 커버곡 같이보기 + 나는 아르바이트생이다!! + 플래시게임 + 스텔 마크 서버 방송",
       "remark": "",
       "start": "2026-12-29T17:25:00"
     },
@@ -428,6 +428,15 @@
       "title": "저챗 + 카운터 스트라이크 온라인 합방*",
       "remark": "*w. 강지, 히나, 이춘향, 마뫄, 삐부, 달콤레나, 아리사, 채현찌, 서넹",
       "start": "2026-12-29T19:10:00"
+    },
+    {
+      "id": 16936,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "스페이스 예정",
+      "remark": "",
+      "start": "2026-12-29T20:40:00"
     },
     {
       "id": 16915,
