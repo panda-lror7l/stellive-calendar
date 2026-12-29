@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T22:30:55+09:00",
+  "generated": "2026-12-29T23:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -371,7 +371,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 메이플스토리 방송",
+      "title": "저챗 + 메이플스토리 + Reshine 방송",
       "remark": "",
       "start": "2026-12-29T15:00:00"
     },
@@ -443,8 +443,8 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 방송",
-      "remark": "",
+      "title": "저챗 + 스타크래프트 종족 테스트 방송",
+      "remark": "이게 뭔 테스트냐?",
       "start": "2026-12-29T21:00:00"
     },
     {
