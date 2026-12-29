@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T15:31:03+09:00",
+  "generated": "2026-12-29T16:01:15+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -362,7 +362,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 커버곡 같이보기 + 발로란트 + 카운터 스트라이크 온라인 합방*",
+      "title": "저챗 + 커버곡 같이보기 + 발로란트 + 돔 키퍼 + 카운터 스트라이크 온라인 합방*",
       "remark": "*w. 히나, 리코, 이춘향, 마뫄, 삐부, 달콤레나, 아리사, 채현찌, 서넹",
       "start": "2026-12-29T14:35:00"
     },
@@ -380,9 +380,9 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "- 16:30 Getting Over It with Bennett Foddy 방송 예정",
+      "title": "저챗 + Getting Over It with Bennett Foddy 방송",
       "remark": "",
-      "start": "2026-12-29T16:00:00"
+      "start": "2026-12-29T15:55:00"
     },
     {
       "id": 16916,
