@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T16:01:15+09:00",
+  "generated": "2026-12-29T16:31:13+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -364,7 +364,7 @@
       "emoji": "🥔",
       "title": "저챗 + 커버곡 같이보기 + 발로란트 + 돔 키퍼 + 카운터 스트라이크 온라인 합방*",
       "remark": "*w. 히나, 리코, 이춘향, 마뫄, 삐부, 달콤레나, 아리사, 채현찌, 서넹",
-      "start": "2026-12-29T14:35:00"
+      "start": "2026-12-29T14:30:00"
     },
     {
       "id": 16895,
@@ -380,9 +380,27 @@
       "stellarId": 2,
       "member": "아야츠노 유니",
       "emoji": "☪️",
-      "title": "저챗 + Getting Over It with Bennett Foddy 방송",
+      "title": "저챗 + 살까 말까 콘텐츠 + Getting Over It with Bennett Foddy 방송",
       "remark": "",
       "start": "2026-12-29T15:55:00"
+    },
+    {
+      "id": 16736,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "저챗 + 마인크래프트* 방송",
+      "remark": "*디즈니 모드",
+      "start": "2026-12-29T16:25:00"
+    },
+    {
+      "id": 16894,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-29T17:30:00"
     },
     {
       "id": 16916,
@@ -419,6 +437,15 @@
       "title": "신의상 공개 방송 예정",
       "remark": "",
       "start": "2026-12-30T18:00:00"
+    },
+    {
+      "id": 16926,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "뱅드림! 아워노트 광고 방송 예정",
+      "remark": "",
+      "start": "2026-12-30T20:00:00"
     }
   ]
 }
