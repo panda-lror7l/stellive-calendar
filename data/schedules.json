@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:01:03+09:00",
+  "generated": "2026-12-30T00:30:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -212,6 +212,15 @@
       "title": "저챗 + 스타크래프트 종족 테스트 + 스타크래프트 방송",
       "remark": "",
       "start": "2026-12-29T21:00:00"
+    },
+    {
+      "id": 16933,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-30T00:10:00"
     },
     {
       "id": 16842,
