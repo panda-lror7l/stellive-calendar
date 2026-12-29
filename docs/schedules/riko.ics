@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16905@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T120100Z
+DTSTAMP:20261229T123054Z
 DTSTART;TZID=Asia/Seoul:20261228T120000
 DTEND;TZID=Asia/Seoul:20261228T130000
 SUMMARY:⚔️ 'Must Have Love' 단체 커버곡 공개
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16888@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T120100Z
+DTSTAMP:20261229T123054Z
 DTSTART;TZID=Asia/Seoul:20261228T193000
 DTEND;TZID=Asia/Seoul:20261228T203000
 SUMMARY:⚔️ 저챗 + 브롤스타즈 광고/이터널 리턴 합방 (w.
@@ -54,7 +54,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16890@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T120100Z
+DTSTAMP:20261229T123054Z
 DTSTART;TZID=Asia/Seoul:20261229T191000
 DTEND;TZID=Asia/Seoul:20261229T201000
 SUMMARY:⚔️ 저챗 + 카운터 스트라이크 온라인 합방*
