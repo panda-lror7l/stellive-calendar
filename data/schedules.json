@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T09:30:57+09:00",
+  "generated": "2026-12-29T14:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -358,6 +358,15 @@
       "start": "2026-12-29T03:30:00"
     },
     {
+      "id": 16895,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-29T15:00:00"
+    },
+    {
       "id": 16916,
       "stellarId": 3,
       "member": "시라유키 히나",
@@ -383,6 +392,15 @@
       "title": "저챗 + 카운터 스트라이크 온라인 합방* 예정",
       "remark": "*w. 히나, 리코, 이춘향, 마뫄, 삐부, 달콤레나, 아리사, 채현찌, 서넹",
       "start": "2026-12-29T20:00:00"
+    },
+    {
+      "id": 16915,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-29T21:00:00"
     },
     {
       "id": 16842,
