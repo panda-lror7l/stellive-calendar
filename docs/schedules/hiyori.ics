@@ -22,17 +22,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16915@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261229T170059Z
+DTSTAMP:20261229T173056Z
 DTSTART;TZID=Asia/Seoul:20261229T210000
 DTEND;TZID=Asia/Seoul:20261229T220000
 SUMMARY:🌸 저챗 + 스타크래프트 종족 테스트 +
-  스타크래프트 방송
+  스타크래프트 + 영덕 폐가 방송
 DESCRIPTION:하나요 히요리 확정 방송\n저챗 + 스타크래프트
-  종족 테스트 + 스타크래프트 방송\n시작: 2026.12.29 (화)
-  21:00 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+  종족 테스트 + 스타크래프트 + 영덕 폐가 방송\n시작:
+  2026.12.29 (화) 21:00 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
