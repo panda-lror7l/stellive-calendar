@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16736@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T133055Z
 DTSTART;TZID=Asia/Seoul:20261229T162500
 DTEND;TZID=Asia/Seoul:20261229T172500
 SUMMARY:🧇 저챗 + 마인크래프트* + Getting Over It with Bennett
@@ -40,7 +40,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16738@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T133055Z
 DTSTART;TZID=Asia/Seoul:20261230T195500
 DTEND;TZID=Asia/Seoul:20261230T205500
 SUMMARY:🧇 저챗 + 카페 탐방 + Getting Over It with Bennett Foddy
@@ -57,7 +57,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16737@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T130054Z
+DTSTAMP:20261230T133055Z
 DTSTART;TZID=Asia/Seoul:20261231T163000
 DTEND;TZID=Asia/Seoul:20261231T173000
 SUMMARY:🧇 저챗 + 연말 서버 합방 예정
