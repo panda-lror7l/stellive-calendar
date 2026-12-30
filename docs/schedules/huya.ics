@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 사키하네 후야
-X-WR-CALDESC:사키하네 후야의 확정 방송 일정 1개.
+X-WR-CALDESC:사키하네 후야의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,15 +22,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16842@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T073052Z
+DTSTAMP:20261230T083052Z
 DTSTART;TZID=Asia/Seoul:20261230T180000
 DTEND;TZID=Asia/Seoul:20261230T190000
-SUMMARY:💜 신의상 공개 방송 예정
-DESCRIPTION:사키하네 후야 확정 방송\n신의상 공개 방송
-  예정\n시작: 2026.12.30 (수) 18:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+SUMMARY:💜 신의상 공개 + 커버곡 같이보기 방송 예정
+DESCRIPTION:사키하네 후야 확정 방송\n신의상 공개 +
+  커버곡 같이보기 방송 예정\n시작: 2026.12.30 (수) 18:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16846@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261230T083052Z
+DTSTART;TZID=Asia/Seoul:20261230T184500
+DTEND;TZID=Asia/Seoul:20261230T194500
+SUMMARY:💜 '비밀의 화원' 커버곡 공개 예정
+DESCRIPTION:사키하네 후야 확정 방송\n'비밀의 화원'
+  커버곡 공개 예정\n시작: 2026.12.30 (수) 18:45 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
