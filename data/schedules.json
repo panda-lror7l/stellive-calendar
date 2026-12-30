@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T18:00:55+09:00",
+  "generated": "2026-12-30T18:30:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -275,6 +275,15 @@
       "title": "-19:30 저챗 + 뱅드림! 아워노트 광고 방송 예정",
       "remark": "",
       "start": "2026-12-30T19:00:00"
+    },
+    {
+      "id": 16945,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "저챗 + 더 롱 다크 방송 예정",
+      "remark": "",
+      "start": "2026-12-30T19:30:00"
     },
     {
       "id": 16923,
