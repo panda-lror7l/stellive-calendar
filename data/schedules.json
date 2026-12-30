@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:30:55+09:00",
+  "generated": "2026-12-30T13:01:00+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -221,6 +221,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2026-12-30T00:10:00"
+    },
+    {
+      "id": 16843,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 메이플스토리 방송 예정",
+      "remark": "",
+      "start": "2026-12-30T14:00:00"
     },
     {
       "id": 16842,
