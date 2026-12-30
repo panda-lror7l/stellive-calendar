@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 네네코 마시로
-X-WR-CALDESC:네네코 마시로의 확정 방송 일정 3개.
+X-WR-CALDESC:네네코 마시로의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,26 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16736@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
-DTSTART;TZID=Asia/Seoul:20261229T162500
-DTEND;TZID=Asia/Seoul:20261229T172500
-SUMMARY:🧇 저챗 + 마인크래프트* + Getting Over It with Bennett
-  Foddy + 불과 얼음의 춤 방송
-DESCRIPTION:네네코 마시로 확정 방송\n저챗 +
-  마인크래프트* + Getting Over It with Bennett Foddy + 불과
-  얼음의 춤 방송\n비고: *디즈니 모드\n시작: 2026.12.29
-  (화) 16:25 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16738@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
+DTSTAMP:20261230T150054Z
 DTSTART;TZID=Asia/Seoul:20261230T195500
 DTEND;TZID=Asia/Seoul:20261230T205500
 SUMMARY:🧇 저챗 + 카페 탐방 + Getting Over It with Bennett Foddy
@@ -57,15 +39,16 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16737@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
+DTSTAMP:20261230T150054Z
 DTSTART;TZID=Asia/Seoul:20261231T163000
 DTEND;TZID=Asia/Seoul:20261231T173000
-SUMMARY:🧇 저챗 + 연말 서버 합방 예정
-DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 연말 서버
-  합방 예정\n시작: 2026.12.31 (목) 16:30 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+SUMMARY:🧇 저챗 + 스텔라의 안녕\, 2026! 컨텐츠 합방 예정
+DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 스텔라의
+  안녕\, 2026! 컨텐츠 합방 예정\n시작: 2026.12.31 (목) 16:30
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans

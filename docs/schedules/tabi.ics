@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아라하시 타비
-X-WR-CALDESC:아라하시 타비의 확정 방송 일정 4개.
+X-WR-CALDESC:아라하시 타비의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,23 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16895@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
-DTSTART;TZID=Asia/Seoul:20261229T150000
-DTEND;TZID=Asia/Seoul:20261229T160000
-SUMMARY:🧭 저챗 + 메이플스토리 + Reshine 방송
-DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 메이플스토리
-  + Reshine 방송\n시작: 2026.12.29 (화) 15:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16843@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
+DTSTAMP:20261230T150054Z
 DTSTART;TZID=Asia/Seoul:20261230T133500
 DTEND;TZID=Asia/Seoul:20261230T143500
 SUMMARY:🧭 저챗 + 카페 탐방 방송
@@ -52,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16952@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
+DTSTAMP:20261230T150054Z
 DTSTART;TZID=Asia/Seoul:20261230T211554
 DTEND;TZID=Asia/Seoul:20261230T221554
 SUMMARY:🧭 스페이스
@@ -67,15 +52,15 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16749@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T133055Z
+DTSTAMP:20261230T150054Z
 DTSTART;TZID=Asia/Seoul:20261231T200000
 DTEND;TZID=Asia/Seoul:20261231T210000
-SUMMARY:🧭 연말 서버 합방 예정
-DESCRIPTION:아라하시 타비 확정 방송\n연말 서버 합방
-  예정\n시작: 2026.12.31 (목) 20:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+SUMMARY:🧭 스텔라의 안녕\, 2026! 컨텐츠 합방 예정
+DESCRIPTION:아라하시 타비 확정 방송\n스텔라의 안녕\, 2026!
+  컨텐츠 합방 예정\n시작: 2026.12.31 (목) 20:00 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
