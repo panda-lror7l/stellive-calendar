@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16945@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T103055Z
+DTSTAMP:20261230T110054Z
 DTSTART;TZID=Asia/Seoul:20261230T193000
 DTEND;TZID=Asia/Seoul:20261230T203000
-SUMMARY:🍷 저챗 + 더 롱 다크 방송 예정
-DESCRIPTION:아카네 리제 확정 방송\n저챗 + 더 롱 다크 방송
-  예정\n시작: 2026.12.30 (수) 19:30 KST\n종료 시각은
+SUMMARY:🍷 저챗 + 더 롱 다크 방송
+DESCRIPTION:아카네 리제 확정 방송\n저챗 + 더 롱 다크
+  방송\n시작: 2026.12.30 (수) 19:30 KST\n종료 시각은
   StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
