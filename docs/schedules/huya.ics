@@ -22,12 +22,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16842@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T083052Z
-DTSTART;TZID=Asia/Seoul:20261230T180000
-DTEND;TZID=Asia/Seoul:20261230T190000
-SUMMARY:💜 신의상 공개 + 커버곡 같이보기 방송 예정
+DTSTAMP:20261230T090055Z
+DTSTART;TZID=Asia/Seoul:20261230T175000
+DTEND;TZID=Asia/Seoul:20261230T185000
+SUMMARY:💜 신의상 공개 + 커버곡 같이보기 방송
 DESCRIPTION:사키하네 후야 확정 방송\n신의상 공개 +
-  커버곡 같이보기 방송 예정\n시작: 2026.12.30 (수) 18:00
+  커버곡 같이보기 방송\n시작: 2026.12.30 (수) 17:50
   KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
@@ -38,7 +38,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16846@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T083052Z
+DTSTAMP:20261230T090055Z
 DTSTART;TZID=Asia/Seoul:20261230T184500
 DTEND;TZID=Asia/Seoul:20261230T194500
 SUMMARY:💜 '비밀의 화원' 커버곡 공개 예정

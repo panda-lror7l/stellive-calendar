@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T17:30:52+09:00",
+  "generated": "2026-12-30T18:00:55+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -236,9 +236,9 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "신의상 공개 + 커버곡 같이보기 방송 예정",
+      "title": "신의상 공개 + 커버곡 같이보기 방송",
       "remark": "",
-      "start": "2026-12-30T18:00:00"
+      "start": "2026-12-30T17:50:00"
     },
     {
       "id": 16846,
@@ -259,13 +259,22 @@
       "start": "2026-12-30T19:00:00"
     },
     {
+      "id": 16931,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "- 19:30 저챗 + 메이플스토리 방송 예정",
+      "remark": "",
+      "start": "2026-12-30T19:00:00"
+    },
+    {
       "id": 16926,
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 뱅드림! 아워노트 광고 방송 예정",
+      "title": "-19:30 저챗 + 뱅드림! 아워노트 광고 방송 예정",
       "remark": "",
-      "start": "2026-12-30T19:30:00"
+      "start": "2026-12-30T19:00:00"
     },
     {
       "id": 16923,
