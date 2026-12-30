@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:00:55+09:00",
+  "generated": "2026-12-30T21:30:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -329,6 +329,15 @@
       "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-30T21:00:00"
+    },
+    {
+      "id": 16952,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "스페이스",
+      "remark": "",
+      "start": "2026-12-30T21:15:54"
     },
     {
       "id": 16737,
