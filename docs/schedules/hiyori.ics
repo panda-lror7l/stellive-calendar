@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 하나요 히요리
-X-WR-CALDESC:하나요 히요리의 확정 방송 일정 2개.
+X-WR-CALDESC:하나요 히요리의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16915@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T123056Z
+DTSTAMP:20261230T130054Z
 DTSTART;TZID=Asia/Seoul:20261229T210000
 DTEND;TZID=Asia/Seoul:20261229T220000
 SUMMARY:🌸 저챗 + 스타크래프트 종족 테스트 +
@@ -39,13 +39,28 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16914@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T123056Z
+DTSTAMP:20261230T130054Z
 DTSTART;TZID=Asia/Seoul:20261230T210000
 DTEND;TZID=Asia/Seoul:20261230T220000
-SUMMARY:🌸 저챗 방송
-DESCRIPTION:하나요 히요리 확정 방송\n저챗 방송\n시작:
-  2026.12.30 (수) 21:00 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🌸 저챗 + 야간 경비 방송
+DESCRIPTION:하나요 히요리 확정 방송\n저챗 + 야간 경비
+  방송\n시작: 2026.12.30 (수) 21:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16755@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261230T130054Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T210000
+SUMMARY:🌸 연말 서버 합방 예정
+DESCRIPTION:하나요 히요리 확정 방송\n연말 서버 합방
+  예정\n시작: 2026.12.31 (목) 20:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송

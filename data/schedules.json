@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:30:56+09:00",
+  "generated": "2026-12-30T22:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -281,7 +281,7 @@
       "stellarId": 17,
       "member": "토키노 메리",
       "emoji": "🪡",
-      "title": "저챗 + 뱅드림! 아워노트 광고 방송",
+      "title": "저챗 + 뱅드림! 아워노트 광고 + 친구모아 아일랜드 두근두근 라이프 방송",
       "remark": "",
       "start": "2026-12-30T19:15:00"
     },
@@ -326,7 +326,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 방송",
+      "title": "저챗 + 야간 경비 방송",
       "remark": "",
       "start": "2026-12-30T21:00:00"
     },
@@ -344,9 +344,117 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "- 16:30 저챗 + 연말 서버 합방 예정",
+      "title": "저챗 + 연말 서버 합방 예정",
       "remark": "",
-      "start": "2026-12-31T16:00:00"
+      "start": "2026-12-31T16:30:00"
+    },
+    {
+      "id": 16758,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16746,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16757,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16749,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16745,
+      "stellarId": 2,
+      "member": "아야츠노 유니",
+      "emoji": "☪️",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16748,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16754,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16467,
+      "stellarId": 15,
+      "member": "코가네 랑",
+      "emoji": "🐯",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16750,
+      "stellarId": 8,
+      "member": "텐코 시부키",
+      "emoji": "⛩️",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16756,
+      "stellarId": 17,
+      "member": "토키노 메리",
+      "emoji": "🪡",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16755,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
+    },
+    {
+      "id": 16753,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "연말 서버 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T20:00:00"
     }
   ]
 }

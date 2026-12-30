@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 토키노 메리
-X-WR-CALDESC:토키노 메리의 확정 방송 일정 2개.
+X-WR-CALDESC:토키노 메리의 확정 방송 일정 3개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16894@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T123056Z
+DTSTAMP:20261230T130054Z
 DTSTART;TZID=Asia/Seoul:20261229T172500
 DTEND;TZID=Asia/Seoul:20261229T182500
 SUMMARY:🪡 저챗 + 커버곡 같이보기 + 나는
@@ -41,15 +41,32 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16926@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261230T123056Z
+DTSTAMP:20261230T130054Z
 DTSTART;TZID=Asia/Seoul:20261230T191500
 DTEND;TZID=Asia/Seoul:20261230T201500
-SUMMARY:🪡 저챗 + 뱅드림! 아워노트 광고 방송
+SUMMARY:🪡 저챗 + 뱅드림! 아워노트 광고 + 친구모아
+  아일랜드 두근두근 라이프 방송
 DESCRIPTION:토키노 메리 확정 방송\n저챗 + 뱅드림!
-  아워노트 광고 방송\n시작: 2026.12.30 (수) 19:15 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
+  아워노트 광고 + 친구모아 아일랜드 두근두근 라이프
+  방송\n시작: 2026.12.30 (수) 19:15 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16756@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261230T130054Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T210000
+SUMMARY:🪡 연말 서버 합방 예정
+DESCRIPTION:토키노 메리 확정 방송\n연말 서버 합방
+  예정\n시작: 2026.12.31 (목) 20:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
