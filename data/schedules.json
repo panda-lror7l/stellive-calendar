@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:00:56+09:00",
+  "generated": "2026-12-30T16:30:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -227,9 +227,18 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 메이플스토리 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-30T13:35:00"
+    },
+    {
+      "id": 16918,
+      "stellarId": 14,
+      "member": "시즈키 토아",
+      "emoji": "🪦",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-30T17:30:00"
     },
     {
       "id": 16842,
@@ -248,6 +257,15 @@
       "title": "저챗 + 뱅드림! 아워노트 광고 방송 예정",
       "remark": "",
       "start": "2026-12-30T19:30:00"
+    },
+    {
+      "id": 16923,
+      "stellarId": 9,
+      "member": "아오쿠모 린",
+      "emoji": "🛼",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2026-12-30T20:00:00"
     },
     {
       "id": 16914,
