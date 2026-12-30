@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T18:30:55+09:00",
+  "generated": "2026-12-30T19:00:54+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -245,7 +245,7 @@
       "stellarId": 13,
       "member": "사키하네 후야",
       "emoji": "💜",
-      "title": "'비밀의 화원' 커버곡 공개 예정",
+      "title": "'비밀의 화원' 커버곡 공개",
       "remark": "",
       "start": "2026-12-30T18:45:00"
     },
@@ -254,7 +254,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "방송 예정",
+      "title": "저챗 방송",
       "remark": "",
       "start": "2026-12-30T19:00:00"
     },
