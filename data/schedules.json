@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:00:54+09:00",
+  "generated": "2026-12-30T20:30:53+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -308,7 +308,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 방송",
+      "title": "저챗 + 카페 탐방 방송",
       "remark": "",
       "start": "2026-12-30T19:55:00"
     },
@@ -317,7 +317,7 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
-      "title": "저챗 방송",
+      "title": "저챗 + 묘여봐요 동물의 숲 방송",
       "remark": "",
       "start": "2026-12-30T20:00:00"
     },
