@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T12:30:53+09:00",
+  "generated": "2026-12-31T14:30:51+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -250,6 +250,24 @@
       "start": "2026-12-31T06:30:00"
     },
     {
+      "id": 16758,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 + 스텔라의 안녕, 2026! 콘텐츠 합방",
+      "remark": "",
+      "start": "2026-12-31T14:25:00"
+    },
+    {
+      "id": 16749,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "저챗 + 스텔라의 안녕, 2026! 콘텐츠 합방 예정",
+      "remark": "",
+      "start": "2026-12-31T16:00:00"
+    },
+    {
       "id": 16737,
       "stellarId": 4,
       "member": "네네코 마시로",
@@ -295,28 +313,10 @@
       "start": "2026-12-31T19:30:00"
     },
     {
-      "id": 16758,
-      "stellarId": 7,
-      "member": "강지",
-      "emoji": "🥔",
-      "title": "스텔라의 안녕, 2026! 콘텐츠 합방 예정",
-      "remark": "",
-      "start": "2026-12-31T20:00:00"
-    },
-    {
       "id": 16757,
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "스텔라의 안녕, 2026! 콘텐츠 합방 예정",
-      "remark": "",
-      "start": "2026-12-31T20:00:00"
-    },
-    {
-      "id": 16749,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
       "title": "스텔라의 안녕, 2026! 콘텐츠 합방 예정",
       "remark": "",
       "start": "2026-12-31T20:00:00"
