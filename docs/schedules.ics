@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:birthday-yuni@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200521
 DTEND;VALUE=DATE:20200522
 RRULE:FREQ=YEARLY
@@ -37,7 +37,7 @@ URL:https://stellive.me/yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-huya@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200707
 DTEND;VALUE=DATE:20200708
 RRULE:FREQ=YEARLY
@@ -52,7 +52,7 @@ URL:https://stellive.me/huya
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-hina@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200105
 DTEND;VALUE=DATE:20200106
 RRULE:FREQ=YEARLY
@@ -67,7 +67,7 @@ URL:https://stellive.me/hina
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-mashiro@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200222
 DTEND;VALUE=DATE:20200223
 RRULE:FREQ=YEARLY
@@ -82,7 +82,7 @@ URL:https://stellive.me/mashiro
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-lize@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20201001
 DTEND;VALUE=DATE:20201002
 RRULE:FREQ=YEARLY
@@ -97,7 +97,7 @@ URL:https://stellive.me/lize
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-tabi@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200907
 DTEND;VALUE=DATE:20200908
 RRULE:FREQ=YEARLY
@@ -112,7 +112,7 @@ URL:https://stellive.me/tabi
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-shibuki@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200321
 DTEND;VALUE=DATE:20200322
 RRULE:FREQ=YEARLY
@@ -127,7 +127,7 @@ URL:https://stellive.me/shibuki
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-rin@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200503
 DTEND;VALUE=DATE:20200504
 RRULE:FREQ=YEARLY
@@ -142,7 +142,7 @@ URL:https://stellive.me/rin
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-nana@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200807
 DTEND;VALUE=DATE:20200808
 RRULE:FREQ=YEARLY
@@ -157,7 +157,7 @@ URL:https://stellive.me/nana
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-riko@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200413
 DTEND;VALUE=DATE:20200414
 RRULE:FREQ=YEARLY
@@ -172,7 +172,7 @@ URL:https://stellive.me/riko
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-toa@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20201122
 DTEND;VALUE=DATE:20201123
 RRULE:FREQ=YEARLY
@@ -187,7 +187,7 @@ URL:https://stellive.me/toa
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-rang@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200822
 DTEND;VALUE=DATE:20200823
 RRULE:FREQ=YEARLY
@@ -202,7 +202,7 @@ URL:https://stellive.me/rang
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-hiyori@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200331
 DTEND;VALUE=DATE:20200401
 RRULE:FREQ=YEARLY
@@ -217,7 +217,7 @@ URL:https://stellive.me/hiyori
 END:VEVENT
 BEGIN:VEVENT
 UID:birthday-mary@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20200613
 DTEND;VALUE=DATE:20200614
 RRULE:FREQ=YEARLY
@@ -232,7 +232,7 @@ URL:https://stellive.me/mary
 END:VEVENT
 BEGIN:VEVENT
 UID:generation-gen2@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20230610
 DTEND;VALUE=DATE:20230611
 RRULE:FREQ=YEARLY
@@ -249,7 +249,7 @@ URL:https://stellive.me/talents
 END:VEVENT
 BEGIN:VEVENT
 UID:generation-gen3@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 RRULE:FREQ=YEARLY
@@ -265,7 +265,7 @@ URL:https://stellive.me/talents
 END:VEVENT
 BEGIN:VEVENT
 UID:generation-gen4@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 RRULE:FREQ=YEARLY
@@ -281,7 +281,7 @@ URL:https://stellive.me/talents
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-yuni@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20230108
 DTEND;VALUE=DATE:20230109
 RRULE:FREQ=YEARLY
@@ -296,7 +296,7 @@ URL:https://stellive.me/yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-huya@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20250920
 DTEND;VALUE=DATE:20250921
 RRULE:FREQ=YEARLY
@@ -311,7 +311,7 @@ URL:https://stellive.me/huya
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-hina@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20230610
 DTEND;VALUE=DATE:20230611
 RRULE:FREQ=YEARLY
@@ -326,7 +326,7 @@ URL:https://stellive.me/hina
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-mashiro@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20230610
 DTEND;VALUE=DATE:20230611
 RRULE:FREQ=YEARLY
@@ -341,7 +341,7 @@ URL:https://stellive.me/mashiro
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-lize@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20230611
 DTEND;VALUE=DATE:20230612
 RRULE:FREQ=YEARLY
@@ -356,7 +356,7 @@ URL:https://stellive.me/lize
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-tabi@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20230611
 DTEND;VALUE=DATE:20230612
 RRULE:FREQ=YEARLY
@@ -371,7 +371,7 @@ URL:https://stellive.me/tabi
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-shibuki@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 RRULE:FREQ=YEARLY
@@ -386,7 +386,7 @@ URL:https://stellive.me/shibuki
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-rin@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 RRULE:FREQ=YEARLY
@@ -401,7 +401,7 @@ URL:https://stellive.me/rin
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-nana@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 RRULE:FREQ=YEARLY
@@ -416,7 +416,7 @@ URL:https://stellive.me/nana
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-riko@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 RRULE:FREQ=YEARLY
@@ -431,7 +431,7 @@ URL:https://stellive.me/riko
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-toa@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 RRULE:FREQ=YEARLY
@@ -446,7 +446,7 @@ URL:https://stellive.me/toa
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-rang@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 RRULE:FREQ=YEARLY
@@ -461,7 +461,7 @@ URL:https://stellive.me/rang
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-hiyori@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 RRULE:FREQ=YEARLY
@@ -476,7 +476,7 @@ URL:https://stellive.me/hiyori
 END:VEVENT
 BEGIN:VEVENT
 UID:debut-mary@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 RRULE:FREQ=YEARLY
@@ -491,7 +491,7 @@ URL:https://stellive.me/mary
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16933@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T001000
 DTEND;TZID=Asia/Seoul:20261230T011000
 SUMMARY:⛩️ 텐코 시부키 · 스페이스
@@ -506,7 +506,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16843@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T133500
 DTEND;TZID=Asia/Seoul:20261230T143500
 SUMMARY:🧭 아라하시 타비 · 저챗 + 카페 탐방 방송
@@ -521,7 +521,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16842@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T175000
 DTEND;TZID=Asia/Seoul:20261230T185000
 SUMMARY:💜 사키하네 후야 · 신의상 공개 + 커버곡
@@ -538,7 +538,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16846@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T184500
 DTEND;TZID=Asia/Seoul:20261230T194500
 SUMMARY:💜 사키하네 후야 · '비밀의 화원' 커버곡 공개
@@ -553,7 +553,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16918@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T190000
 DTEND;TZID=Asia/Seoul:20261230T200000
 SUMMARY:🪦 시즈키 토아 · 저챗 + 마이 리틀 퍼피 방송
@@ -568,7 +568,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16948@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T190000
 DTEND;TZID=Asia/Seoul:20261230T200000
 SUMMARY:🔫 하나코 나나 · 저챗 + 실버 팰리스 방송
@@ -583,7 +583,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16949@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T191000
 DTEND;TZID=Asia/Seoul:20261230T201000
 SUMMARY:💜 사키하네 후야 · 저챗 + 스테리 서바이벌 +
@@ -600,7 +600,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16926@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T191500
 DTEND;TZID=Asia/Seoul:20261230T201500
 SUMMARY:🪡 토키노 메리 · 저챗 + 뱅드림! 아워노트 광고 +
@@ -617,7 +617,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16931@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T192000
 DTEND;TZID=Asia/Seoul:20261230T202000
 SUMMARY:⛩️ 텐코 시부키 · 저챗 + 메이플스토리 방송
@@ -632,7 +632,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16945@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T193000
 DTEND;TZID=Asia/Seoul:20261230T203000
 SUMMARY:🍷 아카네 리제 · 저챗 + 더 롱 다크 방송
@@ -647,7 +647,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16738@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T195500
 DTEND;TZID=Asia/Seoul:20261230T205500
 SUMMARY:🧇 네네코 마시로 · 저챗 + 카페 탐방 + Getting Over
@@ -664,7 +664,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16923@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T200000
 DTEND;TZID=Asia/Seoul:20261230T210000
 SUMMARY:🛼 아오쿠모 린 · 저챗 + 명조: 워더링 웨이브 +
@@ -681,7 +681,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16914@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T210000
 DTEND;TZID=Asia/Seoul:20261230T220000
 SUMMARY:🌸 하나요 히요리 · 저챗 + 야간 경비 + 리그 오브
@@ -698,7 +698,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16952@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261230T211554
 DTEND;TZID=Asia/Seoul:20261230T221554
 SUMMARY:🧭 아라하시 타비 · 스페이스
@@ -713,7 +713,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16958@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T063000
 DTEND;TZID=Asia/Seoul:20261231T073000
 SUMMARY:🎀 시라유키 히나 · 저챗 방송
@@ -728,7 +728,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16758@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T142500
 DTEND;TZID=Asia/Seoul:20261231T152500
 SUMMARY:🥔 강지 · 저챗 + 리그 오브 레전드 + 스텔라의
@@ -745,24 +745,24 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16737@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T161500
 DTEND;TZID=Asia/Seoul:20261231T171500
-SUMMARY:🧇 네네코 마시로 · 저챗 + 스텔라의 안녕\, 2026!
-  콘텐츠 합방
-DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 스텔라의
-  안녕\, 2026! 콘텐츠 합방\n시작: 2026.12.31 (목) 16:15
-  KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+SUMMARY:🧇 네네코 마시로 · 저챗 + 디제이맥스 리스펙트
+  V + 스텔라의 안녕\, 2026! 콘텐츠 합방
+DESCRIPTION:네네코 마시로 확정 방송\n저챗 + 디제이맥스
+  리스펙트 V + 스텔라의 안녕\, 2026! 콘텐츠 합방\n시작:
+  2026.12.31 (목) 16:15 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16749@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T162500
 DTEND;TZID=Asia/Seoul:20261231T172500
 SUMMARY:🧭 아라하시 타비 · 저챗 + 스텔라의 안녕\, 2026!
@@ -779,7 +779,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16745@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T164500
 DTEND;TZID=Asia/Seoul:20261231T174500
 SUMMARY:☪️ 아야츠노 유니 · 저챗 + 스텔라의 안녕\, 2026!
@@ -796,7 +796,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16757@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T190000
 SUMMARY:🪦 시즈키 토아 · 저챗 + 스텔라의 안녕\, 2026!
@@ -813,7 +813,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16754@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T190000
 SUMMARY:⚔️ 유즈하 리코 · 저챗 + 스텔라의 안녕\, 2026!
@@ -830,7 +830,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16467@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T190000
 SUMMARY:🐯 코가네 랑 · 저챗 + 스텔라의 안녕\, 2026!
@@ -846,8 +846,25 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16750@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261231T083055Z
+DTSTART;TZID=Asia/Seoul:20261231T180000
+DTEND;TZID=Asia/Seoul:20261231T190000
+SUMMARY:⛩️ 텐코 시부키 · 저챗 + 스텔라의 안녕\, 2026!
+  콘텐츠 합방 예정
+DESCRIPTION:텐코 시부키 확정 방송\n저챗 + 스텔라의 안녕\,
+  2026! 콘텐츠 합방 예정\n시작: 2026.12.31 (목) 18:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16753@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T190000
 SUMMARY:🔫 하나코 나나 · 저챗 + 스텔라의 안녕\, 2026!
@@ -864,7 +881,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16747@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T183000
 DTEND;TZID=Asia/Seoul:20261231T193000
 SUMMARY:🎀 시라유키 히나 · -19:00 저챗 + 스텔라의 안녕\,
@@ -881,7 +898,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16756@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T183000
 DTEND;TZID=Asia/Seoul:20261231T193000
 SUMMARY:🪡 토키노 메리 · 저챗 + 스텔라의 안녕\, 2026!
@@ -897,8 +914,25 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
+UID:stellight-16748@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261231T083055Z
+DTSTART;TZID=Asia/Seoul:20261231T190000
+DTEND;TZID=Asia/Seoul:20261231T200000
+SUMMARY:🍷 아카네 리제 · 저챗 + 스텔라의 안녕\, 2026!
+  콘텐츠 합방 예정
+DESCRIPTION:아카네 리제 확정 방송\n저챗 + 스텔라의 안녕\,
+  2026! 콘텐츠 합방 예정\n시작: 2026.12.31 (목) 19:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
 UID:stellight-16746@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T193000
 DTEND;TZID=Asia/Seoul:20261231T203000
 SUMMARY:💜 사키하네 후야 · 저챗 + 스텔라의 안녕\, 2026!
@@ -915,7 +949,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16755@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
+DTSTAMP:20261231T083055Z
 DTSTART;TZID=Asia/Seoul:20261231T193000
 DTEND;TZID=Asia/Seoul:20261231T203000
 SUMMARY:🌸 하나요 히요리 · 저챗 + 스텔라의 안녕\, 2026!
@@ -926,38 +960,6 @@ DESCRIPTION:하나요 히요리 확정 방송\n저챗 + 스텔라의
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
   서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16748@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
-DTSTART;TZID=Asia/Seoul:20261231T200000
-DTEND;TZID=Asia/Seoul:20261231T210000
-SUMMARY:🍷 아카네 리제 · 스텔라의 안녕\, 2026! 콘텐츠
-  합방 예정
-DESCRIPTION:아카네 리제 확정 방송\n스텔라의 안녕\, 2026!
-  콘텐츠 합방 예정\n시작: 2026.12.31 (목) 20:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16750@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T080105Z
-DTSTART;TZID=Asia/Seoul:20261231T200000
-DTEND;TZID=Asia/Seoul:20261231T210000
-SUMMARY:⛩️ 텐코 시부키 · 스텔라의 안녕\, 2026! 콘텐츠
-  합방 예정
-DESCRIPTION:텐코 시부키 확정 방송\n스텔라의 안녕\, 2026!
-  콘텐츠 합방 예정\n시작: 2026.12.31 (목) 20:00 KST\n종료
-  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
-  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
-  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
