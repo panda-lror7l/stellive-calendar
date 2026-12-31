@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16923@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T103049Z
+DTSTAMP:20261231T110049Z
 DTSTART;TZID=Asia/Seoul:20261230T200000
 DTEND;TZID=Asia/Seoul:20261230T210000
 SUMMARY:🛼 저챗 + 명조: 워더링 웨이브 + 모여봐요 동물의
@@ -38,16 +38,14 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
-UID:stellight-16751@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T103049Z
+UID:stellight-16961@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261231T110049Z
 DTSTART;TZID=Asia/Seoul:20261231T193000
 DTEND;TZID=Asia/Seoul:20261231T203000
-SUMMARY:🛼 저챗 + 커버곡 같이보기 + 스텔라의 안녕\, 2026!
-  콘텐츠 합방
-DESCRIPTION:아오쿠모 린 확정 방송\n저챗 + 커버곡
-  같이보기 + 스텔라의 안녕\, 2026! 콘텐츠 합방\n시작:
-  2026.12.31 (목) 19:30 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🛼 보카로 플레이리스트 공개
+DESCRIPTION:아오쿠모 린 확정 방송\n보카로 플레이리스트
+  공개\n시작: 2026.12.31 (목) 19:30 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
@@ -55,14 +53,16 @@ TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
-UID:stellight-16951@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T103049Z
+UID:stellight-16751@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20261231T110049Z
 DTSTART;TZID=Asia/Seoul:20261231T193000
 DTEND;TZID=Asia/Seoul:20261231T203000
-SUMMARY:🛼 커버곡 공개 예정
-DESCRIPTION:아오쿠모 린 확정 방송\n커버곡 공개
-  예정\n시작: 2026.12.31 (목) 19:30 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🛼 저챗 + 플레이리스트 같이보기 + 스텔라의
+  안녕\, 2026! 콘텐츠 합방
+DESCRIPTION:아오쿠모 린 확정 방송\n저챗 + 플레이리스트
+  같이보기 + 스텔라의 안녕\, 2026! 콘텐츠 합방\n시작:
+  2026.12.31 (목) 19:30 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
