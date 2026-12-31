@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:00:56+09:00",
+  "generated": "2027-01-01T02:00:52+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -266,6 +266,15 @@
       "title": "저챗 + 스텔라의 안녕, 2026! 콘텐츠 합방",
       "remark": "",
       "start": "2026-12-31T19:30:00"
+    },
+    {
+      "id": 16969,
+      "stellarId": 6,
+      "member": "아라하시 타비",
+      "emoji": "🧭",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-01T07:00:00"
     }
   ]
 }
