@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16843@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T070051Z
+DTSTAMP:20261231T073053Z
 DTSTART;TZID=Asia/Seoul:20261230T133500
 DTEND;TZID=Asia/Seoul:20261230T143500
 SUMMARY:🧭 저챗 + 카페 탐방 방송
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16952@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T070051Z
+DTSTAMP:20261231T073053Z
 DTSTART;TZID=Asia/Seoul:20261230T211554
 DTEND;TZID=Asia/Seoul:20261230T221554
 SUMMARY:🧭 스페이스
@@ -52,12 +52,12 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16749@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20261231T070051Z
-DTSTART;TZID=Asia/Seoul:20261231T163000
-DTEND;TZID=Asia/Seoul:20261231T173000
-SUMMARY:🧭 저챗 + 스텔라의 안녕\, 2026! 콘텐츠 합방 예정
+DTSTAMP:20261231T073053Z
+DTSTART;TZID=Asia/Seoul:20261231T162500
+DTEND;TZID=Asia/Seoul:20261231T172500
+SUMMARY:🧭 저챗 + 스텔라의 안녕\, 2026! 콘텐츠 합방
 DESCRIPTION:아라하시 타비 확정 방송\n저챗 + 스텔라의
-  안녕\, 2026! 콘텐츠 합방 예정\n시작: 2026.12.31 (목) 16:30
+  안녕\, 2026! 콘텐츠 합방\n시작: 2026.12.31 (목) 16:25
   KST\n종료 시각은 StelLight에 없어 60분으로
   표시합니다.\n출처: StelLight (https://stellight.fans\,
   MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
