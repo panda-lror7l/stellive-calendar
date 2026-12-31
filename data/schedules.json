@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-31T20:00:49+09:00",
+  "generated": "2027-01-01T00:00:56+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
-    "after": "2026-12-30T00:00:00",
-    "before": "2027-01-30T23:59:59"
+    "after": "2026-12-31T00:00:00",
+    "before": "2027-01-31T23:59:59"
   },
   "members": [
     {
@@ -114,132 +114,6 @@
     }
   ],
   "schedules": [
-    {
-      "id": 16933,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-30T00:10:00"
-    },
-    {
-      "id": 16843,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "저챗 + 카페 탐방 방송",
-      "remark": "",
-      "start": "2026-12-30T13:35:00"
-    },
-    {
-      "id": 16842,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "신의상 공개 + 커버곡 같이보기 방송",
-      "remark": "",
-      "start": "2026-12-30T17:50:00"
-    },
-    {
-      "id": 16846,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "'비밀의 화원' 커버곡 공개",
-      "remark": "",
-      "start": "2026-12-30T18:45:00"
-    },
-    {
-      "id": 16918,
-      "stellarId": 14,
-      "member": "시즈키 토아",
-      "emoji": "🪦",
-      "title": "저챗 + 마이 리틀 퍼피 방송",
-      "remark": "",
-      "start": "2026-12-30T19:00:00"
-    },
-    {
-      "id": 16948,
-      "stellarId": 10,
-      "member": "하나코 나나",
-      "emoji": "🔫",
-      "title": "저챗 + 실버 팰리스 방송",
-      "remark": "",
-      "start": "2026-12-30T19:00:00"
-    },
-    {
-      "id": 16949,
-      "stellarId": 13,
-      "member": "사키하네 후야",
-      "emoji": "💜",
-      "title": "저챗 + 스테리 서바이벌 + 메이플스토리 방송",
-      "remark": "",
-      "start": "2026-12-30T19:10:00"
-    },
-    {
-      "id": 16926,
-      "stellarId": 17,
-      "member": "토키노 메리",
-      "emoji": "🪡",
-      "title": "저챗 + 뱅드림! 아워노트 광고 + 친구모아 아일랜드 두근두근 라이프 방송",
-      "remark": "",
-      "start": "2026-12-30T19:15:00"
-    },
-    {
-      "id": 16931,
-      "stellarId": 8,
-      "member": "텐코 시부키",
-      "emoji": "⛩️",
-      "title": "저챗 + 메이플스토리 방송",
-      "remark": "",
-      "start": "2026-12-30T19:20:00"
-    },
-    {
-      "id": 16945,
-      "stellarId": 5,
-      "member": "아카네 리제",
-      "emoji": "🍷",
-      "title": "저챗 + 더 롱 다크 방송",
-      "remark": "",
-      "start": "2026-12-30T19:30:00"
-    },
-    {
-      "id": 16738,
-      "stellarId": 4,
-      "member": "네네코 마시로",
-      "emoji": "🧇",
-      "title": "저챗 + 카페 탐방 + Getting Over It with Bennett Foddy 방송",
-      "remark": "",
-      "start": "2026-12-30T19:55:00"
-    },
-    {
-      "id": 16923,
-      "stellarId": 9,
-      "member": "아오쿠모 린",
-      "emoji": "🛼",
-      "title": "저챗 + 명조: 워더링 웨이브 + 모여봐요 동물의 숲 방송",
-      "remark": "",
-      "start": "2026-12-30T20:00:00"
-    },
-    {
-      "id": 16914,
-      "stellarId": 16,
-      "member": "하나요 히요리",
-      "emoji": "🌸",
-      "title": "저챗 + 야간 경비 + 리그 오브 레전드 방송",
-      "remark": "",
-      "start": "2026-12-30T21:00:00"
-    },
-    {
-      "id": 16952,
-      "stellarId": 6,
-      "member": "아라하시 타비",
-      "emoji": "🧭",
-      "title": "스페이스",
-      "remark": "",
-      "start": "2026-12-30T21:15:54"
-    },
     {
       "id": 16958,
       "stellarId": 3,
