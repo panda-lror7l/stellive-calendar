@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16753@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T100051Z
+DTSTAMP:20270101T103050Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T190000
 SUMMARY:🔫 저챗 + 실버 팰리스 + 갓필드 + 스텔라의 안녕\,
@@ -39,22 +39,23 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16978@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T100051Z
+DTSTAMP:20270101T103050Z
 DTSTART;TZID=Asia/Seoul:20270101T170000
 DTEND;TZID=Asia/Seoul:20270101T180000
-SUMMARY:🔫 저챗 + 새해 목표 세우기 방송
+SUMMARY:🔫 저챗 + 새해 목표 세우기 + 오버워치 방송
 DESCRIPTION:하나코 나나 확정 방송\n저챗 + 새해 목표
-  세우기 방송\n시작: 2027.01.01 (금) 17:00 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
+  세우기 + 오버워치 방송\n시작: 2027.01.01 (금) 17:00
+  KST\n종료 시각은 StelLight에 없어 60분으로
+  표시합니다.\n출처: StelLight (https://stellight.fans\,
+  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
+  서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16993@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T100051Z
+DTSTAMP:20270101T103050Z
 DTSTART;TZID=Asia/Seoul:20270101T200500
 DTEND;TZID=Asia/Seoul:20270101T210500
 SUMMARY:🔫 '첫소리' 단체 커버곡 공개 예정 (w. 에버리스\,

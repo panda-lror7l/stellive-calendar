@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T19:00:51+09:00",
+  "generated": "2027-01-01T19:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -317,7 +317,7 @@
       "stellarId": 4,
       "member": "네네코 마시로",
       "emoji": "🧇",
-      "title": "저챗 + 노래 + Backrooms Anomaly: Pools (데모) + 커버곡 같이보기 방송",
+      "title": "저챗 + 노래 + Backrooms Anomaly: Pools (데모) + 카페 탐방 + 스텔 마크 서버 + 커버곡 같이보기 방송",
       "remark": "",
       "start": "2027-01-01T16:55:00"
     },
@@ -335,7 +335,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 새해 목표 세우기 방송",
+      "title": "저챗 + 새해 목표 세우기 + 오버워치 방송",
       "remark": "",
       "start": "2027-01-01T17:00:00"
     },
@@ -488,6 +488,15 @@
       "stellarId": 9,
       "member": "아오쿠모 린",
       "emoji": "🛼",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-01T21:00:00"
+    },
+    {
+      "id": 16946,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
       "title": "방송 예정",
       "remark": "",
       "start": "2027-01-01T21:00:00"
