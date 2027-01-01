@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아라하시 타비
-X-WR-CALDESC:아라하시 타비의 확정 방송 일정 3개.
+X-WR-CALDESC:아라하시 타비의 확정 방송 일정 4개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16749@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T080054Z
+DTSTAMP:20270101T083050Z
 DTSTART;TZID=Asia/Seoul:20261231T162500
 DTEND;TZID=Asia/Seoul:20261231T172500
 SUMMARY:🧭 저챗 + 카페 탐방 + 스텔라의 안녕\, 2026!
@@ -39,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16969@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T080054Z
+DTSTAMP:20270101T083050Z
 DTSTART;TZID=Asia/Seoul:20270101T065000
 DTEND;TZID=Asia/Seoul:20270101T075000
 SUMMARY:🧭 저챗 + 제야의 종 같이보기 + 메이플스토리
@@ -56,13 +56,30 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16984@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T080054Z
-DTSTART;TZID=Asia/Seoul:20270101T180000
-DTEND;TZID=Asia/Seoul:20270101T190000
-SUMMARY:🧭 방송 예정
-DESCRIPTION:아라하시 타비 확정 방송\n방송 예정\n시작:
-  2027.01.01 (금) 18:00 KST\n종료 시각은 StelLight에 없어
+DTSTAMP:20270101T083050Z
+DTSTART;TZID=Asia/Seoul:20270101T173000
+DTEND;TZID=Asia/Seoul:20270101T183000
+SUMMARY:🧭 저챗 방송
+DESCRIPTION:아라하시 타비 확정 방송\n저챗 방송\n시작:
+  2027.01.01 (금) 17:30 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-16990@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20270101T083050Z
+DTSTART;TZID=Asia/Seoul:20270101T200500
+DTEND;TZID=Asia/Seoul:20270101T210500
+SUMMARY:🧭 '첫소리' 단체 커버곡 공개 예정 (w. 에버리스\,
+  유니버스\, 클리셰)
+DESCRIPTION:아라하시 타비 확정 방송\n'첫소리' 단체
+  커버곡 공개 예정 (w. 에버리스\, 유니버스\,
+  클리셰)\n시작: 2027.01.01 (금) 20:05 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
