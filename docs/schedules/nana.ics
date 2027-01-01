@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16753@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T130050Z
+DTSTAMP:20270101T133050Z
 DTSTART;TZID=Asia/Seoul:20261231T180000
 DTEND;TZID=Asia/Seoul:20261231T190000
 SUMMARY:🔫 저챗 + 실버 팰리스 + 갓필드 + 스텔라의 안녕\,
@@ -39,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16978@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T130050Z
+DTSTAMP:20270101T133050Z
 DTSTART;TZID=Asia/Seoul:20270101T170000
 DTEND;TZID=Asia/Seoul:20270101T180000
 SUMMARY:🔫 저챗 + 새해 목표 세우기 + 오버워치 + 커버곡
@@ -56,7 +56,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16993@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T130050Z
+DTSTAMP:20270101T133050Z
 DTSTART;TZID=Asia/Seoul:20270101T200500
 DTEND;TZID=Asia/Seoul:20270101T210500
 SUMMARY:🔫 '첫소리' 단체 커버곡 공개 (w. 에버리스\,
