@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 아오쿠모 린
-X-WR-CALDESC:아오쿠모 린의 확정 방송 일정 4개.
+X-WR-CALDESC:아오쿠모 린의 확정 방송 일정 2개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -21,40 +21,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:stellight-16961@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T140049Z
-DTSTART;TZID=Asia/Seoul:20261231T193000
-DTEND;TZID=Asia/Seoul:20261231T203000
-SUMMARY:🛼 보카로 플레이리스트 공개
-DESCRIPTION:아오쿠모 린 확정 방송\n보카로 플레이리스트
-  공개\n시작: 2026.12.31 (목) 19:30 KST\n종료 시각은
-  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
-UID:stellight-16751@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T140049Z
-DTSTART;TZID=Asia/Seoul:20261231T193000
-DTEND;TZID=Asia/Seoul:20261231T203000
-SUMMARY:🛼 저챗 + 플레이리스트 같이보기 + 스텔라의
-  안녕\, 2026! 콘텐츠 합방
-DESCRIPTION:아오쿠모 린 확정 방송\n저챗 + 플레이리스트
-  같이보기 + 스텔라의 안녕\, 2026! 콘텐츠 합방\n시작:
-  2026.12.31 (목) 19:30 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
-  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
-  스텔라이브 공식 서비스가 아닙니다.
-CATEGORIES:확정 방송
-TRANSP:TRANSPARENT
-URL:https://stellight.fans
-END:VEVENT
-BEGIN:VEVENT
 UID:stellight-16973@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T140049Z
+DTSTAMP:20270101T150051Z
 DTSTART;TZID=Asia/Seoul:20270101T200000
 DTEND;TZID=Asia/Seoul:20270101T210000
 SUMMARY:🛼 저챗 + 커버곡 같이보기 + 새해 목표 세우기 +
@@ -71,7 +39,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16992@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T140049Z
+DTSTAMP:20270101T150051Z
 DTSTART;TZID=Asia/Seoul:20270101T200500
 DTEND;TZID=Asia/Seoul:20270101T210500
 SUMMARY:🛼 '첫소리' 단체 커버곡 공개 (w. 에버리스\,
