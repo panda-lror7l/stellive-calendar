@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T16:00:53+09:00",
+  "generated": "2027-01-01T16:31:03+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -322,6 +322,15 @@
       "start": "2027-01-01T17:00:00"
     },
     {
+      "id": 16978,
+      "stellarId": 10,
+      "member": "하나코 나나",
+      "emoji": "🔫",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-01T17:00:00"
+    },
+    {
       "id": 16984,
       "stellarId": 6,
       "member": "아라하시 타비",
@@ -329,6 +338,15 @@
       "title": "방송 예정",
       "remark": "",
       "start": "2027-01-01T18:00:00"
+    },
+    {
+      "id": 16965,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-01T19:00:00"
     },
     {
       "id": 16967,
