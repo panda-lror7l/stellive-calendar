@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T21:30:51+09:00",
+  "generated": "2027-01-01T22:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -344,7 +344,7 @@
       "stellarId": 6,
       "member": "아라하시 타비",
       "emoji": "🧭",
-      "title": "저챗 + 타비의 2026 연말 리캡 + 타비의 1년 월드컵 + 포도 밟기 방송",
+      "title": "저챗 + 타비의 2026 연말 리캡 + 타비의 1년 월드컵 + 포도 밟기 + 커버곡 같이보기 방송",
       "remark": "",
       "start": "2027-01-01T17:30:00"
     },
@@ -371,7 +371,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 새해 목표 세우기 + 커버곡 같이보기 + 새해 목표 세우기 방송",
+      "title": "저챗 + 새해 목표 세우기 + 커버곡 같이보기 + 새해 목표 세우기 + 카페 탐방 방송",
       "remark": "",
       "start": "2027-01-01T18:30:00"
     },
@@ -506,7 +506,7 @@
       "stellarId": 16,
       "member": "하나요 히요리",
       "emoji": "🌸",
-      "title": "저챗 방송",
+      "title": "저챗 + 애교 대사 월드컵 방송",
       "remark": "",
       "start": "2027-01-01T21:00:00"
     }
