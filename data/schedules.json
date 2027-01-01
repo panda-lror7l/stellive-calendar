@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T11:31:05+09:00",
+  "generated": "2027-01-01T14:30:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -293,6 +293,15 @@
       "title": "스페이스",
       "remark": "",
       "start": "2027-01-01T11:30:00"
+    },
+    {
+      "id": 16982,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 + 카페 탐방 방송",
+      "remark": "",
+      "start": "2027-01-01T14:05:00"
     },
     {
       "id": 16967,
