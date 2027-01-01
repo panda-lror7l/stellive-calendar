@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16745@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T083050Z
+DTSTAMP:20270101T090100Z
 DTSTART;TZID=Asia/Seoul:20261231T164500
 DTEND;TZID=Asia/Seoul:20261231T174500
 SUMMARY:☪️ 저챗 + 카페 탐방 + 스텔라의 안녕\, 2026!
@@ -39,24 +39,24 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16959@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T083050Z
-DTSTART;TZID=Asia/Seoul:20270101T173000
-DTEND;TZID=Asia/Seoul:20270101T183000
-SUMMARY:☪️ 저챗 + 한국인이면 알아야 하는 것 맞히기
-  방송 예정
-DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + 한국인이면
-  알아야 하는 것 맞히기 방송 예정\n시작: 2027.01.01 (금)
-  17:30 KST\n종료 시각은 StelLight에 없어 60분으로
-  표시합니다.\n출처: StelLight (https://stellight.fans\,
-  MIT)\n비공식 팬 제작 캘린더입니다. 스텔라이브 공식
-  서비스가 아닙니다.
+DTSTAMP:20270101T090100Z
+DTSTART;TZID=Asia/Seoul:20270101T173500
+DTEND;TZID=Asia/Seoul:20270101T183500
+SUMMARY:☪️ 저챗 + 카페 탐방 + 마추기 아이오* + 커버곡
+  같이보기 방송
+DESCRIPTION:아야츠노 유니 확정 방송\n저챗 + 카페 탐방 +
+  마추기 아이오* + 커버곡 같이보기 방송\n비고: *틀리면
+  한국인 아님 퀴즈\n시작: 2027.01.01 (금) 17:35 KST\n종료
+  시각은 StelLight에 없어 60분으로 표시합니다.\n출처:
+  StelLight (https://stellight.fans\, MIT)\n비공식 팬 제작
+  캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
 TRANSP:TRANSPARENT
 URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16986@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270101T083050Z
+DTSTAMP:20270101T090100Z
 DTSTART;TZID=Asia/Seoul:20270101T200500
 DTEND;TZID=Asia/Seoul:20270101T210500
 SUMMARY:☪️ '첫소리' 단체 커버곡 공개 예정 (w.
