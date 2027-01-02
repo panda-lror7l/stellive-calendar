@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16959@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T080105Z
+DTSTAMP:20270102T083100Z
 DTSTART;TZID=Asia/Seoul:20270101T173500
 DTEND;TZID=Asia/Seoul:20270101T183500
 SUMMARY:☪️ 저챗 + 카페 탐방 + 새해 목표 세우기 +
@@ -40,7 +40,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16986@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T080105Z
+DTSTAMP:20270102T083100Z
 DTSTART;TZID=Asia/Seoul:20270101T200500
 DTEND;TZID=Asia/Seoul:20270101T210500
 SUMMARY:☪️ '첫소리' 단체 커버곡 공개 (w. 에버리스\,
@@ -57,7 +57,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-17023@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T080105Z
+DTSTAMP:20270102T083100Z
 DTSTART;TZID=Asia/Seoul:20270102T190000
 DTEND;TZID=Asia/Seoul:20270102T200000
 SUMMARY:☪️ '파자마 파티즈의 노래' 커버곡 공개 예정
