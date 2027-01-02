@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16983@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T093050Z
+DTSTAMP:20270102T100050Z
 DTSTART;TZID=Asia/Seoul:20270101T170000
 DTEND;TZID=Asia/Seoul:20270101T180000
 SUMMARY:🐯 저챗 + 새해 목표 세우기 + 프레디의 피자가게
@@ -39,13 +39,14 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16998@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T093050Z
+DTSTAMP:20270102T100050Z
 DTSTART;TZID=Asia/Seoul:20270102T180000
 DTEND;TZID=Asia/Seoul:20270102T190000
-SUMMARY:🐯 저챗 + 게임 방송
-DESCRIPTION:코가네 랑 확정 방송\n저챗 + 게임 방송\n시작:
-  2027.01.02 (토) 18:00 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🐯 저챗 + 마추기 아이오 방송
+DESCRIPTION:코가네 랑 확정 방송\n저챗 + 마추기 아이오
+  방송\n비고: 챗지피티가 요약한 내용 보고 애니
+  마추기\n시작: 2027.01.02 (토) 18:00 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송

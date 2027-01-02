@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T18:30:50+09:00",
+  "generated": "2027-01-02T19:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -416,8 +416,8 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 게임 방송",
-      "remark": "",
+      "title": "저챗 + 마추기 아이오 방송",
+      "remark": "챗지피티가 요약한 내용 보고 애니 마추기",
       "start": "2027-01-02T18:00:00"
     },
     {
@@ -480,6 +480,15 @@
       "member": "아오쿠모 린",
       "emoji": "🛼",
       "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-02T21:00:00"
+    },
+    {
+      "id": 16947,
+      "stellarId": 16,
+      "member": "하나요 히요리",
+      "emoji": "🌸",
+      "title": "저챗 + 링 피트 어드벤처 방송 예정",
       "remark": "",
       "start": "2027-01-02T21:00:00"
     }
