@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T18:01:15+09:00",
+  "generated": "2027-01-02T18:30:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -416,7 +416,7 @@
       "stellarId": 15,
       "member": "코가네 랑",
       "emoji": "🐯",
-      "title": "저챗 + 게임 방송 예정",
+      "title": "저챗 + 게임 방송",
       "remark": "",
       "start": "2027-01-02T18:00:00"
     },
@@ -434,7 +434,7 @@
       "stellarId": 10,
       "member": "하나코 나나",
       "emoji": "🔫",
-      "title": "저챗 + 데스게임 보고서 방송 예정",
+      "title": "저챗 + 데스게임 보고서 방송",
       "remark": "",
       "start": "2027-01-02T18:00:00"
     },
