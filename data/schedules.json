@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:01:05+09:00",
+  "generated": "2027-01-02T13:29:20+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -356,6 +356,15 @@
       "title": "저챗 + 애교 대사 월드컵 + 그림 방송",
       "remark": "",
       "start": "2027-01-01T21:00:00"
+    },
+    {
+      "id": 17019,
+      "stellarId": 7,
+      "member": "강지",
+      "emoji": "🥔",
+      "title": "저챗 + 발로란트 방송",
+      "remark": "",
+      "start": "2027-01-02T13:05:00"
     }
   ]
 }
