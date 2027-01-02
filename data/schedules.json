@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T19:31:00+09:00",
+  "generated": "2027-01-02T20:00:50+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -362,8 +362,8 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 발로란트 + 아이스크림 티어 메이커 + 포테이토 플리즈 방송",
-      "remark": "",
+      "title": "저챗 + 발로란트 + 아이스크림 티어 메이커 + 포테이토 플리즈 + 마추기 아이오 방송",
+      "remark": "포켓몬 마추기",
       "start": "2027-01-02T13:00:00"
     },
     {
