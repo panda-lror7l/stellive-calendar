@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T16:00:49+09:00",
+  "generated": "2027-01-02T16:30:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -362,7 +362,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 발로란트 + 아이스크림 티어 메이커 방송",
+      "title": "저챗 + 발로란트 + 아이스크림 티어 메이커 + 포테이토 플리즈 방송",
       "remark": "",
       "start": "2027-01-02T13:00:00"
     },
@@ -383,6 +383,33 @@
       "title": "저챗 + 새해 목표 세우기 방송",
       "remark": "",
       "start": "2027-01-02T15:25:00"
+    },
+    {
+      "id": 17006,
+      "stellarId": 4,
+      "member": "네네코 마시로",
+      "emoji": "🧇",
+      "title": "저챗 + 커버곡 같이보기 방송",
+      "remark": "",
+      "start": "2027-01-02T16:15:00"
+    },
+    {
+      "id": 16995,
+      "stellarId": 11,
+      "member": "유즈하 리코",
+      "emoji": "⚔️",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-02T17:00:00"
+    },
+    {
+      "id": 17007,
+      "stellarId": 13,
+      "member": "사키하네 후야",
+      "emoji": "💜",
+      "title": "저챗 + 커버곡 같이보기 방송 예정",
+      "remark": "",
+      "start": "2027-01-02T18:00:00"
     },
     {
       "id": 16998,
