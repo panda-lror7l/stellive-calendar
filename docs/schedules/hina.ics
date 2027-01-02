@@ -4,7 +4,7 @@ PRODID:-//panda-lror7l//Stellive Calendar (unofficial fan project)//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:스텔라이브 확정 방송 · 시라유키 히나
-X-WR-CALDESC:시라유키 히나의 확정 방송 일정 3개.
+X-WR-CALDESC:시라유키 히나의 확정 방송 일정 4개.
   StelLight(https://stellight.fans) 기준. 비공식 팬 제작
   캘린더입니다. 스텔라이브 공식 서비스가 아닙니다.
 X-WR-TIMEZONE:Asia/Seoul
@@ -22,7 +22,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16980@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T060100Z
+DTSTAMP:20270102T063049Z
 DTSTART;TZID=Asia/Seoul:20270101T081000
 DTEND;TZID=Asia/Seoul:20270101T091000
 SUMMARY:🎀 저챗 방송
@@ -37,7 +37,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16971@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T060100Z
+DTSTAMP:20270102T063049Z
 DTSTART;TZID=Asia/Seoul:20270101T190000
 DTEND;TZID=Asia/Seoul:20270101T200000
 SUMMARY:🎀 저챗 + 커버곡 같이보기 방송
@@ -52,7 +52,7 @@ URL:https://stellight.fans
 END:VEVENT
 BEGIN:VEVENT
 UID:stellight-16967@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T060100Z
+DTSTAMP:20270102T063049Z
 DTSTART;TZID=Asia/Seoul:20270101T200500
 DTEND;TZID=Asia/Seoul:20270101T210500
 SUMMARY:🎀 '첫소리' 단체 커버곡 공개 (w. 에버리스\,
@@ -60,6 +60,21 @@ SUMMARY:🎀 '첫소리' 단체 커버곡 공개 (w. 에버리스\,
 DESCRIPTION:시라유키 히나 확정 방송\n'첫소리' 단체
   커버곡 공개 (w. 에버리스\, 유니버스\, 클리셰)\n시작:
   2027.01.01 (금) 20:05 KST\n종료 시각은 StelLight에 없어
+  60분으로 표시합니다.\n출처: StelLight
+  (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
+  스텔라이브 공식 서비스가 아닙니다.
+CATEGORIES:확정 방송
+TRANSP:TRANSPARENT
+URL:https://stellight.fans
+END:VEVENT
+BEGIN:VEVENT
+UID:stellight-17026@stellive-calendar.panda-lror7l.github.io
+DTSTAMP:20270102T063049Z
+DTSTART;TZID=Asia/Seoul:20270102T151000
+DTEND;TZID=Asia/Seoul:20270102T161000
+SUMMARY:🎀 저챗 방송
+DESCRIPTION:시라유키 히나 확정 방송\n저챗 방송\n시작:
+  2027.01.02 (토) 15:10 KST\n종료 시각은 StelLight에 없어
   60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
