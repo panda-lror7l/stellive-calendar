@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T15:30:49+09:00",
+  "generated": "2027-01-02T16:00:49+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -362,7 +362,7 @@
       "stellarId": 7,
       "member": "강지",
       "emoji": "🥔",
-      "title": "저챗 + 발로란트 방송",
+      "title": "저챗 + 발로란트 + 아이스크림 티어 메이커 방송",
       "remark": "",
       "start": "2027-01-02T13:00:00"
     },
@@ -371,8 +371,8 @@
       "stellarId": 3,
       "member": "시라유키 히나",
       "emoji": "🎀",
-      "title": "저챗 방송",
-      "remark": "",
+      "title": "저챗 + 스텔라이브 성격 유형 테스트 방송",
+      "remark": "https://starlit-maamoul-b466ee.netlify.app/",
       "start": "2027-01-02T15:10:00"
     },
     {
@@ -380,7 +380,7 @@
       "stellarId": 14,
       "member": "시즈키 토아",
       "emoji": "🪦",
-      "title": "저챗 방송",
+      "title": "저챗 + 새해 목표 세우기 방송",
       "remark": "",
       "start": "2027-01-02T15:25:00"
     },

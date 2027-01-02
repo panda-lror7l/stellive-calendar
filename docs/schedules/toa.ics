@@ -22,13 +22,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:stellight-16956@stellive-calendar.panda-lror7l.github.io
-DTSTAMP:20270102T063049Z
+DTSTAMP:20270102T070049Z
 DTSTART;TZID=Asia/Seoul:20270102T152500
 DTEND;TZID=Asia/Seoul:20270102T162500
-SUMMARY:🪦 저챗 방송
-DESCRIPTION:시즈키 토아 확정 방송\n저챗 방송\n시작:
-  2027.01.02 (토) 15:25 KST\n종료 시각은 StelLight에 없어
-  60분으로 표시합니다.\n출처: StelLight
+SUMMARY:🪦 저챗 + 새해 목표 세우기 방송
+DESCRIPTION:시즈키 토아 확정 방송\n저챗 + 새해 목표
+  세우기 방송\n시작: 2027.01.02 (토) 15:25 KST\n종료 시각은
+  StelLight에 없어 60분으로 표시합니다.\n출처: StelLight
   (https://stellight.fans\, MIT)\n비공식 팬 제작 캘린더입니다.
   스텔라이브 공식 서비스가 아닙니다.
 CATEGORIES:확정 방송
