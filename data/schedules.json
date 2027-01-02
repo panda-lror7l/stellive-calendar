@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T19:00:50+09:00",
+  "generated": "2027-01-02T19:31:00+09:00",
   "source": "https://stellight.fans/api/v1/schedules (StelLight, MIT)",
   "site": "https://stellight.fans",
   "window": {
@@ -398,7 +398,7 @@
       "stellarId": 11,
       "member": "유즈하 리코",
       "emoji": "⚔️",
-      "title": "저챗 + 스텔라이브 성격 유형 테스트 + 이터널 리턴 합방 (w. 후야)",
+      "title": "저챗 + 스텔라이브 성격 유형 테스트 + 애니멀즈 커버곡 같이보기 + 이터널 리턴 합방 (w. 후야)",
       "remark": "",
       "start": "2027-01-02T16:50:00"
     },
@@ -425,7 +425,7 @@
       "stellarId": 8,
       "member": "텐코 시부키",
       "emoji": "⛩️",
-      "title": "저챗 + 커버곡 같이보기 방송",
+      "title": "저챗 + 커버곡 같이보기 + 플레이어블 아카이브 방송",
       "remark": "",
       "start": "2027-01-02T18:00:00"
     },
@@ -473,6 +473,15 @@
       "title": "'파자마 파티즈의 노래' 커버곡 공개 예정",
       "remark": "",
       "start": "2027-01-02T19:00:00"
+    },
+    {
+      "id": 17013,
+      "stellarId": 5,
+      "member": "아카네 리제",
+      "emoji": "🍷",
+      "title": "방송 예정",
+      "remark": "",
+      "start": "2027-01-02T20:00:00"
     },
     {
       "id": 17011,
